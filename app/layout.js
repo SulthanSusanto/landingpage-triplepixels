@@ -6,17 +6,27 @@ import "jarallax/dist/jarallax.min.css"
 import "swiper/css/effect-fade"
 
 import "photoswipe/dist/photoswipe.css"
-import { usePathname } from "next/navigation"
+import { usePathname, useRouter } from "next/navigation"
 import { parallaxMouseMovement, parallaxScroll } from "@/utlis/parallax"
 
 import "tippy.js/dist/tippy.css"
 import { init_wow } from "@/utlis/initWowjs"
 import { headerChangeOnScroll } from "@/utlis/changeHeaderOnScroll"
 
+// Static flag to control access - only home page is accessible
+const COMING_SOON_MODE = true
+
 export default function RootLayout({ children }) {
   const path = usePathname()
+  const router = useRouter()
 
   useEffect(() => {
+    // Redirect to home page if not already there and in coming soon mode
+    if (COMING_SOON_MODE && path !== "/") {
+      router.push("/")
+      return
+    }
+
     init_wow()
     parallaxMouseMovement()
     var mainNav = document.querySelector(".main-nav")
@@ -31,7 +41,8 @@ export default function RootLayout({ children }) {
     return () => {
       window.removeEventListener("scroll", headerChangeOnScroll)
     }
-  }, [path])
+  }, [path, router])
+
   useEffect(() => {
     if (typeof window !== "undefined") {
       // Import the script only on the client side
