@@ -1,17 +1,18 @@
 export const services = [
   {
     number: "01",
-    title: "Branding",
+    title: "Social Media and Content Management",
     image: "/assets/images/demo-brutalist/services/1.jpg",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer quis urna ligula. Nam convallis nunc in felis mattis, a sollicitudin ligula molestie. Donec tincidunt eu lorem eget varius. Vestibulum ac efficitur ante. Aenean accumsan, justo vel placerat fermentum, elit neque lobortis velit, a varius nibh lorem in tellus.",
+      "We provide creative content management solutions designed to showcase your brand's unique identity. From professional photography to strategic content creation, we craft engaging visuals and copy that drive audience interaction, ensuring a cohesive and impactful online presence.",
   },
   {
     number: "02",
-    title: "Web Design",
+    title: "Website Development",
     image: "/assets/images/demo-brutalist/services/2.jpg",
-    description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer quis urna ligula. Nam convallis nunc in felis mattis, a sollicitudin ligula molestie. Donec tincidunt eu lorem eget varius. Vestibulum ac efficitur ante. Aenean accumsan, justo vel placerat fermentum, elit neque lobortis velit, a varius nibh lorem in tellus.",
+    description: `We offer professional website development services, creating custom, responsive websites with user-friendly designs and efficient back-end functionality to meet your business needs.
+Designing modern, customized websites for commercial purposes or company profiles, complete with tailored features, SEO optimization, and engaging copywriting.
+`,
   },
   {
     number: "03",
@@ -22,12 +23,12 @@ export const services = [
   },
   {
     number: "04",
-    title: "Photography",
+    title: "Product Photoshoot & Videography",
     image: "/assets/images/demo-brutalist/services/4.jpg",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer quis urna ligula. Nam convallis nunc in felis mattis, a sollicitudin ligula molestie. Donec tincidunt eu lorem eget varius. Vestibulum ac efficitur ante. Aenean accumsan, justo vel placerat fermentum, elit neque lobortis velit, a varius nibh lorem in tellus.",
+      "Triple Pixels brings your products to life with high-quality photos and videos. We create stunning visuals that capture attention, tell your brand story, and drive sales. No bland visuals—just scroll-stopping content that makes your products impossible to ignore.",
   },
-];
+]
 
 export const services2 = [
   {
@@ -74,7 +75,7 @@ export const services2 = [
     delay: "0.3s",
     iconColorClass: "color-4",
   },
-];
+]
 
 export const serviceItems = [
   {
@@ -101,7 +102,7 @@ export const serviceItems = [
     title: "Branding",
     text: "Branding is a marketing practice in which a company creates a name, symbol or design lorem ipsum that is easily identifiable as belonging to the company.",
   },
-];
+]
 
 export const services3 = [
   {
@@ -124,7 +125,7 @@ export const services3 = [
     title: "Marketing",
     text: "Marketing refers to activities a company undertakes to promote the buying or selling of a product, service, or good.",
   },
-];
+]
 
 export const services4 = [
   {
@@ -157,7 +158,7 @@ export const services4 = [
     alt: "Image Description",
     align: "text-center",
   },
-];
+]
 
 export const services5 = [
   {
@@ -184,7 +185,7 @@ export const services5 = [
     text: "Cras nisl ex, fermentum id volutpat luctus, interdum luctus tortor. Nunc vestibulum accumsan.",
     delay: 0.15,
   },
-];
+]
 
 export const services6 = [
   {
@@ -231,4 +232,4 @@ export const services6 = [
     title: "Marketing",
     text: "A brand is a name, term, design, lorem ipsum symbol or any other feature that identifies one seller's good or service as distinct from those of other sellers.",
   },
-];
+]

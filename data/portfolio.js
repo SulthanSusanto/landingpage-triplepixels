@@ -47,7 +47,7 @@ export const portfolioItems = [
     title: "Medium Scene",
     descr: "Branding, Design",
   },
-];
+]
 
 export const portfolios1 = [
   {
@@ -138,7 +138,7 @@ export const portfolios1 = [
     title: "Super Awards",
     description: "External Page",
   },
-];
+]
 
 export const portfolios2 = [
   {
@@ -186,21 +186,21 @@ export const portfolios2 = [
     link: "bold-portfolio-single.html",
     categories: ["design", "development"],
   },
-];
+]
 
 export const portfolios3 = [
   {
     id: 20,
-    imgSrc: "/assets/images/demo-brutalist/portfolio/1.jpg",
+    imgSrc: "/assets/images/triple-pixels/landing/portfolio/1.png",
     imgWidth: 700,
     imgHeight: 848,
-    title: "Medium Scene",
+    title: "Vacanza Tour & Travel: Bringing Bali’s Untold Stories to Life",
     description:
-      "Take maximus ligula semper metus pellente mattis. Maecenas volutpat, diam enim. Lorem ipsum dolor sit amet adipiscing elit.",
+      "Vacanza Tour & Travel takes you beyond Bali’s famous spots, diving into its rich traditions, hidden gems, and thrilling adventures. From sacred ceremonies to ATV rides, snorkeling, and waterfalls, experience Bali in a whole new way. ",
   },
   {
     id: 21,
-    imgSrc: "/assets/images/demo-brutalist/portfolio/2.jpg",
+    imgSrc: "/assets/images/triple-pixels/landing/portfolio/2.jpg",
     imgWidth: 848,
     imgHeight: 700,
     title: "Rise of Design",
@@ -209,7 +209,7 @@ export const portfolios3 = [
   },
   {
     id: 22,
-    imgSrc: "/assets/images/demo-brutalist/portfolio/3.jpg",
+    imgSrc: "/assets/images/triple-pixels/landing/portfolio/3.jpg",
     imgWidth: 700,
     imgHeight: 848,
     title: "Visual Stranger",
@@ -218,7 +218,7 @@ export const portfolios3 = [
   },
   {
     id: 23,
-    imgSrc: "/assets/images/demo-brutalist/portfolio/4.jpg",
+    imgSrc: "/assets/images/triple-pixels/landing/portfolio/4.jpg",
     imgWidth: 848,
     imgHeight: 700,
     title: "Rise of Design",
@@ -227,14 +227,14 @@ export const portfolios3 = [
   },
   {
     id: 24,
-    imgSrc: "/assets/images/demo-brutalist/portfolio/5.jpg",
+    imgSrc: "/assets/images/triple-pixels/landing/portfolio/5.jpg",
     imgWidth: 700,
     imgHeight: 848,
     title: "Amplitude",
     description:
       "Posuere felis id arcu blandit sagittis. Eleifeni vestibulum purus, sit amet vulputate risusece fusce aliquet quam eget neque.",
   },
-];
+]
 
 export const portfolios4 = [
   {
@@ -259,7 +259,7 @@ export const portfolios4 = [
     number: "Zero",
     description: "negative reviews with Resonance",
   },
-];
+]
 
 export const portfolios5 = [
   {
@@ -318,7 +318,7 @@ export const portfolios5 = [
     type: "Lightbox",
     categories: ["development"],
   },
-];
+]
 
 export const portfolios6 = [
   {
@@ -375,7 +375,7 @@ export const portfolios6 = [
     lightbox: true,
     lightboxLink: "/assets/images/demo-fancy/portfolio/project-6-large.jpg",
   },
-];
+]
 
 export const portfolios7 = [
   {
@@ -426,7 +426,7 @@ export const portfolios7 = [
     description: "Lightbox",
     dataWowDelay: "1s",
   },
-];
+]
 
 export const portfolios8 = [
   {
@@ -464,7 +464,7 @@ export const portfolios8 = [
     categories: "Design, Development",
     align: "text-center",
   },
-];
+]
 
 export const portfolios9 = [
   {
@@ -527,7 +527,7 @@ export const portfolios9 = [
     description: "Lightbox",
     isLightbox: true,
   },
-];
+]
 export const portfolios10 = [
   {
     id: 59,
@@ -571,7 +571,7 @@ export const portfolios10 = [
     title: "Design System",
     description: "Branding, Design",
   },
-];
+]
 
 export const portfolios11 = [
   {
@@ -618,7 +618,7 @@ export const portfolios11 = [
     number: "80%",
     description: "growth with Resonance",
   },
-];
+]
 
 export const portfolios12 = [
   {
@@ -709,7 +709,7 @@ export const portfolios12 = [
     title: "Super Awards",
     description: "External Page",
   },
-];
+]
 
 export const portfolios13 = [
   {
@@ -792,7 +792,7 @@ export const portfolios13 = [
     title: "White Chair",
     descr: "External Page",
   },
-];
+]
 
 export const allPortfolios = [
   ...portfolioItems,
@@ -809,4 +809,4 @@ export const allPortfolios = [
   ...portfolios11,
   ...portfolios12,
   ...portfolios13,
-];
+]

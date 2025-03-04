@@ -14,7 +14,7 @@ export default function Header({ links }) {
       <div className='nav-logo-wrap local-scroll'>
         <a href='#top' className='logo font-alt'>
           <Image
-            src='/assets/images/triple-pixels/logo/blue-text.png'
+            src='/assets/images/triple-pixels/logo/logo-white-fix.png'
             alt='Your Company Logo'
             width={150}
             height={12}

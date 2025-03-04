@@ -1,47 +1,48 @@
-import React from 'react';
+import React from "react"
 
-import Banner from './Banner';
-import Services from './Services';
-import Portfolio from './Portfolio';
-import Blog from './Blog';
-import NewsLetter from './NewsLetter';
-import Contact from './Contact';
-import Link from 'next/link';
-import ContactDark from './ContactDark';
-import Image from 'next/image';
-import { qualities } from '@/data/features';
-import AnimatedText from '@/components/common/AnimatedText';
+import Banner from "./Banner"
+import Services from "./Services"
+import Portfolio from "./Portfolio"
+import Blog from "./Blog"
+import NewsLetter from "./NewsLetter"
+import Contact from "./Contact"
+import Link from "next/link"
+import ContactDark from "./ContactDark"
+import Image from "next/image"
+import { qualities } from "@/data/features"
+import AnimatedText from "@/components/common/AnimatedText"
 
 export default function Home({ onePage = false, dark = false }) {
   return (
     <>
       <section
         className={`page-section  scrollSpysection pt-0 pb-0 ${
-          dark ? 'bg-dark-1 light-content' : ''
+          dark ? "bg-dark-1 light-content" : ""
         } `}
-        id="about"
+        id='about'
       >
-        <div className="container position-relative">
-          <div className="row page-section relative z-index-1">
-            <div className="col-sm-9">
-              <h2 className="section-title-large font-alt uppercase mb-60 mb-md-50 mb-sm-30">
-                <span className="wow charsAnimInLong" data-splitting="chars">
-                  <AnimatedText text="About Triple Pixels" />
+        <div className='container position-relative'>
+          <div className='row page-section relative z-index-1'>
+            <div className='col-sm-9'>
+              <h2 className='section-title-large font-alt uppercase mb-60 mb-md-50 mb-sm-30'>
+                <span className='wow charsAnimInLong' data-splitting='chars'>
+                  <AnimatedText text='About Triple Pixels' />
                 </span>
               </h2>
               <p
-                className="section-descr-large mb-60 mb-sm-40 wow fadeInUp"
-                data-wow-delay="0.1s"
+                className='section-descr-large mb-60 mb-sm-40 wow fadeInUp'
+                data-wow-delay='0.1s'
               >
-                Triple Pixels is a full-service creative agency crafting
-                stunning digital experiences and products. As an award-winning
-                studio specializing in branding, design, and digital strategy,
-                our mission is to create work that is both impactful and
-                meaningful.
+                Triple Pixels builds brands that demand attention. We craft bold
+                identities, create scroll-stopping content, and develop
+                high-performing websites that drive results. With strategic
+                social media management, sleek web development, and powerful
+                branding, we turn businesses into digital powerhouses. No fluff,
+                just impact. Let&apos;s dominate the digital space.
               </p>
               <ul
-                className="section-features font-alt clearlist uppercase wow fadeInUp"
-                data-wow-delay="0.2s"
+                className='section-features font-alt clearlist uppercase wow fadeInUp'
+                data-wow-delay='0.2s'
               >
                 {qualities.map((quality, index) => (
                   <li key={index}>{quality}</li>
@@ -51,18 +52,18 @@ export default function Home({ onePage = false, dark = false }) {
           </div>
           {/* Image */}
           <div
-            className="row section-image-1-wrap"
-            data-rellax-y=""
+            className='row section-image-1-wrap'
+            data-rellax-y=''
             data-rellax-speed={1}
-            data-rellax-percentage="0.3"
+            data-rellax-percentage='0.3'
           >
-            <div className="col-5 offset-7 col-sm-4 offset-sm-8">
+            <div className='col-5 offset-7 col-sm-4 offset-sm-8'>
               <Image
-                src="/assets/images/demo-brutalist/section-image-1.jpg"
+                src='/assets/images/triple-pixels/landing/about.jpg'
                 width={689}
                 height={855}
-                className="section-image-1"
-                alt="Image Description"
+                className='section-image-1'
+                alt='Image Description'
               />
             </div>
           </div>
@@ -70,33 +71,33 @@ export default function Home({ onePage = false, dark = false }) {
         </div>
       </section>
       <section
-        className="page-section bg-dark-1 bg-dark-alpha-70 light-content bg-scroll pb-0 z-index-1"
+        className='page-section bg-dark-1 bg-dark-alpha-70 light-content bg-scroll pb-0 z-index-1'
         style={{
           backgroundImage:
-            'url(/assets/images/demo-brutalist/section-bg-2.jpg)',
+            "url(/assets/images/demo-brutalist/section-bg-2.jpg)",
         }}
       >
         <Banner />
       </section>
       <section
         className={`page-section  scrollSpysection  ${
-          dark ? 'bg-dark-1 light-content' : ''
+          dark ? "bg-dark-1 light-content" : ""
         } `}
-        id="services"
+        id='services'
       >
-        <div className="container position-relative pt-100 pt-md-70 pt-sm-50">
-          <div className="row mb-80 mb-md-50">
-            <div className="col-md-5">
-              <h2 className="section-title-large font-alt uppercase mb-0 mb-sm-30">
-                <span className="wow charsAnimInLong" data-splitting="chars">
-                  <AnimatedText text="Services" />
+        <div className='container position-relative pt-100 pt-md-70 pt-sm-50'>
+          <div className='row mb-80 mb-md-50'>
+            <div className='col-md-5'>
+              <h2 className='section-title-large font-alt uppercase mb-0 mb-sm-30'>
+                <span className='wow charsAnimInLong' data-splitting='chars'>
+                  <AnimatedText text='Services' />
                 </span>
               </h2>
             </div>
-            <div className="col-md-7">
-              <p className="section-descr-large mb-0 wow fadeInUp">
-                We use the{' '}
-                <span className="mark-decoration-2">power of design</span> to
+            <div className='col-md-7'>
+              <p className='section-descr-large mb-0 wow fadeInUp'>
+                We use the{" "}
+                <span className='mark-decoration-2'>power of design</span> to
                 solve complex problems and cultivate business solutions.
               </p>
             </div>
@@ -104,63 +105,63 @@ export default function Home({ onePage = false, dark = false }) {
           <Services />
         </div>
       </section>
-      <hr className="mt-0 mb-0" />
+      <hr className='mt-0 mb-0' />
       <section
         className={`page-section  scrollSpysection  ${
-          dark ? 'bg-dark-1 light-content' : ''
+          dark ? "bg-dark-1 light-content" : ""
         } `}
-        id="portfolio"
+        id='portfolio'
       >
-        <div className="container position-relative">
-          <div className="row mb-100 mb-md-80 mb-sm-40">
-            <div className="col-md-8 col-lg-9 mb-sm-30">
-              <h2 className="section-title-large font-alt uppercase mb-60 mb-md-50 mb-sm-30">
-                <span className="wow charsAnimInLong" data-splitting="chars">
+        <div className='container position-relative'>
+          <div className='row mb-100 mb-md-80 mb-sm-40'>
+            <div className='col-md-8 col-lg-9 mb-sm-30'>
+              <h2 className='section-title-large font-alt uppercase mb-60 mb-md-50 mb-sm-30'>
+                <span className='wow charsAnimInLong' data-splitting='chars'>
                   Selected Work
                 </span>
                 <span
-                  className="section-title-image wow fadeIn"
-                  data-wow-delay="0.6s"
+                  className='section-title-image wow fadeIn'
+                  data-wow-delay='0.6s'
                 >
                   <Image
-                    src="/assets/images/demo-brutalist/shape-1.svg"
+                    src='/assets/images/demo-brutalist/shape-1.svg'
                     width={35}
                     height={35}
-                    alt=""
+                    alt=''
                   />
                 </span>
               </h2>
-              <p className="section-descr-large mb-0 wow fadeInUp">
-                We believe in making{' '}
-                <span className="mark-decoration-2">the best work</span>, and
+              <p className='section-descr-large mb-0 wow fadeInUp'>
+                We believe in making{" "}
+                <span className='mark-decoration-2'>the best work</span>, and
                 being the best to work with. We help brands &amp; businesses
                 stand out in the changing digital landscape.
               </p>
             </div>
-            <div className="col-md-4 col-lg-3 text-end pt-20 pt-md-10 pt-sm-0 local-scroll">
+            <div className='col-md-4 col-lg-3 text-end pt-20 pt-md-10 pt-sm-0 local-scroll'>
               {/* brutalist-portfolio */}
               {onePage ? (
                 <>
                   <a
-                    href="#contact"
-                    className="link-hover-anim align-middle"
-                    data-link-animate="y"
+                    href='#contact'
+                    className='link-hover-anim align-middle'
+                    data-link-animate='y'
                   >
-                    <span className="link-strong link-strong-unhovered">
-                      Get in touch{' '}
+                    <span className='link-strong link-strong-unhovered'>
+                      Get in touch{" "}
                       <i
-                        className="icon-arrow-right size-14"
-                        aria-hidden="true"
+                        className='icon-arrow-right size-14'
+                        aria-hidden='true'
                       ></i>
                     </span>
                     <span
-                      className="link-strong link-strong-hovered"
-                      aria-hidden="true"
+                      className='link-strong link-strong-hovered'
+                      aria-hidden='true'
                     >
-                      Get in touch{' '}
+                      Get in touch{" "}
                       <i
-                        className="icon-arrow-right size-14"
-                        aria-hidden="true"
+                        className='icon-arrow-right size-14'
+                        aria-hidden='true'
                       ></i>
                     </span>
                   </a>
@@ -168,25 +169,25 @@ export default function Home({ onePage = false, dark = false }) {
               ) : (
                 <>
                   <Link
-                    href={`/brutalist-portfolio${dark ? '-dark' : ''}`}
-                    className="link-hover-anim align-middle"
-                    data-link-animate="y"
+                    href='/portfolio'
+                    className='link-hover-anim align-middle'
+                    data-link-animate='y'
                   >
-                    <span className="link-strong link-strong-unhovered">
-                      See all works{' '}
+                    <span className='link-strong link-strong-unhovered'>
+                      See all works{" "}
                       <i
-                        className="icon-arrow-right size-14"
-                        aria-hidden="true"
+                        className='icon-arrow-right size-14'
+                        aria-hidden='true'
                       ></i>
                     </span>
                     <span
-                      className="link-strong link-strong-hovered"
-                      aria-hidden="true"
+                      className='link-strong link-strong-hovered'
+                      aria-hidden='true'
                     >
-                      See all works{' '}
+                      See all works{" "}
                       <i
-                        className="icon-arrow-right size-14"
-                        aria-hidden="true"
+                        className='icon-arrow-right size-14'
+                        aria-hidden='true'
                       ></i>
                     </span>
                   </Link>
@@ -211,47 +212,47 @@ export default function Home({ onePage = false, dark = false }) {
       <section
         className={`small-section   ${
           dark
-            ? 'bg-dark-2 bg-dark-alpha-90 light-content'
-            : 'bg-gray-light-2 bg-light-alpha-90 '
+            ? "bg-dark-2 bg-dark-alpha-90 light-content"
+            : "bg-gray-light-2 bg-light-alpha-90 "
         } bg-scroll`}
         style={{
           backgroundImage:
-            'url(/assets/images/demo-brutalist/section-bg-3.jpg)',
+            "url(/assets/images/demo-brutalist/section-bg-3.jpg)",
         }}
       >
         <div
           className={
-            dark ? 'section-gradient-top-dark' : 'section-gradient-top'
+            dark ? "section-gradient-top-dark" : "section-gradient-top"
           }
         />
-        <div className="position-absolute top-0 start-0 w-100">
-          <div className="container">
+        <div className='position-absolute top-0 start-0 w-100'>
+          <div className='container'>
             {/* Horizontal Line */}
-            <hr className="black" />
+            <hr className='black' />
             {/* End Horizontal Line */}
           </div>
         </div>
-        <NewsLetter />{' '}
+        <NewsLetter />{" "}
       </section>
       <section
         className={`page-section  scrollSpysection  ${
-          dark ? 'bg-dark-1 light-content' : ''
+          dark ? "bg-dark-1 light-content" : ""
         } `}
-        id="contact"
+        id='contact'
       >
-        <div className="container position-relative">
-          <div className="row mb-80 mb-md-50">
-            <div className="col-md-5">
-              <h2 className="section-title-large font-alt uppercase mb-0 mb-sm-30">
-                <span className="wow charsAnimInLong" data-splitting="chars">
+        <div className='container position-relative'>
+          <div className='row mb-80 mb-md-50'>
+            <div className='col-md-5'>
+              <h2 className='section-title-large font-alt uppercase mb-0 mb-sm-30'>
+                <span className='wow charsAnimInLong' data-splitting='chars'>
                   Contact
                 </span>
               </h2>
             </div>
-            <div className="col-md-7">
-              <p className="section-descr-large mb-0 wow fadeInUp">
+            <div className='col-md-7'>
+              <p className='section-descr-large mb-0 wow fadeInUp'>
                 We’re open to talk to
-                <span className="mark-decoration-2">good people</span>. Just say
+                <span className='mark-decoration-2'>good people</span>. Just say
                 hello and we’ll start a productive cooperation.
               </p>
             </div>
@@ -260,5 +261,5 @@ export default function Home({ onePage = false, dark = false }) {
         </div>
       </section>
     </>
-  );
+  )
 }

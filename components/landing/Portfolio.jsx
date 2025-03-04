@@ -23,6 +23,7 @@ export default function Portfolio() {
                       width={elm.imgWidth}
                       height={elm.imgHeight}
                       alt='Image Description'
+                      quality={100}
                     />
                   </Link>
                 </div>
@@ -118,6 +119,7 @@ export default function Portfolio() {
                       width={elm.imgWidth}
                       height={elm.imgHeight}
                       alt='Image Description'
+                      quality={100}
                     />
                   </Link>
                 </div>
