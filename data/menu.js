@@ -3,7 +3,7 @@ export const brutalistMultipage = [
   { href: "/about", text: "About" },
   { href: "/services", text: "Services" },
   { href: "/portfolio", text: "Portfolio" },
-  { href: "/blog", text: "Blog" },
+  // { href: "/blog", text: "Blog" },
 ]
 
 export const mainDemoOnepage = [

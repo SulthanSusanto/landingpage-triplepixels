@@ -16,7 +16,7 @@ export const metadata = {
   description:
     "Resonance &mdash; One & Multi Page React Nextjs Creative Template",
 }
-export default function BrutalistPortfolioPage() {
+export default function PortfolioPage() {
   return (
     <>
       <div className='theme-brutalist'>

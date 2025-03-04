@@ -16,7 +16,7 @@ export default function Portfolio() {
             >
               <div className='col-md-5 mb-sm-30'>
                 <div className='portfolio-1-image'>
-                  <Link href={`/brutalist-portfolio-single/${elm.id}`}>
+                  <Link href={`/portfolio/${elm.id}`}>
                     <Image
                       src={elm.imgSrc}
                       loading='lazy'
@@ -30,9 +30,7 @@ export default function Portfolio() {
               <div className='col-md-7 d-flex align-items-center'>
                 <div>
                   <h3 className='portfolio-1-title font-alt mb-20'>
-                    <Link href={`/brutalist-portfolio-single/${elm.id}`}>
-                      {elm.title}
-                    </Link>
+                    <Link href={`/portfolio/${elm.id}`}>{elm.title}</Link>
                   </h3>
                   <div className='ps-md-2 ps-lg-4'>
                     <div className='row'>
@@ -42,7 +40,7 @@ export default function Portfolio() {
                     </div>
                     <div>
                       <Link
-                        href={`/brutalist-portfolio-single/${elm.id}`}
+                        href={`/portfolio/${elm.id}`}
                         className='link-hover-anim link-circle align-middle'
                         data-link-animate='y'
                       >
@@ -77,9 +75,7 @@ export default function Portfolio() {
               <div className='col-md-6 d-flex align-items-center'>
                 <div>
                   <h3 className='portfolio-1-title font-alt mb-20 ms-0'>
-                    <Link href={`/brutalist-portfolio-single/${elm.id}`}>
-                      {elm.title}
-                    </Link>
+                    <Link href={`/portfolio/${elm.id}`}>{elm.title}</Link>
                   </h3>
                   <div className='row'>
                     <div className='col-md-11 col-lg-9 col-xl-8'>
@@ -88,7 +84,7 @@ export default function Portfolio() {
                   </div>
                   <div>
                     <Link
-                      href={`/brutalist-portfolio-single/${elm.id}`}
+                      href={`/portfolio/${elm.id}`}
                       className='link-hover-anim link-circle align-middle'
                       data-link-animate='y'
                     >
@@ -115,7 +111,7 @@ export default function Portfolio() {
               </div>
               <div className='col-md-6 order-first order-md-last mb-sm-30'>
                 <div className='portfolio-1-image'>
-                  <Link href={`/brutalist-portfolio-single/${elm.id}`}>
+                  <Link href={`/portfolio/${elm.id}`}>
                     <Image
                       src={elm.imgSrc}
                       loading='lazy'
