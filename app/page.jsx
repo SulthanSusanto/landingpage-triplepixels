@@ -7,10 +7,9 @@ import dynamic from 'next/dynamic';
 import ParallaxContainer from '@/components/common/ParallaxContainer';
 
 export const metadata = {
-  title:
-    'Home 3 Main Demo MultiPage || Resonance &mdash; One & Multi Page React Nextjs Creative Template',
+  title: 'Social Media | Triple Pixels Agency',
   description:
-    'Resonance &mdash; One & Multi Page React Nextjs Creative Template',
+    'Triple Pixels Agency is a social media, digital marketing, and creative agency based in Bali. We specialize in social media management, web development, branding, photoshoots, and videography—helping your brand stand out and grow in the digital space.',
 };
 
 export default function LandingPage() {

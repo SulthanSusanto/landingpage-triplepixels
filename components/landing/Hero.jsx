@@ -34,7 +34,7 @@ export default function Hero() {
               >
                 <AnimatedText text="Based In Bali" />
 
-                <span className="wow fadeIn" data-wow-delay="1.1s">
+                {/* <span className="wow fadeIn" data-wow-delay="1.1s">
                   <Image
                     width={89}
                     height={88}
@@ -42,7 +42,7 @@ export default function Hero() {
                     className="hs-image-1"
                     alt="Image Description"
                   />
-                </span>
+                </span> */}
               </span>
             </span>
           </h1>
