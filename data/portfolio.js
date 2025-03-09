@@ -212,7 +212,7 @@ export const portfolios3 = [
   },
   {
     id: 22,
-    imgSrc: '/assets/images/triple-pixels/landing/portfolio/3.jpg',
+    imgSrc: '/assets/images/demo-brutalist/portfolio/3.jpg',
     imgWidth: 700,
     imgHeight: 848,
     title: 'Visual Stranger',
@@ -221,7 +221,7 @@ export const portfolios3 = [
   },
   {
     id: 23,
-    imgSrc: '/assets/images/triple-pixels/landing/portfolio/4.jpg',
+    imgSrc: '/assets/images/demo-brutalist/portfolio/4.jpg',
     imgWidth: 848,
     imgHeight: 700,
     title: 'Rise of Design',
@@ -230,7 +230,7 @@ export const portfolios3 = [
   },
   {
     id: 24,
-    imgSrc: '/assets/images/triple-pixels/landing/portfolio/5.jpg',
+    imgSrc: '/assets/images/demo-brutalist/portfolio/5.jpg',
     imgWidth: 700,
     imgHeight: 848,
     title: 'Amplitude',
