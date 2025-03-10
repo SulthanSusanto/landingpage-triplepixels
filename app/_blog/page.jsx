@@ -34,7 +34,7 @@ export default function BlogPage() {
               className='page-section parallax-5 light-content'
               style={{
                 backgroundImage:
-                  "url(/assets/images/demo-brutalist/section-bg-1.jpg)",
+                  "url(/assets/images/demo-brutalist/section-bg-1.png)",
               }}
               id='home'
             >
@@ -190,7 +190,7 @@ export default function BlogPage() {
                 } bg-scroll`}
                 style={{
                   backgroundImage:
-                    "url(/assets/images/demo-brutalist/section-bg-3.jpg)",
+                    "url(/assets/images/demo-brutalist/section-bg-3.png)",
                 }}
               >
                 <div

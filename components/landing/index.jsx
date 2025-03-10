@@ -59,7 +59,7 @@ export default function Home({ onePage = false, dark = false }) {
           >
             <div className='col-5 offset-7 col-sm-4 offset-sm-8'>
               <Image
-                src='/assets/images/triple-pixels/landing/about.jpg'
+                src='/assets/images/triple-pixels/about/section-2.jpg'
                 width={689}
                 height={855}
                 className='section-image-1'
@@ -71,10 +71,10 @@ export default function Home({ onePage = false, dark = false }) {
         </div>
       </section>
       <section
-        className='page-section bg-dark-1 bg-dark-alpha-70 light-content bg-scroll pb-0 z-index-1'
+        className='page-section bg-dark-1 bg-dark-alpha-30 light-content bg-scroll pb-0 z-index-1'
         style={{
           backgroundImage:
-            "url(/assets/images/demo-brutalist/section-bg-2.jpg)",
+            "url(/assets/images/demo-brutalist/section-bg-2.png)",
         }}
       >
         <Banner />
@@ -217,7 +217,7 @@ export default function Home({ onePage = false, dark = false }) {
         } bg-scroll`}
         style={{
           backgroundImage:
-            "url(/assets/images/demo-brutalist/section-bg-3.jpg)",
+            "url(/assets/images/demo-brutalist/section-bg-3.png)",
         }}
       >
         <div

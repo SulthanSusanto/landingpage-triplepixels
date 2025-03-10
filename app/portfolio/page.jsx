@@ -29,7 +29,7 @@ export default function PortfolioPage() {
               className='page-section parallax-5 light-content'
               style={{
                 backgroundImage:
-                  "url(/assets/images/demo-brutalist/section-bg-1.jpg)",
+                  "url(/assets/images/demo-brutalist/section-bg-1.png)",
               }}
               id='home'
             >
@@ -53,7 +53,7 @@ export default function PortfolioPage() {
               </div>
             </ParallaxContainer>
             <section
-              className={`page-section  scrollSpysection  ${
+              className={`page-section scrollSpysection  ${
                 dark ? "bg-dark-1 light-content" : ""
               } `}
               id='portfolio'

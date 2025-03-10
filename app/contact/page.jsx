@@ -1,52 +1,52 @@
-import AnimatedText from '@/components/common/AnimatedText';
-import Map from '@/components/common/Map';
-import Footer from '@/components/Footer';
-import Header from '@/components/Header';
-import Contact from '@/components/landing/Contact';
-import ContactDark from '@/components/landing/ContactDark';
+import AnimatedText from "@/components/common/AnimatedText"
+import Map from "@/components/common/Map"
+import Footer from "@/components/Footer"
+import Header from "@/components/Header"
+import Contact from "@/components/landing/Contact"
+import ContactDark from "@/components/landing/ContactDark"
 
-const onePage = false;
-const dark = false;
-import { brutalistMultipage } from '@/data/menu';
+const onePage = false
+const dark = false
+import { brutalistMultipage } from "@/data/menu"
 
-import dynamic from 'next/dynamic';
-import Image from 'next/image';
-import ParallaxContainer from '@/components/common/ParallaxContainer';
+import dynamic from "next/dynamic"
+import Image from "next/image"
+import ParallaxContainer from "@/components/common/ParallaxContainer"
 export const metadata = {
   title:
-    'Brutalist Contact || Resonance &mdash; One & Multi Page React Nextjs Creative Template',
+    "Brutalist Contact || Resonance &mdash; One & Multi Page React Nextjs Creative Template",
   description:
-    'Resonance &mdash; One & Multi Page React Nextjs Creative Template',
-};
+    "Resonance &mdash; One & Multi Page React Nextjs Creative Template",
+}
 export default function BrutalistContactPage() {
   return (
     <>
-      <div className="theme-brutalist">
-        <div className="page" id="top">
-          <nav className="main-nav dark transparent stick-fixed wow-menubar">
+      <div className='theme-brutalist'>
+        <div className='page' id='top'>
+          <nav className='main-nav dark transparent stick-fixed wow-menubar'>
             <Header links={brutalistMultipage} />
           </nav>
-          <main id="main">
+          <main id='main'>
             <ParallaxContainer
-              className="page-section parallax-5 light-content"
+              className='page-section parallax-5 light-content'
               style={{
                 backgroundImage:
-                  'url(/assets/images/demo-brutalist/section-bg-1.jpg)',
+                  "url(/assets/images/demo-brutalist/section-bg-1.png)",
               }}
-              id="home"
+              id='home'
             >
-              <div className="container position-relative pt-20 pt-sm-40">
-                <h1 className="hs-title-2 font-alt uppercase mb-0">
-                  <span className="wow charsAnimIn" data-splitting="chars">
-                    <AnimatedText text="Contact" />
+              <div className='container position-relative pt-20 pt-sm-40'>
+                <h1 className='hs-title-2 font-alt uppercase mb-0'>
+                  <span className='wow charsAnimIn' data-splitting='chars'>
+                    <AnimatedText text='Contact' />
                   </span>
                   <span
-                    className="section-title-image wow fadeScaleIn"
-                    data-wow-delay="0.3s"
+                    className='section-title-image wow fadeScaleIn'
+                    data-wow-delay='0.3s'
                   >
                     <Image
-                      src="/assets/images/demo-brutalist/shape-2.svg"
-                      alt=""
+                      src='/assets/images/demo-brutalist/shape-2.svg'
+                      alt=''
                       width={35}
                       height={35}
                     />
@@ -56,25 +56,25 @@ export default function BrutalistContactPage() {
             </ParallaxContainer>
             <section
               className={`page-section  scrollSpysection  ${
-                dark ? 'bg-dark-1 light-content' : ''
+                dark ? "bg-dark-1 light-content" : ""
               } `}
-              id="contact"
+              id='contact'
             >
-              <div className="container position-relative">
+              <div className='container position-relative'>
                 <div
-                  className="row mb-80 mb-md-50 wow fadeInUp"
-                  data-wow-offset="0"
+                  className='row mb-80 mb-md-50 wow fadeInUp'
+                  data-wow-offset='0'
                 >
-                  <div className="col-lg-5 mb-md-40">
-                    <p className="section-descr-large mb-0">
-                      We’re open to talk to {''}
-                      <span className="mark-decoration-2">good people</span>.
+                  <div className='col-lg-5 mb-md-40'>
+                    <p className='section-descr-large mb-0'>
+                      We’re open to talk to {""}
+                      <span className='mark-decoration-2'>good people</span>.
                       Say hello and we’ll start a productive cooperation.
                     </p>
                   </div>
 
-                  <div className="col-lg-7">
-                    <p className="mb-0">
+                  <div className='col-lg-7'>
+                    <p className='mb-0'>
                       Lorem ipsum dolor sit amet, consectetur adipiscing elit.
                       Nunc semper aliquam est, a egestas ex vestibulum ac.
                       Curabitur cursus sem vitae arcu placerat cursus. Aenean
@@ -91,11 +91,11 @@ export default function BrutalistContactPage() {
               <Map />
             </div> */}
           </main>
-          <footer className="page-section footer-1 bg-dark-1 light-content">
+          <footer className='page-section footer-1 bg-dark-1 light-content'>
             <Footer />
           </footer>
         </div>
       </div>
     </>
-  );
+  )
 }

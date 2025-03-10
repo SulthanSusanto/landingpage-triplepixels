@@ -5,7 +5,6 @@ import Hero from "@/components/landing/Hero";
 import { brutalistMultipage } from "@/data/menu";
 import dynamic from "next/dynamic";
 import ParallaxContainer from "@/components/common/ParallaxContainer";
-import Image from "next/image";
 
 export const metadata = {
   title: "Social Media | Triple Pixels Agency",
@@ -15,34 +14,31 @@ export const metadata = {
 
 export default function LandingPage() {
   return (
-    <div
-      className="coming-soon-container"
-      style={{
-        width: "100%",
-        height: "100vh",
-        display: "flex",
-        justifyContent: "center",
-        alignItems: "center",
-        backgroundColor: "#000",
-        overflow: "hidden",
-      }}
-    >
-      <div
-        style={{
-          position: "relative",
-          width: "100%",
-          height: "100%",
-        }}
-      >
-        <Image
-          src="/assets/images/triple-pixels/coming-soon.jpeg"
-          alt="Coming Soon"
-          layout="fill"
-          objectFit="cover"
-          priority
-          quality={100}
-        />
+    <>
+      <div className="theme-brutalist">
+        <div className="page" id="top">
+          <nav className="main-nav dark transparent stick-fixed wow-menubar">
+            <Header links={brutalistMultipage} />
+          </nav>
+          <main id="main">
+            <ParallaxContainer
+              className="home-section parallax-5 light-content scrollSpysection"
+              style={{
+                backgroundImage:
+                  "url(/assets/images/demo-brutalist/section-3px.jpg)",
+              }}
+              id="home"
+            >
+              <Hero />
+            </ParallaxContainer>
+
+            <Home />
+          </main>
+          <footer className="page-section footer-1 bg-dark-1 light-content">
+            <Footer />
+          </footer>
+        </div>
       </div>
-    </div>
+    </>
   );
 }

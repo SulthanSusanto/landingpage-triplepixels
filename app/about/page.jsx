@@ -29,7 +29,7 @@ export default function AboutPage() {
               className='page-section parallax-5 light-content'
               style={{
                 backgroundImage:
-                  "url(/assets/images/demo-brutalist/section-bg-1.jpg)",
+                  "url(/assets/images/demo-brutalist/section-bg-1.png)",
               }}
               id='home'
             >
@@ -65,10 +65,13 @@ export default function AboutPage() {
                       className='section-descr-large mb-60 mb-sm-40 wow fadeInUp'
                       data-wow-delay='0.1s'
                     >
-                      Resonance is a full-service creative studio creating
-                      beautiful digital experiences and products. We are an
-                      award winning studio specializing in branding, design and
-                      engineering. Our mission is to make work meaningful.
+                      Triple Pixels builds brands that demand attention. We
+                      craft bold identities, create scroll-stopping content, and
+                      develop high-performing websites that drive results. With
+                      strategic social media management, sleek web development,
+                      and powerful branding, we turn businesses into digital
+                      powerhouses. No fluff, just impact. Let&apos;s dominate
+                      the digital space.
                     </p>
                     <ul
                       className='section-features font-alt clearlist uppercase wow fadeInUp'
@@ -89,7 +92,7 @@ export default function AboutPage() {
                 >
                   <div className='col-5 offset-7 col-sm-4 offset-sm-8'>
                     <Image
-                      src='/assets/images/demo-brutalist/section-image-1.jpg'
+                      src='/assets/images/triple-pixels/about/section-2.jpg'
                       width={689}
                       height={855}
                       className='section-image-1'
@@ -101,10 +104,10 @@ export default function AboutPage() {
               </div>
             </section>
             <section
-              className='page-section bg-dark-1 bg-dark-alpha-70 light-content bg-scroll pb-0 z-index-1'
+              className='page-section bg-dark-1 bg-dark-alpha-30 light-content bg-scroll pb-0 z-index-1'
               style={{
                 backgroundImage:
-                  "url(/assets/images/demo-brutalist/section-bg-2.jpg)",
+                  "url(/assets/images/demo-brutalist/section-bg-2.png)",
               }}
             >
               <Banner />

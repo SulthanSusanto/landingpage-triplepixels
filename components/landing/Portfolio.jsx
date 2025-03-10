@@ -19,11 +19,14 @@ export default function Portfolio() {
                   <Link href={`/portfolio/${elm.id}`}>
                     <Image
                       src={elm.imgSrc}
-                      loading='lazy'
                       width={elm.imgWidth}
                       height={elm.imgHeight}
+                      style={{
+                        width: elm.imgWidth,
+                        height: elm.imgHeight,
+                        objectFit: "cover",
+                      }}
                       alt='Image Description'
-                      quality={100}
                     />
                   </Link>
                 </div>
@@ -115,11 +118,14 @@ export default function Portfolio() {
                   <Link href={`/portfolio/${elm.id}`}>
                     <Image
                       src={elm.imgSrc}
-                      loading='lazy'
                       width={elm.imgWidth}
                       height={elm.imgHeight}
+                      style={{
+                        width: elm.imgWidth,
+                        height: elm.imgHeight,
+                        objectFit: "cover",
+                      }}
                       alt='Image Description'
-                      quality={100}
                     />
                   </Link>
                 </div>
