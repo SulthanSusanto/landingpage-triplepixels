@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  3px_landingpage_dev:
+    container_name: 3px-next-dev
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - '3031:3031' # Correct port for Next.js
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped
+    networks:
+      - app_network
+
+networks:
+  app_network:
+    driver: bridge
