@@ -47,7 +47,7 @@ export const portfolioItems = [
     title: "Medium Scene",
     descr: "Branding, Design",
   },
-]
+];
 
 export const portfolios1 = [
   {
@@ -138,7 +138,7 @@ export const portfolios1 = [
     title: "Super Awards",
     description: "External Page",
   },
-]
+];
 
 export const portfolios2 = [
   {
@@ -186,7 +186,7 @@ export const portfolios2 = [
     link: "bold-portfolio-single.html",
     categories: ["design", "development"],
   },
-]
+];
 
 export const portfolios3 = [
   {
@@ -198,7 +198,7 @@ export const portfolios3 = [
     description:
       "Vacanza Tour & Travel takes you beyond Bali’s famous spots, diving into its rich traditions, hidden gems, and thrilling adventures. From sacred ceremonies to ATV rides, snorkeling, and waterfalls, experience Bali in a whole new way. ",
     projectDetails: {
-      imgHeaderDetail: "/assets/images/triple-pixels/portfolio/20/header.jpg",
+      imgHeaderDetail: "/assets/images/triple-pixels/portfolio/20/header.png",
       description: `Vacanza Tour & Travel isn’t just about Canggu, Kuta, or Uluwatu—it’s about uncovering Bali’s soul through its rich traditions, sacred ceremonies, and hidden cultural gems. From exploring ancient villages to witnessing time-honored rituals, every journey is a deeper dive into the island’s heritage.
 But culture isn’t the only adventure. Vacanza also brings you the thrill of ATV rides, snorkeling in crystal-clear waters, waterfall chasing, and more—because experiencing Bali means embracing both its beauty and excitement.
 At Triple Pixels, we help Vacanza tell these incredible stories through stunning branding, engaging content, and powerful visuals that inspire travelers to see Bali like never before.
@@ -210,14 +210,17 @@ At Triple Pixels, we help Vacanza tell these incredible stories through stunning
       additionalImages: [
         {
           id: 1,
+          isLandscape: false,
           imgSrc: "/assets/images/triple-pixels/portfolio/20/items/1.png",
         },
         {
           id: 2,
+          isLandscape: false,
           imgSrc: "/assets/images/triple-pixels/portfolio/20/items/2.jpg",
         },
         {
           id: 3,
+          isLandscape: false,
           imgSrc: "/assets/images/triple-pixels/portfolio/20/items/3.png",
         },
       ],
@@ -241,10 +244,12 @@ At Triple Pixels, we help Vacanza tell these incredible stories through stunning
       additionalImages: [
         {
           id: 1,
+          isLandscape: false,
           imgSrc: "/assets/images/triple-pixels/portfolio/21/items/1.jpg",
         },
         {
           id: 2,
+          isLandscape: false,
           imgSrc: "/assets/images/triple-pixels/portfolio/21/items/2.png",
         },
       ],
@@ -268,10 +273,12 @@ At Triple Pixels, we shape her personal brand with strategic content management,
       additionalImages: [
         {
           id: 1,
+          isLandscape: false,
           imgSrc: "/assets/images/triple-pixels/portfolio/22/items/1.jpg",
         },
         {
           id: 2,
+          isLandscape: false,
           imgSrc: "/assets/images/triple-pixels/portfolio/22/items/2.jpg",
         },
       ],
@@ -295,14 +302,17 @@ At Triple Pixels, we captured their flavors through mouthwatering food photograp
       additionalImages: [
         {
           id: 1,
+          isLandscape: false,
           imgSrc: "/assets/images/triple-pixels/portfolio/23/items/1.jpg",
         },
         {
           id: 2,
+          isLandscape: false,
           imgSrc: "/assets/images/triple-pixels/portfolio/23/items/2.jpg",
         },
         {
           id: 3,
+          isLandscape: false,
           imgSrc: "/assets/images/triple-pixels/portfolio/23/items/3.jpg",
         },
       ],
@@ -326,12 +336,47 @@ At Triple Pixels, we crafted a refined yet bold new logo—simple, sophisticated
       additionalImages: [
         {
           id: 1,
+          isLandscape: false,
           imgSrc: "/assets/images/triple-pixels/portfolio/24/items/1.jpg",
         },
       ],
     },
   },
-]
+  {
+    id: 25,
+    imgSrc: "/assets/images/triple-pixels/portfolio/25/cover.png",
+    imgWidth: 848,
+    imgHeight: 700,
+    title: "Orijuices",
+    description:
+      "Orijuices is a premium beverage brand that combines the essence of natural fruits and herbs to create refreshing and healthy drinks. With a focus on sustainability and quality, Orijuice offers a range of unique flavors that are both delicious and nutritious.",
+    projectDetails: {
+      imgHeaderDetail: "/assets/images/triple-pixels/portfolio/25/header.jpg",
+      description: `Bringing the rich tastes of Asia to every plate, Asian Spice serves up authentic dishes from across the continent. From vibrant street food to refined delicacies, every bite tells a story.
+  At Triple Pixels, we captured their flavors through mouthwatering food photography—turning every dish into a visual masterpiece that’s as irresistible as the taste.`,
+      date: "January 5th, 2025",
+      client: "Orijuices",
+      services: "Food and Beverage Photoshoot",
+      additionalImages: [
+        {
+          id: 1,
+          isLandscape: false,
+          imgSrc: "/assets/images/triple-pixels/portfolio/25/items/1.jpg",
+        },
+        {
+          id: 2,
+          isLandscape: false,
+          imgSrc: "/assets/images/triple-pixels/portfolio/25/items/2.JPG",
+        },
+        {
+          id: 3,
+          isLandscape: false,
+          imgSrc: "/assets/images/triple-pixels/portfolio/25/items/3.jpg",
+        },
+      ],
+    },
+  },
+];
 
 export const portfolios4 = [
   {
@@ -356,7 +401,7 @@ export const portfolios4 = [
     number: "Zero",
     description: "negative reviews with Resonance",
   },
-]
+];
 
 export const portfolios5 = [
   {
@@ -415,7 +460,7 @@ export const portfolios5 = [
     type: "Lightbox",
     categories: ["development"],
   },
-]
+];
 
 export const portfolios6 = [
   {
@@ -472,7 +517,7 @@ export const portfolios6 = [
     lightbox: true,
     lightboxLink: "/assets/images/demo-fancy/portfolio/project-6-large.jpg",
   },
-]
+];
 
 export const portfolios7 = [
   {
@@ -523,7 +568,7 @@ export const portfolios7 = [
     description: "Lightbox",
     dataWowDelay: "1s",
   },
-]
+];
 
 export const portfolios8 = [
   {
@@ -561,7 +606,7 @@ export const portfolios8 = [
     categories: "Design, Development",
     align: "text-center",
   },
-]
+];
 
 export const portfolios9 = [
   {
@@ -624,7 +669,7 @@ export const portfolios9 = [
     description: "Lightbox",
     isLightbox: true,
   },
-]
+];
 export const portfolios10 = [
   {
     id: 59,
@@ -668,7 +713,7 @@ export const portfolios10 = [
     title: "Design System",
     description: "Branding, Design",
   },
-]
+];
 
 export const portfolios11 = [
   {
@@ -715,7 +760,7 @@ export const portfolios11 = [
     number: "80%",
     description: "growth with Resonance",
   },
-]
+];
 
 export const portfolios12 = [
   {
@@ -806,7 +851,7 @@ export const portfolios12 = [
     title: "Super Awards",
     description: "External Page",
   },
-]
+];
 
 export const portfolios13 = [
   {
@@ -889,7 +934,7 @@ export const portfolios13 = [
     title: "White Chair",
     descr: "External Page",
   },
-]
+];
 
 export const allPortfolios = [
   ...portfolioItems,
@@ -906,4 +951,4 @@ export const allPortfolios = [
   ...portfolios11,
   ...portfolios12,
   ...portfolios13,
-]
+];
