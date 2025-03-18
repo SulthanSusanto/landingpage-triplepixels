@@ -168,12 +168,13 @@ export default async function PortfolioSinglePage(props) {
             <section className="page-section">
               <RelatedProjects8 />
             </section>
-            <>
-              {/* Divider */}
-              <hr className="mt-0 mb-0" />
-              {/* End Divider */}
-              {/* Work Navigation */}
-              <div className="work-navigation clearfix">
+
+            {/* <> */}
+            {/* Divider */}
+            {/* <hr className="mt-0 mb-0" /> */}
+            {/* End Divider */}
+            {/* Work Navigation */}
+            {/* <div className="work-navigation clearfix">
                 <Link href={`/main-portfolio-single-1/1`} className="work-prev">
                   <span>
                     <i className="icon-arrow-left2 size-14 align-middle" />
@@ -192,7 +193,7 @@ export default async function PortfolioSinglePage(props) {
                   </span>
                 </Link>
               </div>
-            </>
+            </> */}
           </main>
           <footer className="page-section footer-1 bg-dark-1 light-content">
             <Footer />

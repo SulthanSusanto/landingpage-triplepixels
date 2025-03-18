@@ -2,6 +2,8 @@ import React from 'react';
 
 import AnimatedText from '@/components/common/AnimatedText';
 import Banner from './Banner';
+import Faq from './Faq';
+import Experience from './Experience';
 import Services from './Services';
 import Portfolio from './Portfolio';
 import Contact from './Contact';
@@ -13,75 +15,214 @@ import ContactDark from './ContactDark';
 import Image from 'next/image';
 
 import { qualities } from '@/data/features';
+import { background_colors } from '@/data/colors';
 
 export default function Home({ onePage = false, dark = false }) {
   return (
     <>
-      <section
+      {/* <section
         className={`page-section  scrollSpysection pt-0 pb-0 ${
           dark ? 'bg-dark-1 light-content' : ''
         } `}
         id="about"
+      > */}
+      <section
+        className={`page-section  scrollSpysection  pb-0 ${
+          dark ? 'bg-dark-1 light-content' : ''
+        } `}
+        id="about"
       >
-        <div className="container position-relative">
-          <div className="row page-section relative z-index-1">
-            <div className="col-sm-9">
-              <h2 className="section-title-large font-alt uppercase mb-60 mb-md-50 mb-sm-30">
-                <span className="wow charsAnimInLong" data-splitting="chars">
-                  <AnimatedText text="About Triple Pixels" />
-                </span>
-              </h2>
-              <p
-                className="section-descr-large mb-60 mb-sm-40 wow fadeInUp"
-                data-wow-delay="0.1s"
-              >
-                Triple Pixels builds brands that demand attention. We craft bold
-                identities, create scroll-stopping content, and develop
-                high-performing websites that drive results. With strategic
-                social media management, sleek web development, and powerful
-                branding, we turn businesses into digital powerhouses. No fluff,
-                just impact. Let&apos;s dominate the digital space.
-              </p>
-              <ul
-                className="section-features font-alt clearlist uppercase wow fadeInUp"
-                data-wow-delay="0.2s"
-              >
-                {qualities.map((quality, index) => (
-                  <li key={index}>{quality}</li>
-                ))}
-              </ul>
+        <div className="container">
+          <div className="row">
+            <div className="col-md-5 order-last order-md-first">
+              <div className="overflow-hidden">
+                <Image
+                  width={800}
+                  height={1095}
+                  src="/assets/images/triple-pixels/about/section-2.jpg"
+                  className="w-100 wow scaleOutIn"
+                  alt="Image Description"
+                />
+              </div>
+            </div>
+            <div className="col-md-7 col-lg-6 offset-lg-1 d-flex align-items-center mb-sm-80">
+              <div className="wow fadeInUp">
+                <h2 className="section-title-medium font-alt text-outline-cont mt-20 mb-50 mb-md-30">
+                  <span className="text-outline-2" aria-hidden="true">
+                    About
+                  </span>
+                  <span className="text-outline-1 " aria-hidden="true">
+                    About
+                  </span>
+                  <span
+                    style={{ color: background_colors }}
+                    className="text-outline"
+                  >
+                    About
+                  </span>
+                </h2>
+                <p className="section-text mb-60 mb-md-40 mb-sm-30">
+                  <span
+                    style={{ backgroundColor: background_colors }}
+                    className="section-title-inline"
+                  >
+                    Who?
+                  </span>
+                  Triple Pixels is the creative force behind brands that demand
+                  attention. We craft bold identities, create scroll-stopping
+                  content, and build high-performing websites that drive real
+                  results. With strategic social media management, sleek web
+                  development, and powerful branding, we turn businesses into
+                  digital powerhouses. No fluff—just impact. Let’s dominate the
+                  digital space.
+                </p>
+                <div className="local-scroll">
+                  {onePage ? (
+                    <a
+                      href="#services"
+                      className="link-hover-anim underline align-middle"
+                      data-link-animate="y"
+                    >
+                      <span className="link-strong link-strong-unhovered">
+                        Learn more{' '}
+                        <span className="visually-hidden">about us</span>
+                      </span>
+                      <span
+                        className="link-strong link-strong-hovered"
+                        aria-hidden="true"
+                      >
+                        Learn more{' '}
+                        <span className="visually-hidden">about us</span>
+                      </span>
+                    </a>
+                  ) : (
+                    <Link
+                      href={`/about`}
+                      className="link-hover-anim underline align-middle"
+                      data-link-animate="y"
+                    >
+                      <span className="link-strong link-strong-unhovered">
+                        Learn more{' '}
+                        <span className="visually-hidden">about us</span>
+                      </span>
+                      <span
+                        className="link-strong link-strong-hovered"
+                        aria-hidden="true"
+                      >
+                        Learn more{' '}
+                        <span className="visually-hidden">about us</span>
+                      </span>
+                    </Link>
+                  )}
+                </div>
+              </div>
             </div>
           </div>
-          {/* Image */}
-          <div
-            className="row section-image-1-wrap"
-            data-rellax-y=""
-            data-rellax-speed={1}
-            data-rellax-percentage="0.3"
-          >
-            <div className="col-5 offset-7 col-sm-4 offset-sm-8">
-              <Image
-                src="/assets/images/triple-pixels/about/section-2.jpg"
-                width={689}
-                height={855}
-                className="section-image-1"
-                alt="Image Description"
-              />
-            </div>
-          </div>
-          {/* End Image */}
         </div>
       </section>
+
+      <div className="page-section overflow-hidden">
+        <Experience />
+      </div>
+
+      {/* new section */}
+
       <section
-        className="page-section bg-dark-1 bg-dark-alpha-30 light-content bg-scroll pb-0 z-index-1"
-        style={{
-          backgroundImage:
-            'url(/assets/images/demo-brutalist/section-bg-2.png)',
-        }}
+        className={`page-section  scrollSpysection  ${
+          dark ? 'bg-dark-1 light-content' : ''
+        } `}
+        id="services"
       >
-        <Banner />
+        <div className="container">
+          <div className="row">
+            <div className="col-lg-5 mb-md-80">
+              <h2 className="section-title-medium font-alt text-outline-cont mt-50 mb-50 mb-md-30">
+                <span className="text-outline-2">Services</span>
+                <span className="text-outline-1">Services</span>
+                <span
+                  style={{ color: background_colors }}
+                  className="text-outline"
+                >
+                  Services
+                </span>
+              </h2>
+              <p className="section-text mb-60 mb-md-40 mb-sm-30">
+                <span
+                  style={{ backgroundColor: background_colors }}
+                  className="section-title-inline"
+                >
+                  Why?
+                </span>{' '}
+                I use the power of design to solve complex problems and
+                cultivate business solutions.
+              </p>
+              <div className="local-scroll">
+                {onePage ? (
+                  <>
+                    {' '}
+                    <a
+                      href="#contact"
+                      className="link-hover-anim underline align-middle"
+                      data-link-animate="y"
+                    >
+                      <span className="link-strong link-strong-unhovered">
+                        Request a quote
+                      </span>
+                      <span
+                        className="link-strong link-strong-hovered"
+                        aria-hidden="true"
+                      >
+                        Request a quote
+                      </span>
+                    </a>
+                  </>
+                ) : (
+                  <>
+                    <Link
+                      href={`/contact`}
+                      className="link-hover-anim underline align-middle"
+                      data-link-animate="y"
+                    >
+                      <span className="link-strong link-strong-unhovered">
+                        Request a quote
+                      </span>
+                      <span
+                        className="link-strong link-strong-hovered"
+                        aria-hidden="true"
+                      >
+                        Request a quote
+                      </span>
+                    </Link>
+                  </>
+                )}
+              </div>
+            </div>
+            <div className="col-lg-7 col-xl-6 offset-xl-1">
+              {/* Accordion */}
+              <Faq />
+              {/* End Accordion */}
+            </div>
+          </div>
+          {/* Divider */}
+          <div className="page-section">
+            <hr
+              className={`${
+                dark ? 'white opacity-015' : 'black'
+              } black mt-0 mb-0"`}
+            />
+          </div>
+          {/* End Divider */}
+          {/* Steps */}
+
+          <Services />
+          {/* End Steps */}
+        </div>
       </section>
-      <section
+
+      <hr
+        className={`${dark ? 'white opacity-015' : 'black'} black mt-0 mb-0"`}
+      />
+      {/* <section
         className={`page-section  scrollSpysection  ${
           dark ? 'bg-dark-1 light-content' : ''
         } `}
@@ -106,8 +247,8 @@ export default function Home({ onePage = false, dark = false }) {
           </div>
           <Services />
         </div>
-      </section>
-      <hr className="mt-0 mb-0" />
+      </section> */}
+
       <section
         className={`page-section  scrollSpysection  ${
           dark ? 'bg-dark-1 light-content' : ''
@@ -211,7 +352,7 @@ export default function Home({ onePage = false, dark = false }) {
       >
         <Blog />
       </section> */}
-      <section
+      {/* <section
         className={`small-section   ${
           dark
             ? 'bg-dark-2 bg-dark-alpha-90 light-content'
@@ -221,46 +362,28 @@ export default function Home({ onePage = false, dark = false }) {
           backgroundImage:
             'url(/assets/images/demo-brutalist/section-bg-3.png)',
         }}
-      >
-        <div
+      > */}
+      {/* <div
           className={
             dark ? 'section-gradient-top-dark' : 'section-gradient-top'
           }
         />
         <div className="position-absolute top-0 start-0 w-100">
-          <div className="container">
-            {/* Horizontal Line */}
-            <hr className="black" />
-            {/* End Horizontal Line */}
-          </div>
-        </div>
-        {/* <NewsLetter />{" "} */}
-      </section>
+          <div className="container"> */}
+      {/* Horizontal Line */}
+      <hr className="black" />
+      {/* End Horizontal Line */}
+      {/* </div>
+        </div> */}
+      {/* <NewsLetter />{" "} */}
+      {/* </section> */}
       <section
         className={`page-section  scrollSpysection  ${
           dark ? 'bg-dark-1 light-content' : ''
         } `}
         id="contact"
       >
-        <div className="container position-relative">
-          <div className="row mb-80 mb-md-50">
-            <div className="col-md-5">
-              <h2 className="section-title-large font-alt uppercase mb-0 mb-sm-30">
-                <span className="wow charsAnimInLong" data-splitting="chars">
-                  Contact
-                </span>
-              </h2>
-            </div>
-            <div className="col-md-7">
-              <p className="section-descr-large mb-0 wow fadeInUp">
-                We’re open to talk to
-                <span className="mark-decoration-2">good people</span>. Just say
-                hello and we’ll start a productive cooperation.
-              </p>
-            </div>
-          </div>
-          {dark ? <ContactDark /> : <Contact />}
-        </div>
+        <Contact />
       </section>
     </>
   );

@@ -208,21 +208,21 @@ At Triple Pixels, we help Vacanza tell these incredible stories through stunning
       services:
         'Content and Social Media Management, Copywriting, Reels, and Cultural Photography',
       additionalImages: [
-        {
-          id: 1,
-          isLandscape: false,
-          imgSrc: '/assets/images/triple-pixels/portfolio/20/items/1.png',
-        },
-        {
-          id: 2,
-          isLandscape: false,
-          imgSrc: '/assets/images/triple-pixels/portfolio/20/items/2.jpg',
-        },
-        {
-          id: 3,
-          isLandscape: false,
-          imgSrc: '/assets/images/triple-pixels/portfolio/20/items/3.png',
-        },
+        // {
+        //   id: 1,
+        //   isLandscape: false,
+        //   imgSrc: '/assets/images/triple-pixels/portfolio/20/items/1.png',
+        // },
+        // {
+        //   id: 2,
+        //   isLandscape: false,
+        //   imgSrc: '/assets/images/triple-pixels/portfolio/20/items/2.jpg',
+        // },
+        // {
+        //   id: 3,
+        //   isLandscape: false,
+        //   imgSrc: '/assets/images/triple-pixels/portfolio/20/items/3.png',
+        // },
       ],
     },
   },
@@ -243,17 +243,17 @@ At Triple Pixels, we help Vacanza tell these incredible stories through stunning
       services:
         'Website Development including Ui/Ux Design, Front End, Back End',
       additionalImages: [
-        {
-          id: 1,
-          isLandscape: true,
-          imgSrc:
-            '/assets/images/triple-pixels/portfolio/lovephoria/lovephoria-1.png',
-        },
-        {
-          id: 2,
-          isLandscape: true,
-          imgSrc: '/assets/images/triple-pixels/portfolio/21/items/2.png',
-        },
+        // {
+        //   id: 1,
+        //   isLandscape: true,
+        //   imgSrc:
+        //     '/assets/images/triple-pixels/portfolio/lovephoria/lovephoria-1.png',
+        // },
+        // {
+        //   id: 2,
+        //   isLandscape: true,
+        //   imgSrc: '/assets/images/triple-pixels/portfolio/21/items/2.png',
+        // },
       ],
     },
   },
@@ -262,7 +262,7 @@ At Triple Pixels, we help Vacanza tell these incredible stories through stunning
     imgSrc: '/assets/images/triple-pixels/portfolio/ullie/ullie-cover.png',
     imgWidth: 700,
     imgHeight: 848,
-    title: 'Ullie Pane Hypnotherapy: Healing Through Words & Mind',
+    title: 'Healing Through Words & Mind',
     description:
       'Empowering minds and embracing self-love. With heartfelt content and engaging reels, Triple Pixels builds her personal brand to inspire healing and growth.',
     projectDetails: {
@@ -273,22 +273,23 @@ At Triple Pixels, we shape her personal brand with strategic content management,
       client: 'Ullie Pane Hypnotheraphy',
       services: 'Personal Branding including content, reels, and video shoot',
       additionalImages: [
-        {
-          id: 1,
-          isLandscape: false,
-          imgSrc: '/assets/images/triple-pixels/portfolio/22/items/1.jpg',
-        },
-        {
-          id: 2,
-          isLandscape: false,
-          imgSrc: '/assets/images/triple-pixels/portfolio/22/items/2.jpg',
-        },
+        // {
+        //   id: 1,
+        //   isLandscape: false,
+        //   imgSrc: '/assets/images/triple-pixels/portfolio/22/items/1.jpg',
+        // },
+        // {
+        //   id: 2,
+        //   isLandscape: false,
+        //   imgSrc: '/assets/images/triple-pixels/portfolio/22/items/2.jpg',
+        // },
       ],
     },
   },
   {
     id: 23,
-    imgSrc: '/assets/images/triple-pixels/portfolio/23/cover.jpg',
+    imgSrc:
+      '/assets/images/triple-pixels/portfolio/asian-spice/asian-spice-cover.png',
     imgWidth: 848,
     imgHeight: 700,
     title: 'Asian Spice: A Feast of Flavors',
@@ -302,21 +303,21 @@ At Triple Pixels, we captured their flavors through mouthwatering food photograp
       client: 'Asian Space Restaurant ',
       services: 'Food and Beverage Photoshoot',
       additionalImages: [
-        {
-          id: 1,
-          isLandscape: false,
-          imgSrc: '/assets/images/triple-pixels/portfolio/23/items/1.jpg',
-        },
-        {
-          id: 2,
-          isLandscape: false,
-          imgSrc: '/assets/images/triple-pixels/portfolio/23/items/2.jpg',
-        },
-        {
-          id: 3,
-          isLandscape: false,
-          imgSrc: '/assets/images/triple-pixels/portfolio/23/items/3.jpg',
-        },
+        // {
+        //   id: 1,
+        //   isLandscape: false,
+        //   imgSrc: '/assets/images/triple-pixels/portfolio/23/items/1.jpg',
+        // },
+        // {
+        //   id: 2,
+        //   isLandscape: false,
+        //   imgSrc: '/assets/images/triple-pixels/portfolio/23/items/2.jpg',
+        // },
+        // {
+        //   id: 3,
+        //   isLandscape: false,
+        //   imgSrc: '/assets/images/triple-pixels/portfolio/23/items/3.jpg',
+        // },
       ],
     },
   },
@@ -326,22 +327,22 @@ At Triple Pixels, we captured their flavors through mouthwatering food photograp
       '/assets/images/triple-pixels/portfolio/orijuice/orijuice-cover.jpg',
     imgWidth: 700,
     imgHeight: 848,
-    title: 'Viva Dash Hotel: A Bold New Look',
+    title: 'Refreshing Juice',
     description:
-      'From maroon to modern & colorful, Triple Pixels redefined the logo to match the hotel’s bold personality.',
+      'A perfect blend of fresh fruits bursting with flavor and hydration. This energizing drink is packed with vitamins, making it a delightful and healthy choice for any time of the day.',
     projectDetails: {
       imgHeaderDetail: '/assets/images/triple-pixels/portfolio/24/header.jpg',
-      description: `An icon of Seminyak’s vibrant energy, Viva Dash Hotel wanted a fresh, modern touch while staying true to its identity. The old maroon logo was transformed into a sleek, stylish, and colorful design, reflecting the hotel’s dynamic spirit.
-At Triple Pixels, we crafted a refined yet bold new logo—simple, sophisticated, and full of character, just like Viva Dash Hotel itself.`,
+      description: `An icon of Seminyak’s vibrant energy, Orijuice wanted a fresh, modern touch while staying true to its identity.`,
+
       date: 'January 5th, 2025',
-      client: 'Viva Dash Hotel',
-      services: 'Logo Redesign',
+      client: 'Orijuice',
+      services: 'Photoshoot and Social Media Management',
       additionalImages: [
-        {
-          id: 1,
-          isLandscape: false,
-          imgSrc: '/assets/images/triple-pixels/portfolio/24/items/1.jpg',
-        },
+        // {
+        //   id: 1,
+        //   isLandscape: false,
+        //   imgSrc: '/assets/images/triple-pixels/portfolio/24/items/1.jpg',
+        // },
       ],
     },
   },

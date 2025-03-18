@@ -1,103 +1,135 @@
 'use client';
 
-export default function Contact() {
+import { background_colors } from '@/data/colors';
+
+export default function Contact({ heading }) {
   return (
-    <div className="row g-0 wow fadeInUp" data-wow-delay="0.1s">
-      <div className="col-lg-5 d-flex align-items-stretch mb-md-50">
-        <div className="contact-1-left light-content">
-          <div className="p-4 p-md-5">
-            <h3 className="contact-1-title">Call Us</h3>
-            <div className="contact-1-text">+62 897 7297 873</div>
-            <div className="contact-1-link">
-              {/* Change the phone number in the "href" attribute */}
-              <a href="tel:+628977297873">Call now</a>
-            </div>
+    <div className="container">
+      <div className="row">
+        <div className="col-lg-5 mb-md-70">
+          <h2 className="section-title-medium font-alt text-outline-cont mt-20 mb-50 mb-md-30">
+            <span className="text-outline-2">
+              {heading ? heading : 'Contact Me'}
+            </span>
+            <span className="text-outline-1">
+              {heading ? heading : 'Contact Me'}
+            </span>
+            <span className="text-outline">
+              {heading ? heading : 'Contact Me'}
+            </span>
+          </h2>
+          <p className="section-text mb-60 mb-md-40 mb-sm-30">
+            <span
+              style={{ backgroundColor: background_colors }}
+              className="section-title-inline"
+            >
+              How?
+            </span>{' '}
+            Have a question? Just drop me a line via email or make a WhatsApp
+            call. I am available for new projects and interesting ideas.
+          </p>
+          <div>
+            <a
+              href="mailto:ibthemes21@gmail.com"
+              className="link-hover-anim align-middle"
+              data-link-animate="y"
+            >
+              ibthemes21@gmail.com
+            </a>
           </div>
-          <hr className="contact-1-line mt-0 mb-0" />
-          <div className="p-4 p-md-5">
-            <h3 className="contact-1-title">Address</h3>
-            <div className="contact-1-text mb-10">245 Quigley Blvd, Ste K</div>
-            <div className="contact-1-link">
-              <a href="#">See map</a>
-            </div>
-          </div>
-          <hr className="contact-1-line mt-0 mb-0" />
-          <div className="p-4 p-md-5">
-            <h3 className="contact-1-title">Email</h3>
-            <div className="contact-1-text text-break mb-10">
-              triplepixelsagency@gmail.com
-            </div>
-            <div className="contact-1-link">
-              {/* Change the email address in the "href" attribute */}
-              <a href="mailto:triplepixelsagency@gmail.com">Say hello</a>
-            </div>
+          <div>
+            <a
+              href="tel:+18376528800"
+              className="link-hover-anim align-middle"
+              data-link-animate="y"
+            >
+              +62
+            </a>
           </div>
         </div>
-      </div>
-      <div className="col-lg-7 d-flex align-items-stretch">
-        <div className="contact-1-right p-4 p-md-5">
+        <div className="col-lg-7 col-xl-6 offset-xl-1 pt-30 pt-md-0">
           {/* Contact Form */}
           <form
             onSubmit={(e) => e.preventDefault()}
-            className="form contact-form"
+            className="form contact-form wow fadeInUp"
             id="contact_form"
           >
             {/* Name */}
-            <div className="form-group">
-              <label htmlFor="name">Name</label>
-              <input
-                type="text"
-                name="name"
-                id="name"
-                className="input-lg input-circle form-control"
-                placeholder="Enter your name"
-                pattern=".{3,100}"
-                required
-                aria-required="true"
-              />
+            <div className="form-group d-block d-md-flex align-items-center">
+              <label htmlFor="name" className="mb-0 mb-sm-10 me-3">
+                Your Name
+              </label>
+              <div className="flex-grow-1">
+                <input
+                  type="text"
+                  name="name"
+                  id="name"
+                  className="input-sm form-control underline text-md-center"
+                  placeholder="Enter your name here"
+                  pattern=".{3,100}"
+                  required
+                  aria-required="true"
+                />
+              </div>
             </div>
             {/* Email */}
-            <div className="form-group">
-              <label htmlFor="email">Email</label>
-              <input
-                type="email"
-                name="email"
-                id="email"
-                className="input-lg input-circle form-control"
-                placeholder="Enter your email"
-                pattern=".{5,100}"
-                required
-                aria-required="true"
-              />
+            <div className="form-group d-block d-md-flex align-items-center">
+              <label htmlFor="email" className="mb-0 mb-sm-10 me-3">
+                Email Address
+              </label>
+              <div className="flex-grow-1">
+                <input
+                  type="email"
+                  name="email"
+                  id="email"
+                  className="input-sm form-control underline text-md-center"
+                  placeholder="Enter your email here"
+                  pattern=".{5,100}"
+                  required
+                  aria-required="true"
+                />
+              </div>
             </div>
             {/* Message */}
             <div className="form-group">
-              <label htmlFor="message">Message</label>
+              <label htmlFor="message" className="mb-sm-10">
+                What’s your question?
+              </label>
               <textarea
                 name="message"
                 id="message"
-                className="input-lg input-circle form-control"
+                className="input-sm form-control underline"
                 style={{ height: 120 }}
-                placeholder="Enter your message"
+                placeholder="Enter your message here"
                 defaultValue={''}
               />
             </div>
-            {/* Send Button */}
-            <div className="pt-20">
-              <button
-                className="submit_btn btn btn-mod btn-large btn-circle btn-hover-anim btn-full"
-                id="submit_btn"
-                aria-controls="result"
-              >
-                <span>Send Message</span>
-              </button>
-            </div>
-            {/* Inform Tip */}
-            <div className="form-tip pt-30 pt-sm-20">
-              <i className="icon-info size-16" />
-              All the fields are required. By sending the form you agree to the{' '}
-              <a href="#">Terms &amp; Conditions</a> and{' '}
-              <a href="#">Privacy Policy</a>.
+            <div className="row">
+              <div className="col-sm-5">
+                {/* Button */}
+                <button
+                  className={`submit_btn btn btn-mod btn-circle btn-white btn-ellipse`}
+                  data-btn-animate="ellipse"
+                  id="submit_btn"
+                  aria-controls="result"
+                >
+                  <span className="btn-ellipse-inner">
+                    <span className="btn-ellipse-unhovered">Send Message</span>
+                    <span className="btn-ellipse-hovered" aria-hidden="true">
+                      Send Message
+                    </span>
+                  </span>
+                </button>
+              </div>
+              <div className="col-sm-7 d-flex align-items-center">
+                {/* Inform Tip */}
+                <div className="form-tip pt-30 pt-sm-20">
+                  <i className="icon-info size-16" />
+                  All the fields are required. By sending the form you agree to
+                  the <a href="#">Terms &amp; Conditions</a> and{' '}
+                  <a href="#">Privacy Policy</a>.
+                </div>
+              </div>
             </div>
             <div
               id="result"
