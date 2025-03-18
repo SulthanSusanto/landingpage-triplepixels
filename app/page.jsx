@@ -34,7 +34,7 @@ export default function LandingPage() {
 
             <Home />
           </main>
-          <footer className="page-section footer-1 bg-dark-1 light-content">
+          <footer className="footer-1 bg-dark-1 light-content">
             <Footer />
           </footer>
         </div>

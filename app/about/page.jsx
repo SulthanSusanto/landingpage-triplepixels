@@ -1,50 +1,51 @@
-import AnimatedText from "@/components/common/AnimatedText"
-import Footer from "@/components/Footer"
-import Header from "@/components/Header"
-import Features from "@/components/landing/Features"
-import Banner from "@/components/landing/Banner"
-import { qualities } from "@/data/features"
-const onePage = false
-const dark = false
-import { brutalistMultipage } from "@/data/menu"
+import AnimatedText from "@/components/common/AnimatedText";
+import Footer from "@/components/Footer";
+import Header from "@/components/Header";
+import Features from "@/components/landing/Features";
+const onePage = false;
+const dark = false;
+import { brutalistMultipage } from "@/data/menu";
+import { background_colors } from "@/data/colors";
 
-import Image from "next/image"
-import ParallaxContainer from "@/components/common/ParallaxContainer"
+import Image from "next/image";
+import ParallaxContainer from "@/components/common/ParallaxContainer";
+import Link from "next/link";
+import Testimonials from "@/components/about/Testimonials";
 export const metadata = {
   title:
     "Brutalist About || Resonance &mdash; One & Multi Page React Nextjs Creative Template",
   description:
     "Resonance &mdash; One & Multi Page React Nextjs Creative Template",
-}
+};
 export default function AboutPage() {
   return (
     <>
-      <div className='theme-brutalist'>
-        <div className='page' id='top'>
-          <nav className='main-nav dark transparent stick-fixed wow-menubar'>
+      <div className="theme-brutalist">
+        <div className="page" id="top">
+          <nav className="main-nav dark transparent stick-fixed wow-menubar">
             <Header links={brutalistMultipage} />
           </nav>
-          <main id='main'>
+          <main id="main">
             <ParallaxContainer
-              className='page-section parallax-5 light-content'
+              className="page-section parallax-5 light-content"
               style={{
                 backgroundImage:
                   "url(/assets/images/demo-brutalist/section-bg-1.png)",
               }}
-              id='home'
+              id="home"
             >
-              <div className='container position-relative pt-20 pt-sm-40'>
-                <h1 className='hs-title-2 font-alt uppercase mb-0'>
-                  <span className='wow charsAnimIn' data-splitting='chars'>
-                    <AnimatedText text='About Studio' />
+              <div className="container position-relative pt-20 pt-sm-40">
+                <h1 className="hs-title-2 font-alt uppercase mb-0">
+                  <span className="wow charsAnimIn" data-splitting="chars">
+                    <AnimatedText text="About Studio" />
                   </span>
                   <span
-                    className='section-title-image wow fadeScaleIn'
-                    data-wow-delay='0.3s'
+                    className="section-title-image wow fadeScaleIn"
+                    data-wow-delay="0.3s"
                   >
                     <Image
-                      src='/assets/images/demo-brutalist/shape-2.svg'
-                      alt=''
+                      src="/assets/images/demo-brutalist/shape-2.svg"
+                      alt=""
                       width={35}
                       height={35}
                     />
@@ -53,79 +54,122 @@ export default function AboutPage() {
               </div>
             </ParallaxContainer>
             <section
-              className={`page-section  scrollSpysection pt-0 pb-0 ${
+              className={`page-section  scrollSpysection  pb-0 ${
                 dark ? "bg-dark-1 light-content" : ""
               } `}
-              id='about'
+              id="about"
             >
-              <div className='container position-relative'>
-                <div className='row page-section relative z-index-1'>
-                  <div className='col-sm-9'>
-                    <p
-                      className='section-descr-large mb-60 mb-sm-40 wow fadeInUp'
-                      data-wow-delay='0.1s'
-                    >
-                      Triple Pixels builds brands that demand attention. We
-                      craft bold identities, create scroll-stopping content, and
-                      develop high-performing websites that drive results. With
-                      strategic social media management, sleek web development,
-                      and powerful branding, we turn businesses into digital
-                      powerhouses. No fluff, just impact. Let&apos;s dominate
-                      the digital space.
-                    </p>
-                    <ul
-                      className='section-features font-alt clearlist uppercase wow fadeInUp'
-                      data-wow-delay='0.2s'
-                    >
-                      {qualities.map((quality, index) => (
-                        <li key={index}>{quality}</li>
-                      ))}
-                    </ul>
+              <div className="container">
+                <div className="row">
+                  <div className="col-md-5 order-last order-md-first">
+                    <div className="overflow-hidden">
+                      <Image
+                        width={800}
+                        height={1095}
+                        src="/assets/images/triple-pixels/about/section-2.jpg"
+                        className="w-100 wow scaleOutIn"
+                        alt="Image Description"
+                      />
+                    </div>
+                  </div>
+                  <div className="col-md-7 col-lg-6 offset-lg-1 d-flex align-items-center mb-sm-80">
+                    <div className="wow fadeInUp">
+                      <h2 className="section-title-medium font-alt text-outline-cont mt-20 mb-50 mb-md-30">
+                        <span className="text-outline-2" aria-hidden="true">
+                          About
+                        </span>
+                        <span className="text-outline-1 " aria-hidden="true">
+                          About
+                        </span>
+                        <span
+                          style={{ color: background_colors }}
+                          className="text-outline"
+                        >
+                          About
+                        </span>
+                      </h2>
+                      <p className="section-text mb-60 mb-md-40 mb-sm-30">
+                        <span
+                          style={{ backgroundColor: background_colors }}
+                          className="section-title-inline"
+                        >
+                          Who?
+                        </span>
+                        Triple Pixels is the creative force behind brands that
+                        demand attention. We craft bold identities, create
+                        scroll-stopping content, and build high-performing
+                        websites that drive real results. With strategic social
+                        media management, sleek web development, and powerful
+                        branding, we turn businesses into digital powerhouses.
+                        No fluff—just impact. Let’s dominate the digital space.
+                      </p>
+                      <div className="local-scroll">
+                        {onePage ? (
+                          <a
+                            href="#services"
+                            className="link-hover-anim underline align-middle"
+                            data-link-animate="y"
+                          >
+                            <span className="link-strong link-strong-unhovered">
+                              Learn more{" "}
+                              <span className="visually-hidden">about us</span>
+                            </span>
+                            <span
+                              className="link-strong link-strong-hovered"
+                              aria-hidden="true"
+                            >
+                              Learn more{" "}
+                              <span className="visually-hidden">about us</span>
+                            </span>
+                          </a>
+                        ) : (
+                          <Link
+                            href={`/about`}
+                            className="link-hover-anim underline align-middle"
+                            data-link-animate="y"
+                          >
+                            <span className="link-strong link-strong-unhovered">
+                              Learn more{" "}
+                              <span className="visually-hidden">about us</span>
+                            </span>
+                            <span
+                              className="link-strong link-strong-hovered"
+                              aria-hidden="true"
+                            >
+                              Learn more{" "}
+                              <span className="visually-hidden">about us</span>
+                            </span>
+                          </Link>
+                        )}
+                      </div>
+                    </div>
                   </div>
                 </div>
-                {/* Image */}
-                <div
-                  className='row section-image-1-wrap'
-                  data-rellax-y=''
-                  data-rellax-speed={1}
-                  data-rellax-percentage='0.3'
-                >
-                  <div className='col-5 offset-7 col-sm-4 offset-sm-8'>
-                    <Image
-                      src='/assets/images/triple-pixels/about/section-2.jpg'
-                      width={689}
-                      height={855}
-                      className='section-image-1'
-                      alt='Image Description'
-                    />
-                  </div>
-                </div>
-                {/* End Image */}
               </div>
-            </section>
-            <section
-              className='page-section bg-dark-1 bg-dark-alpha-30 light-content bg-scroll pb-0 z-index-1'
-              style={{
-                backgroundImage:
-                  "url(/assets/images/demo-brutalist/section-bg-2.png)",
-              }}
-            >
-              <Banner />
             </section>
 
             <section
               className={`page-section overflow-hidden  ${
                 dark ? "bg-dark-1 light-content" : ""
               }`}
+              id="features"
             >
               <Features />
             </section>
+            <section
+              className={`page-section ${
+                dark ? "bg-dark-1 light-content" : ""
+              } `}
+              id="testimonials"
+            >
+              <Testimonials />
+            </section>
           </main>
-          <footer className='page-section footer-1 bg-dark-1 light-content'>
+          <footer className="footer-1 bg-dark-1 light-content">
             <Footer />
           </footer>
         </div>
       </div>
     </>
-  )
+  );
 }
