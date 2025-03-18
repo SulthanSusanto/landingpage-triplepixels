@@ -1,7 +1,7 @@
-import { portfolios3 } from "@/data/portfolio";
-import React from "react";
-import Image from "next/image";
-import Link from "next/link";
+import { portfolios3 } from '@/data/portfolio';
+import React from 'react';
+import Image from 'next/image';
+import Link from 'next/link';
 
 export default function Portfolio() {
   return (
@@ -21,11 +21,6 @@ export default function Portfolio() {
                       src={elm.imgSrc}
                       width={elm.imgWidth}
                       height={elm.imgHeight}
-                      style={{
-                        width: elm.imgWidth,
-                        height: elm.imgHeight,
-                        objectFit: "cover",
-                      }}
                       alt="Image Description"
                     />
                   </Link>
@@ -49,7 +44,7 @@ export default function Portfolio() {
                         data-link-animate="y"
                       >
                         <span className="link-strong link-strong-unhovered">
-                          See more{" "}
+                          See more{' '}
                           <i
                             className="icon-arrow-right size-14"
                             aria-hidden="true"
@@ -59,7 +54,7 @@ export default function Portfolio() {
                           className="link-strong link-strong-hovered"
                           aria-hidden="true"
                         >
-                          See more{" "}
+                          See more{' '}
                           <i
                             className="icon-arrow-right size-14"
                             aria-hidden="true"
@@ -93,7 +88,7 @@ export default function Portfolio() {
                       data-link-animate="y"
                     >
                       <span className="link-strong link-strong-unhovered">
-                        See more{" "}
+                        See more{' '}
                         <i
                           className="icon-arrow-right size-14"
                           aria-hidden="true"
@@ -103,7 +98,7 @@ export default function Portfolio() {
                         className="link-strong link-strong-hovered"
                         aria-hidden="true"
                       >
-                        See more{" "}
+                        See more{' '}
                         <i
                           className="icon-arrow-right size-14"
                           aria-hidden="true"
@@ -123,7 +118,7 @@ export default function Portfolio() {
                       style={{
                         width: elm.imgWidth,
                         height: elm.imgHeight,
-                        objectFit: "cover",
+                        objectFit: 'cover',
                       }}
                       alt="Image Description"
                     />

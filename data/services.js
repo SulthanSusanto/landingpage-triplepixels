@@ -2,29 +2,29 @@ export const services = [
   {
     number: '01',
     title: 'Social Media Management',
-    image: '/assets/images/demo-brutalist/services/1.jpg',
+    image: '/assets/images/triple-pixels/services/social-media.png',
     description:
       "We provide creative content management solutions designed to showcase your brand's unique identity. From professional photography to strategic content creation, we craft engaging visuals and copy that drive audience interaction, ensuring a cohesive and impactful online presence.",
   },
   {
     number: '02',
-    title: 'Website Development',
-    image: '/assets/images/demo-brutalist/services/2.jpg',
+    title: 'Branding',
+    image: '/assets/images/triple-pixels/services/web-design.png',
     description: `We offer professional website development services, creating custom, responsive websites with user-friendly designs and efficient back-end functionality to meet your business needs.
 Designing modern, customized websites for commercial purposes or company profiles, complete with tailored features, SEO optimization, and engaging copywriting.
 `,
   },
   {
     number: '03',
-    title: 'Branding',
-    image: '/assets/images/demo-brutalist/services/3.jpg',
+    title: 'Web Design',
+    image: '/assets/images/triple-pixels/services/web-design.png',
     description:
       'We provide comprehensive branding services to establish a strong and memorable identity for your business. From logo design and brand strategy to visual identity and messaging, we create cohesive branding that reflects your values and resonates with your audience.',
   },
   {
     number: '04',
-    title: 'Photoshoot & Videoshoot',
-    image: '/assets/images/demo-brutalist/services/4.jpg',
+    title: 'Photography',
+    image: '/assets/images/triple-pixels/services/web-design.png',
     description:
       'Triple Pixels brings your products to life with high-quality photos and videos. We create stunning visuals that capture attention, tell your brand story, and drive sales. No bland visuals—just scroll-stopping content that makes your products impossible to ignore.',
   },

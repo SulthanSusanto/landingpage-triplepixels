@@ -1,18 +1,18 @@
-import AnimatedText from "@/components/common/AnimatedText";
-import Footer from "@/components/Footer";
-import Header from "@/components/Header";
-import RelatedProjects8 from "@/components/portfolio/relatedProjects/RelatedProjects8";
-import Image from "next/image";
-import { brutalistMultipage } from "@/data/menu";
-import dynamic from "next/dynamic";
-import Link from "next/link";
-import { allPortfolios } from "@/data/portfolio";
-import ParallaxContainer from "@/components/common/ParallaxContainer";
+import AnimatedText from '@/components/common/AnimatedText';
+import Footer from '@/components/Footer';
+import Header from '@/components/Header';
+import RelatedProjects8 from '@/components/portfolio/relatedProjects/RelatedProjects8';
+import Image from 'next/image';
+import { brutalistMultipage } from '@/data/menu';
+import dynamic from 'next/dynamic';
+import Link from 'next/link';
+import { allPortfolios } from '@/data/portfolio';
+import ParallaxContainer from '@/components/common/ParallaxContainer';
 export const metadata = {
   title:
-    "Brutalist Portfolio Single || Resonance &mdash; One & Multi Page React Nextjs Creative Template",
+    'Brutalist Portfolio Single || Resonance &mdash; One & Multi Page React Nextjs Creative Template',
   description:
-    "Resonance &mdash; One & Multi Page React Nextjs Creative Template",
+    'Resonance &mdash; One & Multi Page React Nextjs Creative Template',
 };
 export default async function PortfolioSinglePage(props) {
   const params = await props.params;
@@ -29,7 +29,7 @@ export default async function PortfolioSinglePage(props) {
             <ParallaxContainer
               className="page-section bg-dark-alpha-50 parallax-5 light-content"
               style={{
-                backgroundImage: `url(${portfolioItem.projectDetails.imgHeaderDetail})`,
+                backgroundImage: `url(${portfolioItem.imgSrc})`,
               }}
               id="home"
             >
@@ -43,11 +43,11 @@ export default async function PortfolioSinglePage(props) {
                   >
                     <span className="btn-animate-y">
                       <span className="btn-animate-y-1">
-                        <i className="icon-arrow-left2" aria-hidden="true"></i>{" "}
+                        <i className="icon-arrow-left2" aria-hidden="true"></i>{' '}
                         Back to portfolio
                       </span>
                       <span className="btn-animate-y-2" aria-hidden="true">
-                        <i className="icon-arrow-left2" aria-hidden="true"></i>{" "}
+                        <i className="icon-arrow-left2" aria-hidden="true"></i>{' '}
                         Back to portfolio
                       </span>
                     </span>
@@ -118,30 +118,43 @@ export default async function PortfolioSinglePage(props) {
                     </div>
                     {/* End Project Description */}
                   </div>
-                  <div className="mb-80 mb-sm-40 row">
-                    <div className="row g-4">
+                  <div className="mb-80 mb-sm-40">
+                    <div className="mb-n30">
                       {portfolioItem.projectDetails.additionalImages.map(
-                        (img) => (
-                          <div
-                            className={`${
-                              img.isLandscape ? "col-12" : "col-12 col-lg-6"
-                            } mb-30 wow fadeInUp`}
-                            key={img.id}
-                          >
-                            <Image
-                              src={img.imgSrc}
-                              alt="Image Description"
-                              width={img.isLandscape ? 1800 : 900}
-                              height={900}
-                              style={{
-                                width: img.isLandscape ? 1800 : 900,
-                                height: 900,
-                                objectFit: "cover",
-                              }}
-                              className="img-fluid"
-                            />
+                        (img, index) => (
+                          <div key={index}>
+                            {/* Photo Item */}
+                            <div key={index} className="mb-30 wow fadeInUp">
+                              <Image
+                                src={img.imgSrc}
+                                alt="Image Description"
+                                width={1700}
+                                height={900}
+                              />
+                            </div>
+                            {/* End Photo Item */}
+                            {/* Photo Item */}
+                            {/* <div className="mb-30 wow fadeInUp">
+                              <Image
+                                src="/assets/images/demo-brutalist/portfolio/project-single-2.jpg"
+                                alt="Image Description"
+                                width={1700}
+                                height={900}
+                              />
+                            </div> */}
+                            {/* End Photo Item */}
+                            {/* Photo Item */}
+                            {/* <div className="mb-30 wow fadeInUp">
+                              <Image
+                                src="/assets/images/demo-brutalist/portfolio/project-single-3.jpg"
+                                alt="Image Description"
+                                width={1700}
+                                height={900}
+                              />
+                            </div> */}
+                            ;{/* End Photo Item */}
                           </div>
-                        )
+                        ),
                       )}
                     </div>
                   </div>
@@ -174,7 +187,7 @@ export default async function PortfolioSinglePage(props) {
                 </a>
                 <Link href={`/main-portfolio-single-3/1`} className="work-next">
                   <span>
-                    Next{" "}
+                    Next{' '}
                     <i className="icon-arrow-right2 size-14 align-middle" />
                   </span>
                 </Link>
