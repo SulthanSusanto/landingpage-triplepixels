@@ -1863,7 +1863,7 @@ a.btn-mod:focus {
   display: block;
   width: 100%;
   height: 100%;
-  background: var(--color-dark-1);
+  background: #023934;
   border-radius: 50%;
   opacity: 97%;
   transition: all 0.37s var(--ease-out-short);

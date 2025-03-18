@@ -1,8 +1,9 @@
+import clsx from 'clsx';
 import React from 'react';
 
-export default function Experience() {
+export default function Experience({ className }) {
   return (
-    <div className="pt-20 pb-0 pt-md-0 pb-md-0 ">
+    <div className={clsx("pt-20 pb-0 pt-md-0 pb-md-0", className)}>
       {/* Marquee Text Line */}
       <div
         style={{ backgroundColor: '#023934' }}

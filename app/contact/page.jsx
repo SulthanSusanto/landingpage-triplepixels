@@ -1,17 +1,17 @@
 import AnimatedText from "@/components/common/AnimatedText"
-import Map from "@/components/common/Map"
+// import Map from "@/components/common/Map"
 import Footer from "@/components/Footer"
 import Header from "@/components/Header"
 import Contact from "@/components/landing/Contact"
-import ContactDark from "@/components/landing/ContactDark"
 
-const onePage = false
 const dark = false
 import { brutalistMultipage } from "@/data/menu"
 
-import dynamic from "next/dynamic"
 import Image from "next/image"
 import ParallaxContainer from "@/components/common/ParallaxContainer"
+import Experience from "@/components/landing/Experience"
+import Services from "@/components/landing/Services"
+
 export const metadata = {
   title:
     "Brutalist Contact || Resonance &mdash; One & Multi Page React Nextjs Creative Template",
@@ -84,14 +84,32 @@ export default function BrutalistContactPage() {
                     </p>
                   </div>
                 </div>
-                {dark ? <ContactDark /> : <Contact />}
+                <Contact />
+              </div>
+            </section>
+            <div className="page-section overflow-hidden ">
+              <Experience className="pt-40 pb-40" />
+            </div>
+            <section className="page-section pt-0 mt-0">
+              <div className="container">
+                <h2 className="section-title-medium font-alt text-outline-cont mt-20 mb-50 mb-md-30">
+                  <span className="text-outline-2" aria-hidden="true">
+                    How I work
+                  </span>
+                  <span className="text-outline-1" aria-hidden="true">
+                    How I work
+                  </span>
+                  <span className="text-outline">How I work</span>
+                </h2>
+
+                <Services />
               </div>
             </section>
             {/* <div className='google-map'>
               <Map />
             </div> */}
           </main>
-          <footer className='page-section footer-1 bg-dark-1 light-content'>
+          <footer className='footer-1 bg-dark-1 light-content'>
             <Footer />
           </footer>
         </div>
