@@ -232,7 +232,7 @@ At Triple Pixels, we help Vacanza tell these incredible stories through stunning
       '/assets/images/triple-pixels/portfolio/lovephoria/lovephoria-cover.png',
     imgWidth: 848,
     imgHeight: 700,
-    title: 'Lovephoria: Digital Invitations, Infinite Love',
+    title: 'Digital Invitation',
     description:
       'Seamless, elegant, and effortlessly shareable. Triple Pixels crafted a stunning website to bring every love story to life. ',
     projectDetails: {

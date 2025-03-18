@@ -115,11 +115,6 @@ export default function Portfolio() {
                       src={elm.imgSrc}
                       width={elm.imgWidth}
                       height={elm.imgHeight}
-                      style={{
-                        width: elm.imgWidth,
-                        height: elm.imgHeight,
-                        objectFit: 'cover',
-                      }}
                       alt="Image Description"
                     />
                   </Link>
