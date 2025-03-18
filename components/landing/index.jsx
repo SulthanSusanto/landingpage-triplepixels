@@ -11,7 +11,6 @@ import Contact from './Contact';
 // import Blog from "./Blog"
 
 import Link from 'next/link';
-import ContactDark from './ContactDark';
 import Image from 'next/image';
 
 import { qualities } from '@/data/features';
