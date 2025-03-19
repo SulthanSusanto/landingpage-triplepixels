@@ -47,12 +47,14 @@ export default function NotFound() {
                                 className="mi-email align-center"
                                 style={{ marginRight: "10px" }}
                               ></i>
-                              <a
-                                href="mailto:triplepixelsagency.com"
+                              <Link
+                                href="mailto:triplepixelsagency@gmail.com"
                                 className="link-hover-anim"
+                                target="_blank"
+                                rel="noopener noreferrer"
                               >
-                                triplepixelsagency.com
-                              </a>
+                                triplepixelsagency@gmail.com
+                              </Link>
                             </p>
                             <p>
                               <i

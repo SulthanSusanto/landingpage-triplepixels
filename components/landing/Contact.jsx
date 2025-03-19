@@ -1,6 +1,7 @@
-'use client';
+"use client";
 
-import { background_colors } from '@/data/colors';
+import { background_colors } from "@/data/colors";
+import Link from "next/link";
 
 export default function Contact({ heading }) {
   return (
@@ -9,13 +10,13 @@ export default function Contact({ heading }) {
         <div className="col-lg-5 mb-md-70">
           <h2 className="section-title-medium font-alt text-outline-cont mt-20 mb-50 mb-md-30">
             <span className="text-outline-2">
-              {heading ? heading : 'Contact Me'}
+              {heading ? heading : "Contact Me"}
             </span>
             <span className="text-outline-1">
-              {heading ? heading : 'Contact Me'}
+              {heading ? heading : "Contact Me"}
             </span>
             <span className="text-outline">
-              {heading ? heading : 'Contact Me'}
+              {heading ? heading : "Contact Me"}
             </span>
           </h2>
           <p className="section-text mb-60 mb-md-40 mb-sm-30">
@@ -24,27 +25,31 @@ export default function Contact({ heading }) {
               className="section-title-inline"
             >
               How?
-            </span>{' '}
+            </span>{" "}
             Have a question? Just drop me a line via email or make a WhatsApp
             call. I am available for new projects and interesting ideas.
           </p>
           <div>
-            <a
-              href="mailto:ibthemes21@gmail.com"
+            <Link
+              href="mailto:triplepixelsagency@gmail.com"
               className="link-hover-anim align-middle"
+              target="_blank"
+              rel="noopener noreferrer"
               data-link-animate="y"
             >
-              ibthemes21@gmail.com
-            </a>
+              triplepixelsagency@gmail.com
+            </Link>
           </div>
           <div>
-            <a
-              href="tel:+18376528800"
+            <Link
+              href="https://wa.me/+628977297873"
               className="link-hover-anim align-middle"
+              target="_blank"
+              rel="noopener noreferrer"
               data-link-animate="y"
             >
-              +62
-            </a>
+              +62 897-7297-873
+            </Link>
           </div>
         </div>
         <div className="col-lg-7 col-xl-6 offset-xl-1 pt-30 pt-md-0">
@@ -55,7 +60,7 @@ export default function Contact({ heading }) {
             id="contact_form"
           >
             {/* Name */}
-            <div className="form-group d-block d-md-flex align-items-center">
+            <div className="form-group d-block d-md-flex align-items-center custom-contact-form">
               <label htmlFor="name" className="mb-0 mb-sm-10 me-3">
                 Your Name
               </label>
@@ -73,7 +78,7 @@ export default function Contact({ heading }) {
               </div>
             </div>
             {/* Email */}
-            <div className="form-group d-block d-md-flex align-items-center">
+            <div className="form-group d-block d-md-flex align-items-center custom-contact-form">
               <label htmlFor="email" className="mb-0 mb-sm-10 me-3">
                 Email Address
               </label>
@@ -91,7 +96,7 @@ export default function Contact({ heading }) {
               </div>
             </div>
             {/* Message */}
-            <div className="form-group">
+            <div className="form-group custom-contact-form">
               <label htmlFor="message" className="mb-sm-10">
                 What’s your question?
               </label>
@@ -101,7 +106,7 @@ export default function Contact({ heading }) {
                 className="input-sm form-control underline"
                 style={{ height: 120 }}
                 placeholder="Enter your message here"
-                defaultValue={''}
+                defaultValue={""}
               />
             </div>
             <div className="row">
@@ -126,7 +131,7 @@ export default function Contact({ heading }) {
                 <div className="form-tip pt-30 pt-sm-20">
                   <i className="icon-info size-16" />
                   All the fields are required. By sending the form you agree to
-                  the <a href="#">Terms &amp; Conditions</a> and{' '}
+                  the <a href="#">Terms &amp; Conditions</a> and{" "}
                   <a href="#">Privacy Policy</a>.
                 </div>
               </div>
