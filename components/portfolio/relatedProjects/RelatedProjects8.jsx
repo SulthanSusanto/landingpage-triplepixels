@@ -3,7 +3,12 @@ import Image from 'next/image';
 import Link from 'next/link';
 import React from 'react';
 
-export default function RelatedProjects8() {
+export default function RelatedProjects8({ currentPortfolioId }) {
+  // Filter out the current portfolio and take the first 3 remaining items
+  const relatedProjects = portfolios3
+    .filter(item => item.id !== currentPortfolioId)
+    .slice(0, 3);
+
   return (
     <div className="container position-relative">
       <h2 className="section-title-large font-alt uppercase mb-100 mb-md-80 mb-sm-40">
@@ -14,7 +19,7 @@ export default function RelatedProjects8() {
       {/* Portfolio Grid */}
       <div>
         {/* Portfolio Item */}
-        {portfolios3.slice(0, 3).map((elm, i) => (
+        {relatedProjects.map((elm, i) => (
           <React.Fragment key={i}>
             {!(i % 2) ? (
               <div

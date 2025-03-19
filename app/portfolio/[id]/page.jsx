@@ -1,19 +1,17 @@
-import AnimatedText from "@/components/common/AnimatedText";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import RelatedProjects8 from "@/components/portfolio/relatedProjects/RelatedProjects8";
 import Image from "next/image";
 import { brutalistMultipage } from "@/data/menu";
-import dynamic from "next/dynamic";
-import Link from "next/link";
 import { allPortfolios } from "@/data/portfolio";
-import ParallaxContainer from "@/components/common/ParallaxContainer";
+import Hero from "@/components/portfolio/Hero";
 export const metadata = {
   title:
     "Brutalist Portfolio Single || Resonance &mdash; One & Multi Page React Nextjs Creative Template",
   description:
     "Resonance &mdash; One & Multi Page React Nextjs Creative Template",
 };
+
 export default async function PortfolioSinglePage(props) {
   const params = await props.params;
   const portfolioItem =
@@ -26,52 +24,7 @@ export default async function PortfolioSinglePage(props) {
             <Header links={brutalistMultipage} />
           </nav>
           <main id="main">
-            <ParallaxContainer
-              className="page-section bg-dark-alpha-50 parallax-5 light-content"
-              style={{
-                backgroundImage: `url(${portfolioItem.imgSrc})`,
-              }}
-              id="home"
-            >
-              <div className="container position-relative pt-20 pt-sm-40">
-                <div className="mb-20">
-                  <Link
-                    href="/portfolio"
-                    className="btn btn-mod btn-small btn-border-w btn-circle"
-                    data-btn-animate="y"
-                    scroll={false}
-                  >
-                    <span className="btn-animate-y">
-                      <span className="btn-animate-y-1">
-                        <i className="icon-arrow-left2" aria-hidden="true"></i>{" "}
-                        Back to portfolio
-                      </span>
-                      <span className="btn-animate-y-2" aria-hidden="true">
-                        <i className="icon-arrow-left2" aria-hidden="true"></i>{" "}
-                        Back to portfolio
-                      </span>
-                    </span>
-                  </Link>
-                </div>
-
-                <h1 className="hs-title-2 font-alt uppercase mb-0">
-                  <span className="wow charsAnimIn" data-splitting="chars">
-                    <AnimatedText text={portfolioItem.title} />
-                  </span>
-                  <span
-                    className="section-title-image wow fadeScaleIn"
-                    data-wow-delay="0.3s"
-                  >
-                    <Image
-                      src="/assets/images/demo-brutalist/shape-2.svg"
-                      alt=""
-                      width={35}
-                      height={35}
-                    />
-                  </span>
-                </h1>
-              </div>
-            </ParallaxContainer>
+            <Hero portfolioItem={portfolioItem} />
             <>
               {/* Section */}
               <section className="page-section">
@@ -166,7 +119,7 @@ export default async function PortfolioSinglePage(props) {
               {/* End Divider */}
             </>
             <section className="page-section">
-              <RelatedProjects8 />
+              <RelatedProjects8 currentPortfolioId={parseInt(params.id)} />
             </section>
 
             {/* <> */}
