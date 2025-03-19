@@ -1,23 +1,63 @@
 export const stepsData = [
   {
     number: '1',
-    title: 'Research',
-    text: 'Lorem ipsum dolor siter amet consectetur adipiscing elit sed do eiusmod tempor incididunt labore dolore magna aliqua.',
+    title: 'Face-to-Face Meeting',
+    text: 'Making sure that all the details are clear.',
   },
   {
     number: '2',
-    title: 'Design',
-    text: 'Fusce pretium turpis pharetra orci sodales auctor. Aliquam eget felis mi. Maecenas malesuada non purus at sollicitudin.',
+    title: 'Agreement Signed',
+    text: 'Having a beer together (beer is optional).',
   },
   {
     number: '3',
-    title: 'Development',
-    text: 'Vivamus at leo a felis ullamcorper consectetur elementum urna enim sagittis. Fusce hendrerit dolor sed nisi ultricies congue.',
+    title: 'Niche and Competitors Analysis',
+    text: 'Understanding your market and positioning.',
   },
   {
     number: '4',
-    title: 'Production',
-    text: 'Aliquam viverra tempus consequat vivamus sed turpis tempu euismod nibh et, euismod lorem iaculis feugiat elit ipsum dolor sit amet.',
+    title: 'Strategy and Social Media Voice Development',
+    text: 'Defining how your brand communicates online.',
+  },
+  {
+    number: '5',
+    title: 'Photoshoot and Videoshoot Done',
+    text: 'Capturing stunning visuals for your brand.',
+  },
+  {
+    number: '6',
+    title: 'Facebook, Instagram, Google Ads Campaigns Launched',
+    text: 'Targeted campaigns to reach your ideal audience.',
+  },
+  {
+    number: '7',
+    title: 'Special Secret Ingredient Tools Set Up',
+    text: 'Our special touch for optimization and automation.',
+  },
+  {
+    number: '8',
+    title: 'Boom!',
+    text: 'Your brand new social media pages redesigned and finally LIVE.',
+  },
+  {
+    number: '9',
+    title: 'Content Plan Created and Approved',
+    text: 'We know what we do, but still... You’re the boss!',
+  },
+  {
+    number: '10',
+    title: 'The Best Part',
+    text: 'Bringing you tons of traffic, followers, engagement, leads, sales.',
+  },
+  {
+    number: '11',
+    title: 'Monthly Report',
+    text: 'We show how awesome we actually are.',
+  },
+  {
+    number: '12',
+    title: 'Agreement Renewal',
+    text: 'Having a beer together (beer is a necessity — hey, we are friends now, so why not).',
   },
 ];
 

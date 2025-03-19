@@ -1,23 +1,23 @@
-import AnimatedText from "@/components/common/AnimatedText";
-import Footer from "@/components/Footer";
-import Header from "@/components/Header";
-import Services from "@/components/landing/Services";
+import AnimatedText from '@/components/common/AnimatedText';
+import Footer from '@/components/Footer';
+import Header from '@/components/Header';
+import Services from '@/components/landing/Services';
 
 const onePage = false;
 const dark = false;
-import { brutalistMultipage } from "@/data/menu";
-import dynamic from "next/dynamic";
-import Image from "next/image";
-import ParallaxContainer from "@/components/common/ParallaxContainer";
-import Experience from "@/components/landing/Experience";
-import Link from "next/link";
-import Faq from "@/components/landing/Faq";
-import { background_colors } from "@/data/colors";
+import { brutalistMultipage } from '@/data/menu';
+import dynamic from 'next/dynamic';
+import Image from 'next/image';
+import ParallaxContainer from '@/components/common/ParallaxContainer';
+import Experience from '@/components/landing/Experience';
+import Link from 'next/link';
+import Faq from '@/components/landing/Faq';
+import { background_colors } from '@/data/colors';
 export const metadata = {
   title:
-    "Brutalist Services || Resonance &mdash; One & Multi Page React Nextjs Creative Template",
+    'Brutalist Services || Resonance &mdash; One & Multi Page React Nextjs Creative Template',
   description:
-    "Resonance &mdash; One & Multi Page React Nextjs Creative Template",
+    'Resonance &mdash; One & Multi Page React Nextjs Creative Template',
 };
 export default function ServicesPage() {
   return (
@@ -32,7 +32,7 @@ export default function ServicesPage() {
               className="page-section parallax-5 light-content"
               style={{
                 backgroundImage:
-                  "url(/assets/images/demo-brutalist/section-bg-1.png)",
+                  'url(/assets/images/demo-brutalist/section-bg-1.png)',
               }}
               id="home"
             >
@@ -57,7 +57,7 @@ export default function ServicesPage() {
             </ParallaxContainer>
             <section
               className={`page-section scrollSpysection pb-0 ${
-                dark ? "bg-dark-1 light-content" : ""
+                dark ? 'bg-dark-1 light-content' : ''
               } `}
               id="services"
             >
@@ -67,7 +67,12 @@ export default function ServicesPage() {
                     <h2 className="section-title-medium font-alt text-outline-cont mt-20 mb-50 mb-md-30">
                       <span className="text-outline-2">What I do?</span>
                       <span className="text-outline-1">What I do?</span>
-                      <span className="text-outline">What I do?</span>
+                      <span
+                        style={{ color: background_colors }}
+                        className="text-outline"
+                      >
+                        What I do?
+                      </span>
                     </h2>
                     <p className="section-text mb-60 mb-md-40 mb-sm-30">
                       <span
@@ -75,7 +80,7 @@ export default function ServicesPage() {
                         style={{ backgroundColor: background_colors }}
                       >
                         Why?
-                      </span>{" "}
+                      </span>{' '}
                       I use the power of design to solve complex problems and
                       cultivate business solutions.
                     </p>
@@ -107,7 +112,7 @@ export default function ServicesPage() {
                 <div className="page-section">
                   <hr
                     className={`${
-                      dark ? "white opacity-015" : "black"
+                      dark ? 'white opacity-015' : 'black'
                     } black mt-0 mb-0"`}
                   />
                 </div>
@@ -120,7 +125,7 @@ export default function ServicesPage() {
             </section>
 
             <div className="page-section overflow-hidden">
-              <Experience />
+              {/* <Experience /> */}
             </div>
           </main>
           <footer className="footer-1 bg-dark-1 light-content">

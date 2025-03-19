@@ -1,15 +1,17 @@
-import Footer from "@/components/Footer";
-import Header from "@/components/Header";
-import RelatedProjects8 from "@/components/portfolio/relatedProjects/RelatedProjects8";
-import Image from "next/image";
-import { brutalistMultipage } from "@/data/menu";
-import { allPortfolios } from "@/data/portfolio";
-import Hero from "@/components/portfolio/Hero";
+import Footer from '@/components/Footer';
+import Header from '@/components/Header';
+import RelatedProjects8 from '@/components/portfolio/relatedProjects/RelatedProjects8';
+import Image from 'next/image';
+import { brutalistMultipage } from '@/data/menu';
+import { allPortfolios } from '@/data/portfolio';
+import Hero from '@/components/portfolio/Hero';
+import { background_colors } from '@/data/colors';
+import Link from 'next/link';
 export const metadata = {
   title:
-    "Brutalist Portfolio Single || Resonance &mdash; One & Multi Page React Nextjs Creative Template",
+    'Brutalist Portfolio Single || Resonance &mdash; One & Multi Page React Nextjs Creative Template',
   description:
-    "Resonance &mdash; One & Multi Page React Nextjs Creative Template",
+    'Resonance &mdash; One & Multi Page React Nextjs Creative Template',
 };
 
 export default async function PortfolioSinglePage(props) {
@@ -107,7 +109,7 @@ export default async function PortfolioSinglePage(props) {
                             </div> */}
                             ;{/* End Photo Item */}
                           </div>
-                        )
+                        ),
                       )}
                     </div>
                   </div>
@@ -120,6 +122,61 @@ export default async function PortfolioSinglePage(props) {
             </>
             <section className="page-section">
               <RelatedProjects8 currentPortfolioId={parseInt(params.id)} />
+
+              <div className="page-section" style={{ paddingBottom: 0 }}>
+                <div className="container text-center">
+                  <div className="row">
+                    <div className="col-md-10 offset-md-1 col-lg-8 offset-lg-2">
+                      <h2 className="section-title-medium font-alt text-outline-cont mt-20 mb-50 mb-md-30">
+                        <span className="text-outline-2" aria-hidden="true">
+                          Like what you see?
+                        </span>
+                        <span className="text-outline-1" aria-hidden="true">
+                          Like what you see?
+                        </span>
+                        <span
+                          style={{ color: background_colors }}
+                          className="text-outline"
+                        >
+                          Like what you see?
+                        </span>
+                      </h2>
+
+                      <p className="section-text mb-60 mb-md-40 mb-sm-30">
+                        <span
+                          className="section-title-inline"
+                          style={{ backgroundColor: background_colors }}
+                        >
+                          WOW!
+                        </span>{' '}
+                        Are you impressed by my portfolio of creative works? If
+                        so, I invite you to take the next step and get in touch
+                        with me. By contacting me, you can benefit from a
+                        complimentary online consultation tailored specifically
+                        to your brand.
+                      </p>
+
+                      <div className="local-scroll">
+                        <Link
+                          href="/contact"
+                          className="link-hover-anim underline align-middle"
+                          data-link-animate="y"
+                        >
+                          <span className="link-strong link-strong-unhovered">
+                            Start a Project
+                          </span>
+                          <span
+                            className="link-strong link-strong-hovered"
+                            aria-hidden="true"
+                          >
+                            Start a Project
+                          </span>
+                        </Link>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </section>
 
             {/* <> */}
