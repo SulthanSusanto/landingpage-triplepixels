@@ -1,18 +1,18 @@
-import AnimatedText from '@/components/common/AnimatedText';
-import Footer from '@/components/Footer';
-import Header from '@/components/Header';
-import RelatedProjects8 from '@/components/portfolio/relatedProjects/RelatedProjects8';
-import Image from 'next/image';
-import { brutalistMultipage } from '@/data/menu';
-import dynamic from 'next/dynamic';
-import Link from 'next/link';
-import { allPortfolios } from '@/data/portfolio';
-import ParallaxContainer from '@/components/common/ParallaxContainer';
+import AnimatedText from "@/components/common/AnimatedText";
+import Footer from "@/components/Footer";
+import Header from "@/components/Header";
+import RelatedProjects8 from "@/components/portfolio/relatedProjects/RelatedProjects8";
+import Image from "next/image";
+import { brutalistMultipage } from "@/data/menu";
+import dynamic from "next/dynamic";
+import Link from "next/link";
+import { allPortfolios } from "@/data/portfolio";
+import ParallaxContainer from "@/components/common/ParallaxContainer";
 export const metadata = {
   title:
-    'Brutalist Portfolio Single || Resonance &mdash; One & Multi Page React Nextjs Creative Template',
+    "Brutalist Portfolio Single || Resonance &mdash; One & Multi Page React Nextjs Creative Template",
   description:
-    'Resonance &mdash; One & Multi Page React Nextjs Creative Template',
+    "Resonance &mdash; One & Multi Page React Nextjs Creative Template",
 };
 export default async function PortfolioSinglePage(props) {
   const params = await props.params;
@@ -43,11 +43,11 @@ export default async function PortfolioSinglePage(props) {
                   >
                     <span className="btn-animate-y">
                       <span className="btn-animate-y-1">
-                        <i className="icon-arrow-left2" aria-hidden="true"></i>{' '}
+                        <i className="icon-arrow-left2" aria-hidden="true"></i>{" "}
                         Back to portfolio
                       </span>
                       <span className="btn-animate-y-2" aria-hidden="true">
-                        <i className="icon-arrow-left2" aria-hidden="true"></i>{' '}
+                        <i className="icon-arrow-left2" aria-hidden="true"></i>{" "}
                         Back to portfolio
                       </span>
                     </span>
@@ -154,7 +154,7 @@ export default async function PortfolioSinglePage(props) {
                             </div> */}
                             ;{/* End Photo Item */}
                           </div>
-                        ),
+                        )
                       )}
                     </div>
                   </div>
@@ -195,7 +195,7 @@ export default async function PortfolioSinglePage(props) {
               </div>
             </> */}
           </main>
-          <footer className="page-section footer-1 bg-dark-1 light-content">
+          <footer className="footer-1 bg-dark-1 light-content">
             <Footer />
           </footer>
         </div>

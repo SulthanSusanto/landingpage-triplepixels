@@ -118,7 +118,10 @@ export default function Home({ onePage = false, dark = false }) {
         </div>
       </section>
 
-      <div className="page-section overflow-hidden">
+      <div
+        className="page-section overflow-hidden"
+        style={{ paddingBottom: "80px", paddingTop: "80px" }}
+      >
         <Experience />
       </div>
 
@@ -251,6 +254,7 @@ export default function Home({ onePage = false, dark = false }) {
           dark ? "bg-dark-1 light-content" : ""
         } `}
         id="portfolio"
+        style={{ paddingBottom: 0 }}
       >
         <div className="container position-relative">
           <div className="row mb-100 mb-md-80 mb-sm-40">

@@ -81,7 +81,7 @@ export default function ServicesPage() {
                     </p>
                     <div className="local-scroll">
                       <Link
-                        href={`/bold-contact${dark ? "-dark" : ""}`}
+                        href="/contact"
                         className="link-hover-anim underline align-middle"
                         data-link-animate="y"
                       >

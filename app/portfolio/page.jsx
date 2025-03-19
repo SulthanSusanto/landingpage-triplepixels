@@ -100,7 +100,7 @@ export default function PortfolioPage() {
                 {/* Portfolio Grid */}
                 <Portfolio />
                 {/* End Portfolio Grid */}
-                <section className="page-section">
+                <div className="page-section" style={{ paddingBottom: 0 }}>
                   <div className="container text-center">
                     <div className="row">
                       <div className="col-md-10 offset-md-1 col-lg-8 offset-lg-2">
@@ -132,7 +132,7 @@ export default function PortfolioPage() {
 
                         <div className="local-scroll">
                           <Link
-                            href={`/bold-contact`}
+                            href="/contact"
                             className="link-hover-anim underline align-middle"
                             data-link-animate="y"
                           >
@@ -150,7 +150,7 @@ export default function PortfolioPage() {
                       </div>
                     </div>
                   </div>
-                </section>
+                </div>
               </div>
             </section>
           </main>

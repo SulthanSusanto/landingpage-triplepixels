@@ -124,7 +124,7 @@ export default function AboutPage() {
                           </a>
                         ) : (
                           <Link
-                            href={`/about`}
+                            href="#features"
                             className="link-hover-anim underline align-middle"
                             data-link-animate="y"
                           >
@@ -153,6 +153,7 @@ export default function AboutPage() {
                 dark ? "bg-dark-1 light-content" : ""
               }`}
               id="features"
+              style={{ paddingBottom: 0 }}
             >
               <Features />
             </section>
