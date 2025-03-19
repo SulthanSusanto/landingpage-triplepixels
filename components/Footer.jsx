@@ -18,11 +18,11 @@ export default function Footer() {
         <div className="row">
           {/* Copyright */}
           <div className="col-lg-3 text-center text-lg-start mb-md-50">
-          <div>© Triple Pixels {new Date().getFullYear()}.</div>
-          <div className="small">
-            We help businesses shine—locally and worldwide
-            {/* Made with love for <i>great people</i>. */}
-          </div>
+            <div>© Triple Pixels {new Date().getFullYear()}.</div>
+            <div className="small">
+              We help businesses shine—locally and worldwide
+              {/* Made with love for <i>great people</i>. */}
+            </div>
           </div>
           {/* End Copyright */}
           {/* Social Links */}
@@ -68,7 +68,8 @@ export default function Footer() {
           <a href="#">Privacy Policy</a>.
         </div> */}
         <div className="small">
-          Read <Link href="/terms-and-conditions">Terms &amp; Conditions</Link>.
+          Read <Link href="/terms-and-conditions">Terms &amp; Conditions</Link>{" "}
+          and <Link href="/privacy-policy">Privacy Policy</Link>.
         </div>
       </div>
       {/* End Footer Text */}
