@@ -1,20 +1,18 @@
-import React from 'react';
+import React from "react";
 
-import AnimatedText from '@/components/common/AnimatedText';
-import Banner from './Banner';
-import Faq from './Faq';
-import Experience from './Experience';
-import Services from './Services';
-import Portfolio from './Portfolio';
-import Contact from './Contact';
+import Faq from "./Faq";
+import Experience from "./Experience";
+import Services from "./Services";
+import Portfolio from "./Portfolio";
+import Contact from "./Contact";
 // import NewsLetter from "./NewsLetter"
 // import Blog from "./Blog"
 
-import Link from 'next/link';
-import Image from 'next/image';
+import Link from "next/link";
+import Image from "next/image";
 
-import { qualities } from '@/data/features';
-import { background_colors } from '@/data/colors';
+import { qualities } from "@/data/features";
+import { background_colors } from "@/data/colors";
 
 export default function Home({ onePage = false, dark = false }) {
   return (
@@ -27,7 +25,7 @@ export default function Home({ onePage = false, dark = false }) {
       > */}
       <section
         className={`page-section  scrollSpysection  pb-0 ${
-          dark ? 'bg-dark-1 light-content' : ''
+          dark ? "bg-dark-1 light-content" : ""
         } `}
         id="about"
       >
@@ -83,14 +81,14 @@ export default function Home({ onePage = false, dark = false }) {
                       data-link-animate="y"
                     >
                       <span className="link-strong link-strong-unhovered">
-                        Learn more{' '}
+                        Learn more{" "}
                         <span className="visually-hidden">about us</span>
                       </span>
                       <span
                         className="link-strong link-strong-hovered"
                         aria-hidden="true"
                       >
-                        Learn more{' '}
+                        Learn more{" "}
                         <span className="visually-hidden">about us</span>
                       </span>
                     </a>
@@ -101,14 +99,14 @@ export default function Home({ onePage = false, dark = false }) {
                       data-link-animate="y"
                     >
                       <span className="link-strong link-strong-unhovered">
-                        Learn more{' '}
+                        Learn more{" "}
                         <span className="visually-hidden">about us</span>
                       </span>
                       <span
                         className="link-strong link-strong-hovered"
                         aria-hidden="true"
                       >
-                        Learn more{' '}
+                        Learn more{" "}
                         <span className="visually-hidden">about us</span>
                       </span>
                     </Link>
@@ -128,7 +126,7 @@ export default function Home({ onePage = false, dark = false }) {
 
       <section
         className={`page-section  scrollSpysection  ${
-          dark ? 'bg-dark-1 light-content' : ''
+          dark ? "bg-dark-1 light-content" : ""
         } `}
         id="services"
       >
@@ -151,14 +149,14 @@ export default function Home({ onePage = false, dark = false }) {
                   className="section-title-inline"
                 >
                   Why?
-                </span>{' '}
+                </span>{" "}
                 I use the power of design to solve complex problems and
                 cultivate business solutions.
               </p>
               <div className="local-scroll">
                 {onePage ? (
                   <>
-                    {' '}
+                    {" "}
                     <a
                       href="#contact"
                       className="link-hover-anim underline align-middle"
@@ -206,7 +204,7 @@ export default function Home({ onePage = false, dark = false }) {
           <div className="page-section">
             <hr
               className={`${
-                dark ? 'white opacity-015' : 'black'
+                dark ? "white opacity-015" : "black"
               } black mt-0 mb-0"`}
             />
           </div>
@@ -219,7 +217,7 @@ export default function Home({ onePage = false, dark = false }) {
       </section>
 
       <hr
-        className={`${dark ? 'white opacity-015' : 'black'} black mt-0 mb-0"`}
+        className={`${dark ? "white opacity-015" : "black"} black mt-0 mb-0"`}
       />
       {/* <section
         className={`page-section  scrollSpysection  ${
@@ -250,7 +248,7 @@ export default function Home({ onePage = false, dark = false }) {
 
       <section
         className={`page-section  scrollSpysection  ${
-          dark ? 'bg-dark-1 light-content' : ''
+          dark ? "bg-dark-1 light-content" : ""
         } `}
         id="portfolio"
       >
@@ -274,7 +272,7 @@ export default function Home({ onePage = false, dark = false }) {
                 </span>
               </h2>
               <p className="section-descr-large mb-0 wow fadeInUp">
-                We believe in making{' '}
+                We believe in making{" "}
                 <span className="mark-decoration-2">the best work</span>, and
                 being the best to work with. We help brands &amp; businesses
                 stand out in the changing digital landscape.
@@ -290,7 +288,7 @@ export default function Home({ onePage = false, dark = false }) {
                     data-link-animate="y"
                   >
                     <span className="link-strong link-strong-unhovered">
-                      Get in touch{' '}
+                      Get in touch{" "}
                       <i
                         className="icon-arrow-right size-14"
                         aria-hidden="true"
@@ -300,7 +298,7 @@ export default function Home({ onePage = false, dark = false }) {
                       className="link-strong link-strong-hovered"
                       aria-hidden="true"
                     >
-                      Get in touch{' '}
+                      Get in touch{" "}
                       <i
                         className="icon-arrow-right size-14"
                         aria-hidden="true"
@@ -316,7 +314,7 @@ export default function Home({ onePage = false, dark = false }) {
                     data-link-animate="y"
                   >
                     <span className="link-strong link-strong-unhovered">
-                      See all works{' '}
+                      See all works{" "}
                       <i
                         className="icon-arrow-right size-14"
                         aria-hidden="true"
@@ -326,7 +324,7 @@ export default function Home({ onePage = false, dark = false }) {
                       className="link-strong link-strong-hovered"
                       aria-hidden="true"
                     >
-                      See all works{' '}
+                      See all works{" "}
                       <i
                         className="icon-arrow-right size-14"
                         aria-hidden="true"
@@ -378,7 +376,7 @@ export default function Home({ onePage = false, dark = false }) {
       {/* </section> */}
       <section
         className={`page-section  scrollSpysection  ${
-          dark ? 'bg-dark-1 light-content' : ''
+          dark ? "bg-dark-1 light-content" : ""
         } `}
         id="contact"
       >
