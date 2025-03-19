@@ -35,5 +35,5 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# dockerfile
-# docker-compose.yaml
+dockerfile
+docker-compose.yaml
