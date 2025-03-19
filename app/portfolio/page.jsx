@@ -12,10 +12,9 @@ import Link from 'next/link';
 import ParallaxContainer from '@/components/common/ParallaxContainer';
 import { background_colors } from '@/data/colors';
 export const metadata = {
-  title:
-    'Brutalist Portfolio || Resonance &mdash; One & Multi Page React Nextjs Creative Template',
+  title: 'Our Work | Triple Pixels Agency Portfolio',
   description:
-    'Resonance &mdash; One & Multi Page React Nextjs Creative Template',
+    "Explore our portfolio at Triple Pixels Agency. From social media management and web development to branding, photography, and videography—see how we've helped businesses grow and stand out in the digital space.",
 };
 export default function PortfolioPage() {
   return (

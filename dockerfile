@@ -28,7 +28,7 @@ COPY --from=builder /app/package.json package.json
 COPY --from=builder /app/public public
 
 # Expose the Next.js app on port 3030
-EXPOSE 3031
+EXPOSE 3030
 
 # Run the Next.js app in production mode on port 3031
-CMD ["npm", "run", "start", "--", "-p", "3031"]
+CMD ["npm", "run", "start", "--", "-p", "3030"]

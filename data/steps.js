@@ -1,63 +1,23 @@
 export const stepsData = [
   {
     number: '1',
-    title: 'Face-to-Face Meeting',
-    text: 'Making sure that all the details are clear.',
+    title: 'Research',
+    text: 'We analyze market trends and audience needs to build a solid strategy.',
   },
   {
     number: '2',
-    title: 'Agreement Signed',
-    text: 'Having a beer together (beer is optional).',
+    title: 'Design',
+    text: 'We craft visually appealing and user-friendly designs tailored to your brand.',
   },
   {
     number: '3',
-    title: 'Niche and Competitors Analysis',
-    text: 'Understanding your market and positioning.',
+    title: 'Development',
+    text: 'We turn designs into fully functional, high-performance digital solutions.',
   },
   {
     number: '4',
-    title: 'Strategy and Social Media Voice Development',
-    text: 'Defining how your brand communicates online.',
-  },
-  {
-    number: '5',
-    title: 'Photoshoot and Videoshoot Done',
-    text: 'Capturing stunning visuals for your brand.',
-  },
-  {
-    number: '6',
-    title: 'Facebook, Instagram, Google Ads Campaigns Launched',
-    text: 'Targeted campaigns to reach your ideal audience.',
-  },
-  {
-    number: '7',
-    title: 'Special Secret Ingredient Tools Set Up',
-    text: 'Our special touch for optimization and automation.',
-  },
-  {
-    number: '8',
-    title: 'Boom!',
-    text: 'Your brand new social media pages redesigned and finally LIVE.',
-  },
-  {
-    number: '9',
-    title: 'Content Plan Created and Approved',
-    text: 'We know what we do, but still... You’re the boss!',
-  },
-  {
-    number: '10',
-    title: 'The Best Part',
-    text: 'Bringing you tons of traffic, followers, engagement, leads, sales.',
-  },
-  {
-    number: '11',
-    title: 'Monthly Report',
-    text: 'We show how awesome we actually are.',
-  },
-  {
-    number: '12',
-    title: 'Agreement Renewal',
-    text: 'Having a beer together (beer is a necessity — hey, we are friends now, so why not).',
+    title: 'Production',
+    text: 'We finalize, test, and launch the project for optimal performance.',
   },
 ];
 

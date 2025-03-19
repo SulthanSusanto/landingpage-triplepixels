@@ -8,10 +8,9 @@ import Hero from '@/components/portfolio/Hero';
 import { background_colors } from '@/data/colors';
 import Link from 'next/link';
 export const metadata = {
-  title:
-    'Brutalist Portfolio Single || Resonance &mdash; One & Multi Page React Nextjs Creative Template',
+  title: 'Project Details | Triple Pixels Agency',
   description:
-    'Resonance &mdash; One & Multi Page React Nextjs Creative Template',
+    'Discover the details of our creative projects at Triple Pixels Agency. From social media campaigns and branding to web development and content production, see how we bring brands to life.',
 };
 
 export default async function PortfolioSinglePage(props) {

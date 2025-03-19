@@ -1,22 +1,22 @@
-import AnimatedText from "@/components/common/AnimatedText";
-import Footer from "@/components/Footer";
-import Header from "@/components/Header";
-import Features from "@/components/landing/Features";
+import AnimatedText from '@/components/common/AnimatedText';
+import Footer from '@/components/Footer';
+import Header from '@/components/Header';
+import Features from '@/components/landing/Features';
 const onePage = false;
 const dark = false;
-import { brutalistMultipage } from "@/data/menu";
-import { background_colors } from "@/data/colors";
+import { brutalistMultipage } from '@/data/menu';
+import { background_colors } from '@/data/colors';
 
-import Image from "next/image";
-import ParallaxContainer from "@/components/common/ParallaxContainer";
-import Link from "next/link";
-import Testimonials from "@/components/about/Testimonials";
+import Image from 'next/image';
+import ParallaxContainer from '@/components/common/ParallaxContainer';
+import Link from 'next/link';
+import Testimonials from '@/components/about/Testimonials';
 export const metadata = {
-  title:
-    "Brutalist About || Resonance &mdash; One & Multi Page React Nextjs Creative Template",
+  title: 'About Us | Triple Pixels Agency',
   description:
-    "Resonance &mdash; One & Multi Page React Nextjs Creative Template",
+    'Learn more about Triple Pixels Agency, a leading digital marketing and creative agency based in Bali. We specialize in social media management, web development, branding, paid advertising, photoshoots, and videography—helping businesses grow and thrive in the digital space.',
 };
+
 export default function AboutPage() {
   return (
     <>
@@ -30,7 +30,7 @@ export default function AboutPage() {
               className="page-section parallax-5 light-content"
               style={{
                 backgroundImage:
-                  "url(/assets/images/demo-brutalist/section-bg-1.png)",
+                  'url(/assets/images/demo-brutalist/section-bg-1.png)',
               }}
               id="home"
             >
@@ -55,7 +55,7 @@ export default function AboutPage() {
             </ParallaxContainer>
             <section
               className={`page-section  scrollSpysection  pb-0 ${
-                dark ? "bg-dark-1 light-content" : ""
+                dark ? 'bg-dark-1 light-content' : ''
               } `}
               id="about"
             >
@@ -111,14 +111,14 @@ export default function AboutPage() {
                             data-link-animate="y"
                           >
                             <span className="link-strong link-strong-unhovered">
-                              Learn more{" "}
+                              Learn more{' '}
                               <span className="visually-hidden">about us</span>
                             </span>
                             <span
                               className="link-strong link-strong-hovered"
                               aria-hidden="true"
                             >
-                              Learn more{" "}
+                              Learn more{' '}
                               <span className="visually-hidden">about us</span>
                             </span>
                           </a>
@@ -129,14 +129,14 @@ export default function AboutPage() {
                             data-link-animate="y"
                           >
                             <span className="link-strong link-strong-unhovered">
-                              Learn more{" "}
+                              Learn more{' '}
                               <span className="visually-hidden">about us</span>
                             </span>
                             <span
                               className="link-strong link-strong-hovered"
                               aria-hidden="true"
                             >
-                              Learn more{" "}
+                              Learn more{' '}
                               <span className="visually-hidden">about us</span>
                             </span>
                           </Link>
@@ -150,7 +150,7 @@ export default function AboutPage() {
 
             <section
               className={`page-section overflow-hidden  ${
-                dark ? "bg-dark-1 light-content" : ""
+                dark ? 'bg-dark-1 light-content' : ''
               }`}
               id="features"
               style={{ paddingBottom: 0 }}
@@ -159,11 +159,11 @@ export default function AboutPage() {
             </section>
             <section
               className={`page-section ${
-                dark ? "bg-dark-1 light-content" : ""
+                dark ? 'bg-dark-1 light-content' : ''
               } `}
               id="testimonials"
             >
-              <Testimonials />
+              {/* <Testimonials /> */}
             </section>
           </main>
           <footer className="footer-1 bg-dark-1 light-content">

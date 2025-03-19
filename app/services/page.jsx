@@ -14,10 +14,9 @@ import Link from 'next/link';
 import Faq from '@/components/landing/Faq';
 import { background_colors } from '@/data/colors';
 export const metadata = {
-  title:
-    'Brutalist Services || Resonance &mdash; One & Multi Page React Nextjs Creative Template',
+  title: 'Our Services | Triple Pixels Agency',
   description:
-    'Resonance &mdash; One & Multi Page React Nextjs Creative Template',
+    'Discover the services offered by Triple Pixels Agency. From social media management and digital marketing to web development, branding, photography, and videography—everything you need to elevate your brand in the digital space.',
 };
 export default function ServicesPage() {
   return (
