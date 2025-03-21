@@ -205,24 +205,25 @@ At Triple Pixels, we help Vacanza tell these incredible stories through stunning
 `,
       date: 'January 20th, 2025',
       client: 'Vacanza Tour & Travel',
-      services:
-        'Content and Social Media Management, Copywriting, Reels, and Cultural Photography',
+      instagram_name: '@vacanza_balitour',
+      instagram_link: 'https://www.instagram.com/vacanza_balitour/',
+      services: 'Social Media Management, Content Creation, Copywriting',
       additionalImages: [
-        // {
-        //   id: 1,
-        //   isLandscape: false,
-        //   imgSrc: '/assets/images/triple-pixels/portfolio/20/items/1.png',
-        // },
-        // {
-        //   id: 2,
-        //   isLandscape: false,
-        //   imgSrc: '/assets/images/triple-pixels/portfolio/20/items/2.jpg',
-        // },
-        // {
-        //   id: 3,
-        //   isLandscape: false,
-        //   imgSrc: '/assets/images/triple-pixels/portfolio/20/items/3.png',
-        // },
+        {
+          id: 1,
+          isLandscape: false,
+          imgSrc: '/assets/images/triple-pixels/portfolio/20/items/1.png',
+        },
+        {
+          id: 2,
+          isLandscape: false,
+          imgSrc: '/assets/images/triple-pixels/portfolio/20/items/2.jpg',
+        },
+        {
+          id: 3,
+          isLandscape: false,
+          imgSrc: '/assets/images/triple-pixels/portfolio/20/items/3.png',
+        },
       ],
     },
   },
