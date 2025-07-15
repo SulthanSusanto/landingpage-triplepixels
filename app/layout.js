@@ -18,6 +18,7 @@ export default function RootLayout({ children }) {
   const router = useRouter();
 
   useEffect(() => {
+    if (path === "/audit") return;
     init_wow();
     parallaxMouseMovement();
     var mainNav = document.querySelector(".main-nav");
