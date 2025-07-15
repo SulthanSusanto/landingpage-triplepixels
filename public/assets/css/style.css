@@ -12715,3 +12715,7 @@ html:not(.mobile) .owl-animate-fadeInDown {
     letter-spacing: 0.08em;
   }
 }
+
+.bg-black {
+  background-color: #000 !important;
+}
