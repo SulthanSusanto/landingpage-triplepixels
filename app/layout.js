@@ -55,6 +55,15 @@ export default function RootLayout({ children }) {
           href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500&family=Poppins&display=swap"
           rel="stylesheet"
         />
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=G-Q6RVD7TD0Z"
+        ></script>
+        <script>
+          window.dataLayer = window.dataLayer || []; function gtag()
+          {dataLayer.push(arguments)}
+          gtag('js', new Date()); gtag('config', 'G-Q6RVD7TD0Z');
+        </script>
       </head>
       <body className="appear-animate body">{children}</body>
     </html>
