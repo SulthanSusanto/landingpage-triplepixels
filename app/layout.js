@@ -12,6 +12,7 @@ import { parallaxMouseMovement, parallaxScroll } from "@/utlis/parallax";
 import "tippy.js/dist/tippy.css";
 import { init_wow } from "@/utlis/initWowjs";
 import { headerChangeOnScroll } from "@/utlis/changeHeaderOnScroll";
+import Script from "next/script";
 
 export default function RootLayout({ children }) {
   const path = usePathname();
@@ -55,15 +56,15 @@ export default function RootLayout({ children }) {
           href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500&family=Poppins&display=swap"
           rel="stylesheet"
         />
-        <script
+        <Script
           async
           src="https://www.googletagmanager.com/gtag/js?id=G-Q6RVD7TD0Z"
-        ></script>
-        <script>
-          window.dataLayer = window.dataLayer || []; function gtag()
+        ></Script>
+        <Script id="gtag-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || []; function gtag()
           {dataLayer.push(arguments)}
-          gtag('js', new Date()); gtag('config', 'G-Q6RVD7TD0Z');
-        </script>
+          gtag('js', new Date()); gtag('config', 'G-Q6RVD7TD0Z');`}
+        </Script>
       </head>
       <body className="appear-animate body">{children}</body>
     </html>
