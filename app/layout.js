@@ -5,14 +5,13 @@ import '../public/assets/css/styles.css';
 
 import 'photoswipe/dist/photoswipe.css';
 
-import { BASE_URL } from '@/config';
+import { defaultMetadata } from '@/data/metadata';
 import Script from 'next/script';
 import 'tippy.js/dist/tippy.css';
 import SiteScript from './SiteScript';
-import { defaultMetadata } from '@/data/metadata';
 
 /** Written by Greg Titan */
-export const metadata =defaultMetadata
+export const metadata = defaultMetadata;
 
 export default function RootLayout({ children }) {
 	// const path = usePathname();
@@ -64,6 +63,24 @@ export default function RootLayout({ children }) {
 					{`window.dataLayer = window.dataLayer || []; function gtag()
           {dataLayer.push(arguments)}
           gtag('js', new Date()); gtag('config', 'G-Q6RVD7TD0Z');`}
+				</Script>
+
+				<Script type="application/ld+json">
+					{`{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Triple Pixels",
+  "url": "https://triplepixels.com/",
+  "logo": "https://triplepixels.com/assets/images/triple-pixels/logo/logo-white-fix.png",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+62-897-7297-873",
+    "contactType": "customer service",
+    "areaServed": "ID",
+    "availableLanguage": ["Indonesian","en"]
+  },
+  "sameAs": "https://www.instagram.com/triplepixelsagency/"
+}`}
 				</Script>
 			</head>
 			<body className="appear-animate body">
