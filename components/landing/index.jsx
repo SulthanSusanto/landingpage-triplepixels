@@ -11,12 +11,55 @@ import Contact from "./Contact";
 import Link from "next/link";
 import Image from "next/image";
 
-import { qualities } from "@/data/features";
-import { background_colors } from "@/data/colors";
 import RollButton from "../button/RollButton";
 import RoundButton from "../button/RoundButton";
+import H2 from "../text/H2";
+import StartBadge from "../text/StartBadge";
+import { stepsData } from "@/data/steps";
+import { services } from "@/data/faqs";
 
-function AboutSection({ dark = false, onePage = false }) {
+const data = {
+  about: {
+    title: "About",
+    description:
+      "Triple Pixels is the creative force behind brands that demand attention. We craft bold identities, create scroll-stopping content, and build high-performing websites that drive real results. With strategic social media management, sleek web development, and powerful branding, we turn businesses into digital powerhouses. No fluff—just impact. Let’s dominate the digital space.",
+    imgSrc: "/assets/images/triple-pixels/about/section-2.jpg",
+  },
+  services: {
+    title: "Services",
+    description:
+      "I use the power of design to solve complex problems and cultivate business solutions.",
+    buttonText: "Request a Quote",
+    buttonHref: "#contact",
+    services: services,
+  },
+  porfolio: {
+    title: "Selected Works",
+    description: (
+      <p className="section-descr-large mb-0 wow fadeInUp">
+        We believe in making{" "}
+        <span className="mark-decoration-2">the best work</span>, and being the
+        best to work with. We help brands &amp; businesses stand out in the
+        changing digital landscape.
+      </p>
+    ),
+    buttonText: "See all works",
+    buttonHref: "/portfolio",
+  },
+  contact: {
+    title: "Contact Us",
+    description:
+      "Have a question? Just drop me a line via email or make a WhatsApp call. I am available for new projects and interesting ideas.",
+  },
+};
+
+function AboutSection({
+  title = "",
+  description = "",
+  imgSrc = "",
+  dark = false,
+  onePage = false,
+}) {
   return (
     <section
       className={`page-section  scrollSpysection  pb-0 ${
@@ -31,7 +74,7 @@ function AboutSection({ dark = false, onePage = false }) {
               <Image
                 width={800}
                 height={1095}
-                src="/assets/images/triple-pixels/about/section-2.jpg"
+                src={imgSrc}
                 className="w-100 wow scaleOutIn"
                 alt="Image Description"
               />
@@ -39,34 +82,10 @@ function AboutSection({ dark = false, onePage = false }) {
           </div>
           <div className="col-md-7 col-lg-6 offset-lg-1 d-flex align-items-center mb-sm-80">
             <div className="wow fadeInUp">
-              <h2 className="section-title-medium font-alt text-outline-cont mt-20 mb-50 mb-md-30">
-                <span className="text-outline-2" aria-hidden="true">
-                  About
-                </span>
-                <span className="text-outline-1 " aria-hidden="true">
-                  About
-                </span>
-                <span
-                  style={{ color: background_colors }}
-                  className="text-outline"
-                >
-                  About
-                </span>
-              </h2>
+              <H2 title={title} />
               <p className="section-text mb-60 mb-md-40 mb-sm-30">
-                <span
-                  style={{ backgroundColor: background_colors }}
-                  className="section-title-inline"
-                >
-                  Who?
-                </span>
-                Triple Pixels is the creative force behind brands that demand
-                attention. We craft bold identities, create scroll-stopping
-                content, and build high-performing websites that drive real
-                results. With strategic social media management, sleek web
-                development, and powerful branding, we turn businesses into
-                digital powerhouses. No fluff—just impact. Let’s dominate the
-                digital space.
+                <StartBadge>Who?</StartBadge>
+                {description}
               </p>
               <div className="local-scroll">
                 {onePage ? (
@@ -88,23 +107,7 @@ function AboutSection({ dark = false, onePage = false }) {
                     </span>
                   </a>
                 ) : (
-                  <Link
-                    href={`/about`}
-                    className="link-hover-anim underline align-middle"
-                    data-link-animate="y"
-                  >
-                    <span className="link-strong link-strong-unhovered">
-                      Learn more{" "}
-                      <span className="visually-hidden">about us</span>
-                    </span>
-                    <span
-                      className="link-strong link-strong-hovered"
-                      aria-hidden="true"
-                    >
-                      Learn more{" "}
-                      <span className="visually-hidden">about us</span>
-                    </span>
-                  </Link>
+                  <RollButton href="/about" text="Learn More" />
                 )}
               </div>
             </div>
@@ -125,7 +128,16 @@ function ExperienceSection() {
     </section>
   );
 }
-function ServicesSection({ dark = false, onePage = false }) {
+
+function ServicesSection({
+  title = "",
+  description = "",
+  buttonText = "",
+  buttonHref = "",
+  dark = false,
+  onePage = false,
+  services = [],
+}) {
   return (
     <section
       className={`page-section  scrollSpysection  ${
@@ -136,25 +148,10 @@ function ServicesSection({ dark = false, onePage = false }) {
       <div className="container">
         <div className="row">
           <div className="col-lg-5 mb-md-80">
-            <h2 className="section-title-medium font-alt text-outline-cont mt-50 mb-50 mb-md-30">
-              <span className="text-outline-2">Services</span>
-              <span className="text-outline-1">Services</span>
-              <span
-                style={{ color: background_colors }}
-                className="text-outline"
-              >
-                Services
-              </span>
-            </h2>
+            <H2 title={title} />
             <p className="section-text mb-60 mb-md-40 mb-sm-30">
-              <span
-                style={{ backgroundColor: background_colors }}
-                className="section-title-inline"
-              >
-                Why?
-              </span>{" "}
-              I use the power of design to solve complex problems and cultivate
-              business solutions.
+              <StartBadge>Why?</StartBadge>
+              {description}
             </p>
             <div className="local-scroll">
               {onePage ? (
@@ -178,14 +175,14 @@ function ServicesSection({ dark = false, onePage = false }) {
                 </>
               ) : (
                 <>
-                  <RoundButton href="/contact" text="Request a quote" />
+                  <RoundButton href={buttonHref} text={buttonText} />
                 </>
               )}
             </div>
           </div>
           <div className="col-lg-7 col-xl-6 offset-xl-1">
             {/* Accordion */}
-            <Faq />
+            <Faq faqs={services} />
             {/* End Accordion */}
           </div>
         </div>
@@ -200,14 +197,21 @@ function ServicesSection({ dark = false, onePage = false }) {
         {/* End Divider */}
         {/* Steps */}
 
-        <Services />
+        <Services steps={stepsData} />
         {/* End Steps */}
       </div>
     </section>
   );
 }
 
-function PortfolioSection({ dark = false, onePage = false }) {
+function PortfolioSection({
+  title = "",
+  description,
+  buttonText = "",
+  buttonHref = "#",
+  dark = false,
+  onePage = false,
+}) {
   return (
     <section
       className={`page-section  scrollSpysection  ${
@@ -235,33 +239,8 @@ function PortfolioSection({ dark = false, onePage = false }) {
             />
           </span>
         </h2> */}
-            <h2 className="section-title-medium font-alt text-outline-cont mt-20 mb-50 mb-md-30">
-              <span className="text-outline-2">Selected Works</span>
-              <span className="text-outline-1">Selected Works</span>
-              <span
-                style={{ color: background_colors }}
-                className="text-outline"
-              >
-                Selected Works
-              </span>
-              {/* <span
-            className="section-title-image wow fadeIn"
-            data-wow-delay="0.6s"
-          >
-            <Image
-              src="/assets/images/demo-brutalist/shape-1.svg"
-              width={35}
-              height={35}
-              alt=""
-            />
-          </span> */}
-            </h2>
-            <p className="section-descr-large mb-0 wow fadeInUp">
-              We believe in making{" "}
-              <span className="mark-decoration-2">the best work</span>, and
-              being the best to work with. We help brands &amp; businesses stand
-              out in the changing digital landscape.
-            </p>
+            <H2 title={title} />
+            {description}
           </div>
           <div className="col-md-4 col-lg-3 text-end pt-20 pt-md-10 pt-sm-0 local-scroll">
             {/* brutalist-portfolio */}
@@ -294,12 +273,12 @@ function PortfolioSection({ dark = false, onePage = false }) {
             ) : (
               <>
                 <Link
-                  href="/portfolio"
+                  href={buttonHref}
                   className="link-hover-anim align-middle"
                   data-link-animate="y"
                 >
                   <span className="link-strong link-strong-unhovered">
-                    See all works{" "}
+                    {buttonText}{" "}
                     <i
                       className="icon-arrow-right size-14"
                       aria-hidden="true"
@@ -309,7 +288,7 @@ function PortfolioSection({ dark = false, onePage = false }) {
                     className="link-strong link-strong-hovered"
                     aria-hidden="true"
                   >
-                    See all works{" "}
+                    {buttonText}{" "}
                     <i
                       className="icon-arrow-right size-14"
                       aria-hidden="true"
@@ -329,7 +308,12 @@ function PortfolioSection({ dark = false, onePage = false }) {
   );
 }
 
-function ContactSection({ dark = false, onePage = false }) {
+function ContactSection({
+  dark = false,
+  onePage = false,
+  heading = "",
+  description = "",
+}) {
   return (
     <section
       className={`page-section  scrollSpysection  ${
@@ -337,7 +321,7 @@ function ContactSection({ dark = false, onePage = false }) {
       } `}
       id="contact"
     >
-      <Contact />
+      <Contact heading={heading} description={description} />
     </section>
   );
 }
@@ -351,13 +335,21 @@ export default function Home({ onePage = false, dark = false }) {
         id="about"
       > */}
 
-      <AboutSection />
+      <AboutSection
+        title={data.about.title}
+        description={data.about.description}
+        imgSrc={data.about.imgSrc}
+      />
 
       <ExperienceSection />
-
       {/* new section */}
-
-      <ServicesSection />
+      <ServicesSection
+        title={data.services.title}
+        description={data.services.description}
+        buttonText={data.services.buttonText}
+        buttonHref={data.services.buttonHref}
+        services={data.services.services}
+      />
 
       <hr
         className={`${dark ? "white opacity-015" : "black"} black mt-0 mb-0"`}
@@ -388,7 +380,12 @@ export default function Home({ onePage = false, dark = false }) {
           <Services />
         </div>
       </section> */}
-      <PortfolioSection />
+      <PortfolioSection
+        title={data.porfolio.title}
+        description={data.porfolio.description}
+        buttonText={data.porfolio.buttonText}
+        buttonHref={data.porfolio.buttonHref}
+      />
 
       {/* <section
         className={`page-section   scrollSpysection  ${
@@ -423,7 +420,10 @@ export default function Home({ onePage = false, dark = false }) {
         </div> */}
       {/* <NewsLetter />{" "} */}
       {/* </section> */}
-      <ContactSection />
+      <ContactSection
+        heading={data.contact.title}
+        description={data.contact.description}
+      />
     </>
   );
 }

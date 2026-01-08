@@ -1,4 +1,4 @@
-export const faqs = [
+export const services = [
   {
     id: 1,
     question: "01. Social Media Management",

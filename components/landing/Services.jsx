@@ -1,8 +1,8 @@
-import { background_colors } from '@/data/colors';
-import { stepsData } from '@/data/steps';
-import React from 'react';
+import { background_colors } from "@/data/colors";
+import { stepsData } from "@/data/steps";
+import React from "react";
 
-export default function Services() {
+export default function Services({ steps = [] }) {
   return (
     <div className="row g-5">
       {stepsData.map((step, index) => (
@@ -13,7 +13,7 @@ export default function Services() {
               className="steps-1-number"
             >
               {step.number}
-            </span>{' '}
+            </span>{" "}
             {step.title}
           </h3>
           <div className="steps-1-text">{step.text}</div>

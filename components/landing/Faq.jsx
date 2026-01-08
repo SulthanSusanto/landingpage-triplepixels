@@ -1,9 +1,9 @@
 "use client";
-import { faqs } from "@/data/faqs";
+import { services } from "@/data/faqs";
 import React, { useEffect, useRef, useState } from "react";
 import RollButton from "../button/RollButton";
 
-export default function Faq() {
+export default function Faq({ faqs = services }) {
   const questionRefs = useRef([]);
   const answerRefs = useRef([]);
   const [currentIndex, setCurrentIndex] = useState(-1);
