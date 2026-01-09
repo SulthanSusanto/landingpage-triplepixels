@@ -12,6 +12,7 @@ import ParallaxContainer from "@/components/common/ParallaxContainer";
 import { background_colors } from "@/data/colors";
 import MainLayout from "@/layout/MainLayout";
 import H1 from "@/components/text/H1";
+import H2 from "@/components/text/H2";
 export const metadata = {
   title: "Our Work | Triple Pixels Agency Portfolio",
   description:
@@ -83,20 +84,7 @@ export default function PortfolioPage() {
             <div className="container text-center">
               <div className="row">
                 <div className="col-md-10 offset-md-1 col-lg-8 offset-lg-2">
-                  <h2 className="section-title-medium font-alt text-outline-cont mt-20 mb-50 mb-md-30">
-                    <span className="text-outline-2" aria-hidden="true">
-                      Like what you see?
-                    </span>
-                    <span className="text-outline-1" aria-hidden="true">
-                      Like what you see?
-                    </span>
-                    <span
-                      style={{ color: background_colors }}
-                      className="text-outline"
-                    >
-                      Like what you see?
-                    </span>
-                  </h2>
+                  <H2>Like what you see?</H2>
 
                   <p className="section-text mb-60 mb-md-40 mb-sm-30">
                     <span

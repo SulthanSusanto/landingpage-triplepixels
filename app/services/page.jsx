@@ -10,6 +10,7 @@ import Faq from "@/components/landing/Faq";
 import { background_colors } from "@/data/colors";
 import MainLayout from "@/layout/MainLayout";
 import H1 from "@/components/text/H1";
+import H2 from "@/components/text/H2";
 
 export const metadata = {
   title: "Our Services | Triple Pixels Agency",
@@ -41,16 +42,7 @@ export default function ServicesPage() {
         <div className="container">
           <div className="row">
             <div className="col-lg-5 mb-md-80">
-              <h2 className="section-title-medium font-alt text-outline-cont mt-20 mb-50 mb-md-30">
-                <span className="text-outline-2">What I do?</span>
-                <span className="text-outline-1">What I do?</span>
-                <span
-                  style={{ color: background_colors }}
-                  className="text-outline"
-                >
-                  What I do?
-                </span>
-              </h2>
+              <H2>What We Do?</H2>
               <p className="section-text mb-60 mb-md-40 mb-sm-30">
                 <span
                   className="section-title-inline"
