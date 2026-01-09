@@ -3,13 +3,12 @@ import Portfolio from "@/components/landing/Portfolio";
 const onePage = false;
 const dark = false;
 
-import ParallaxContainer from "@/components/common/ParallaxContainer";
 import { background_colors } from "@/data/colors";
 import MainLayout from "@/layout/MainLayout";
-import H1 from "@/components/text/H1";
 import H2 from "@/components/text/H2";
 import ArrowButton from "@/components/button/ArrowButton";
 import RollButton from "@/components/button/RollButton";
+import PageHero from "@/containers/PageHero";
 export const metadata = {
   title: "Our Work | Triple Pixels Agency Portfolio",
   description:
@@ -18,18 +17,8 @@ export const metadata = {
 export default function PortfolioPage() {
   return (
     <MainLayout>
-      <ParallaxContainer
-        className="page-section parallax-5 light-content"
-        style={{
-          backgroundImage:
-            "url(/assets/images/demo-brutalist/section-bg-1.png)",
-        }}
-        id="home"
-      >
-        <div className="container position-relative pt-20 pt-sm-40">
-          <H1>Selected Works</H1>
-        </div>
-      </ParallaxContainer>
+      <PageHero title="Selected Works" id="hero" />
+
       <section
         className={`page-section scrollSpysection  ${
           dark ? "bg-dark-1 light-content" : ""

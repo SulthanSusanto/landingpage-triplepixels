@@ -1,16 +1,13 @@
-import AnimatedText from "@/components/common/AnimatedText";
 import Services from "@/components/landing/Services";
 
 const onePage = false;
 const dark = false;
-import Image from "next/image";
-import ParallaxContainer from "@/components/common/ParallaxContainer";
 import Link from "next/link";
 import Faq from "@/components/landing/Faq";
 import { background_colors } from "@/data/colors";
 import MainLayout from "@/layout/MainLayout";
-import H1 from "@/components/text/H1";
 import H2 from "@/components/text/H2";
+import PageHero from "@/containers/PageHero";
 
 export const metadata = {
   title: "Our Services | Triple Pixels Agency",
@@ -21,18 +18,8 @@ export const metadata = {
 export default function ServicesPage() {
   return (
     <MainLayout>
-      <ParallaxContainer
-        className="page-section parallax-5 light-content"
-        style={{
-          backgroundImage:
-            "url(/assets/images/demo-brutalist/section-bg-1.png)",
-        }}
-        id="home"
-      >
-        <div className="container position-relative pt-20 pt-sm-40">
-          <H1>Our Services</H1>
-        </div>
-      </ParallaxContainer>
+      <PageHero title="Services" id="hero" />
+
       <section
         className={`page-section scrollSpysection pb-0 ${
           dark ? "bg-dark-1 light-content" : ""

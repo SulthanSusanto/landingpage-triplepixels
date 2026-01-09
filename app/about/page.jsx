@@ -4,11 +4,10 @@ const dark = false;
 import { background_colors } from "@/data/colors";
 
 import Image from "next/image";
-import ParallaxContainer from "@/components/common/ParallaxContainer";
 import MainLayout from "@/layout/MainLayout";
-import H1 from "@/components/text/H1";
 import H2 from "@/components/text/H2";
 import RollButton from "@/components/button/RollButton";
+import PageHero from "@/containers/PageHero";
 
 export const metadata = {
   title: "About Us | Triple Pixels Agency",
@@ -19,18 +18,8 @@ export const metadata = {
 export default function AboutPage() {
   return (
     <MainLayout>
-      <ParallaxContainer
-        className="page-section parallax-5 light-content"
-        style={{
-          backgroundImage:
-            "url(/assets/images/demo-brutalist/section-bg-1.png)",
-        }}
-        id="home"
-      >
-        <div className="container position-relative pt-20 pt-sm-40">
-          <H1>About Studio</H1>
-        </div>
-      </ParallaxContainer>
+      <PageHero title="About Studio" id="hero" />
+
       <section
         className={`page-section  scrollSpysection  pb-0 ${
           dark ? "bg-dark-1 light-content" : ""

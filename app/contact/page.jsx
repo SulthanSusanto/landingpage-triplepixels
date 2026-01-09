@@ -3,13 +3,11 @@ import Contact from "@/components/landing/Contact";
 
 const dark = false;
 
-import Image from "next/image";
-import ParallaxContainer from "@/components/common/ParallaxContainer";
 import Experience from "@/components/landing/Experience";
 import Services from "@/components/landing/Services";
 import MainLayout from "@/layout/MainLayout";
-import H1 from "@/components/text/H1";
 import H2 from "@/components/text/H2";
+import PageHero from "@/containers/PageHero";
 
 const data = {
   contact: {
@@ -27,18 +25,8 @@ export const metadata = {
 export default function BrutalistContactPage() {
   return (
     <MainLayout>
-      <ParallaxContainer
-        className="page-section parallax-5 light-content"
-        style={{
-          backgroundImage:
-            "url(/assets/images/demo-brutalist/section-bg-1.png)",
-        }}
-        id="home"
-      >
-        <div className="container position-relative pt-20 pt-sm-40">
-          <H1>Contact</H1>
-        </div>
-      </ParallaxContainer>
+      <PageHero title="Contact" id="hero" />
+
       <section
         className={`page-section  scrollSpysection  ${
           dark ? "bg-dark-1 light-content" : ""

@@ -1,10 +1,6 @@
-import AnimatedText from "@/components/common/AnimatedText";
-import ParallaxContainer from "@/components/common/ParallaxContainer";
-import Image from "next/image";
-
 const dark = false;
 import MainLayout from "@/layout/MainLayout";
-import H1 from "@/components/text/H1";
+import PageHero from "@/containers/PageHero";
 
 export const metadata = {
   title: "Privacy Policy || Triple Pixels - Web Design and Development",
@@ -14,18 +10,7 @@ export const metadata = {
 function PrivacyPolicy() {
   return (
     <MainLayout>
-      <ParallaxContainer
-        className="page-section parallax-5 light-content"
-        style={{
-          backgroundImage:
-            "url(/assets/images/demo-brutalist/section-bg-1.png)",
-        }}
-        id="home"
-      >
-        <div className="container position-relative pt-20 pt-sm-40">
-          <H1>Privacy Policy</H1>
-        </div>
-      </ParallaxContainer>
+      <PageHero title="Privacy Policy" id="hero" />
 
       <section
         className={`page-section scrollSpysection ${

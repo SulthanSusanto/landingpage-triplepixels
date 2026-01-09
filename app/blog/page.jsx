@@ -1,4 +1,3 @@
-import AnimatedText from "@/components/common/AnimatedText";
 import Pagination from "@/components/common/Pagination";
 import NewsLetter from "@/components/landing/NewsLetter";
 import { archiveLinks } from "@/data/archeve";
@@ -10,8 +9,8 @@ const dark = false;
 import { tags } from "@/data/tags";
 import Image from "next/image";
 import Link from "next/link";
-import ParallaxContainer from "@/components/common/ParallaxContainer";
 import MainLayout from "@/layout/MainLayout";
+import PageHero from "@/containers/PageHero";
 export const metadata = {
   title:
     "Brutalist Blog || Resonance &mdash; One & Multi Page React Nextjs Creative Template",
@@ -21,33 +20,8 @@ export const metadata = {
 export default function BlogPage() {
   return (
     <MainLayout>
-      <ParallaxContainer
-        className="page-section parallax-5 light-content"
-        style={{
-          backgroundImage:
-            "url(/assets/images/demo-brutalist/section-bg-1.png)",
-        }}
-        id="home"
-      >
-        <div className="container position-relative pt-20 pt-sm-40">
-          <h1 className="hs-title-2 font-alt uppercase mb-0">
-            <span className="wow charsAnimIn" data-splitting="chars">
-              <AnimatedText text="LATEST NEWS" />
-            </span>
-            <span
-              className="section-title-image wow fadeScaleIn"
-              data-wow-delay="0.3s"
-            >
-              <Image
-                src="/assets/images/demo-brutalist/shape-2.svg"
-                alt=""
-                width={35}
-                height={35}
-              />
-            </span>
-          </h1>
-        </div>
-      </ParallaxContainer>
+      <PageHero title="Latest News" id="hero" />
+
       <>
         {/* Blog Section */}
         <section className="page-section" id="blog">
