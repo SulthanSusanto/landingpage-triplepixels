@@ -1,10 +1,7 @@
-import Footer from "@/components/Footer";
-import Header from "@/components/Header";
 import Home from "@/components/landing";
 import Hero from "@/components/landing/Hero";
-import { brutalistMultipage } from "@/data/menu";
-import dynamic from "next/dynamic";
 import ParallaxContainer from "@/components/common/ParallaxContainer";
+import MainLayout from "@/layout/MainLayout";
 
 export const metadata = {
   title: "Digital Marketing | Triple Pixels Agency",
@@ -17,30 +14,18 @@ export const metadata = {
 
 export default function LandingPage() {
   return (
-    <>
-      <div className="theme-brutalist">
-        <div className="page" id="top">
-          <Header links={brutalistMultipage} />
+    <MainLayout>
+      <ParallaxContainer
+        className="home-section parallax-5 light-content scrollSpysection"
+        style={{
+          backgroundImage: "url(/assets/images/demo-brutalist/section-3px.jpg)",
+        }}
+        id="home"
+      >
+        <Hero />
+      </ParallaxContainer>
 
-          <main id="main">
-            <ParallaxContainer
-              className="home-section parallax-5 light-content scrollSpysection"
-              style={{
-                backgroundImage:
-                  "url(/assets/images/demo-brutalist/section-3px.jpg)",
-              }}
-              id="home"
-            >
-              <Hero />
-            </ParallaxContainer>
-
-            <Home />
-          </main>
-          
-            <Footer />
-          
-        </div>
-      </div>
-    </>
+      <Home />
+    </MainLayout>
   );
 }
