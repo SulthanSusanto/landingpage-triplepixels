@@ -1,20 +1,29 @@
 import Features from "@/components/landing/Features";
 const onePage = false;
 const dark = false;
-import { background_colors } from "@/data/colors";
 
 import Image from "next/image";
 import MainLayout from "@/layout/MainLayout";
 import H2 from "@/components/text/H2";
 import RollButton from "@/components/button/RollButton";
 import PageHero from "@/containers/PageHero";
-import StartBadge from "@/components/text/StartBadge";
 import SectionSubtitle from "@/components/text/SectionSubtitle";
 
 export const metadata = {
   title: "About Us | Triple Pixels Agency",
   description:
     "Learn more about Triple Pixels Agency, a leading digital marketing and creative agency based in Bali. We specialize in social media management, web development, branding, paid advertising, photoshoots, and videography—helping businesses grow and thrive in the digital space.",
+};
+
+const data = {
+  about: {
+    title: "About",
+    subtitle:
+      "Triple Pixels is the creative force behind brands that demand attention. We craft bold identities, create scroll-stopping content, and build high-performing websites that drive real results. With strategic social media management, sleek web development, and powerful branding, we turn businesses into digital powerhouses. No fluff—just impact. Let’s dominate the digital space.",
+    imgSrc: "/assets/images/triple-pixels/about/section-2.jpg",
+    buttonText: "Learn More",
+    buttonHref: "",
+  },
 };
 
 export default function AboutPage() {
@@ -35,7 +44,7 @@ export default function AboutPage() {
                 <Image
                   width={800}
                   height={1095}
-                  src="/assets/images/triple-pixels/about/section-2.jpg"
+                  src={data.about.imgSrc}
                   className="w-100 wow scaleOutIn"
                   alt="Image Description"
                 />
@@ -43,19 +52,13 @@ export default function AboutPage() {
             </div>
             <div className="col-md-7 col-lg-6 offset-lg-1 d-flex align-items-center mb-sm-80">
               <div className="wow fadeInUp">
-                <H2>About</H2>
+                <H2>{data.about.title}</H2>
                 <SectionSubtitle prefix="Who?">
-                  Triple Pixels is the creative force behind brands that demand
-                  attention. We craft bold identities, create scroll-stopping
-                  content, and build high-performing websites that drive real
-                  results. With strategic social media management, sleek web
-                  development, and powerful branding, we turn businesses into
-                  digital powerhouses. No fluff—just impact. Let’s dominate the
-                  digital space.
+                  {data.about.subtitle}
                 </SectionSubtitle>
                 <div className="local-scroll">
                   <RollButton text="Learn More" isOnePage={onePage}>
-                    Learn More
+                    {data.about.buttonText}
                   </RollButton>
                 </div>
               </div>
