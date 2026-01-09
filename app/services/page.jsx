@@ -17,6 +17,16 @@ export const metadata = {
     "Discover the services offered by Triple Pixels Agency. From social media management and digital marketing to web development, branding, photography, and videography—everything you need to elevate your brand in the digital space.",
 };
 
+const data = {
+  services: {
+    title: "What We Do?",
+    subtitle:
+      "  I use the power of design to solve complex problems and cultivate business solutions.",
+    buttonText: "Request a Quote",
+    buttonHref: "/contact",
+  },
+};
+
 export default function ServicesPage() {
   return (
     <MainLayout>
@@ -31,13 +41,15 @@ export default function ServicesPage() {
         <div className="container">
           <div className="row">
             <div className="col-lg-5 mb-md-80">
-              <H2>What We Do?</H2>
+              <H2>{data.services.title}</H2>
               <SectionSubtitle prefix="Why?">
-                I use the power of design to solve complex problems and
-                cultivate business solutions.
+                {data.services.subtitle}
               </SectionSubtitle>
               <div className="local-scroll">
-                <RollButton href="/contact" text="Request a Quote" />
+                <RollButton
+                  href={data.services.buttonHref}
+                  text={data.services.buttonText}
+                />
               </div>
             </div>
             <div className="col-lg-7 col-xl-6 offset-xl-1">
