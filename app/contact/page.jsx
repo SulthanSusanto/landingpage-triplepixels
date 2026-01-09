@@ -1,4 +1,3 @@
-import AnimatedText from "@/components/common/AnimatedText";
 // import Map from "@/components/common/Map"
 import Contact from "@/components/landing/Contact";
 
@@ -8,7 +7,6 @@ import Image from "next/image";
 import ParallaxContainer from "@/components/common/ParallaxContainer";
 import Experience from "@/components/landing/Experience";
 import Services from "@/components/landing/Services";
-import { background_colors } from "@/data/colors";
 import MainLayout from "@/layout/MainLayout";
 import H1 from "@/components/text/H1";
 import H2 from "@/components/text/H2";

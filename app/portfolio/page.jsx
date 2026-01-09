@@ -1,18 +1,15 @@
-import AnimatedText from "@/components/common/AnimatedText";
-import Footer from "@/components/Footer";
-import Header from "@/components/Header";
 import Portfolio from "@/components/landing/Portfolio";
 
 const onePage = false;
 const dark = false;
 
-import Image from "next/image";
-import Link from "next/link";
 import ParallaxContainer from "@/components/common/ParallaxContainer";
 import { background_colors } from "@/data/colors";
 import MainLayout from "@/layout/MainLayout";
 import H1 from "@/components/text/H1";
 import H2 from "@/components/text/H2";
+import ArrowButton from "@/components/button/ArrowButton";
+import RollButton from "@/components/button/RollButton";
 export const metadata = {
   title: "Our Work | Triple Pixels Agency Portfolio",
   description:
@@ -51,77 +48,49 @@ export default function PortfolioPage() {
             </div>
             <div className="col-md-4 col-lg-3 text-end pt-20 pt-md-10 pt-sm-0 local-scroll">
               {/* brutalist-portfolio */}
-
-              <Link
+              <ArrowButton
+                text="Contact Us"
                 href={`/contact${dark ? "-dark" : ""}`}
-                className="link-hover-anim align-middle"
-                data-link-animate="y"
-              >
-                <span className="link-strong link-strong-unhovered">
-                  Contact Us{" "}
-                  <i
-                    className="icon-arrow-right size-14"
-                    aria-hidden="true"
-                  ></i>
-                </span>
-                <span
-                  className="link-strong link-strong-hovered"
-                  aria-hidden="true"
-                >
-                  Contact Us{" "}
-                  <i
-                    className="icon-arrow-right size-14"
-                    aria-hidden="true"
-                  ></i>
-                </span>
-              </Link>
+              />
             </div>
           </div>
           {/* Portfolio Grid */}
           <Portfolio />
           {/* End Portfolio Grid */}
-          <div className="page-section" style={{ paddingBottom: 0 }}>
-            <div className="container text-center">
-              <div className="row">
-                <div className="col-md-10 offset-md-1 col-lg-8 offset-lg-2">
-                  <H2>Like what you see?</H2>
-
-                  <p className="section-text mb-60 mb-md-40 mb-sm-30">
-                    <span
-                      className="section-title-inline"
-                      style={{ backgroundColor: background_colors }}
-                    >
-                      WOW!
-                    </span>{" "}
-                    Are you impressed by my portfolio of creative works? If so,
-                    I invite you to take the next step and get in touch with me.
-                    By contacting me, you can benefit from a complimentary
-                    online consultation tailored specifically to your brand.
-                  </p>
-
-                  <div className="local-scroll">
-                    <Link
-                      href="/contact"
-                      className="link-hover-anim underline align-middle"
-                      data-link-animate="y"
-                    >
-                      <span className="link-strong link-strong-unhovered">
-                        Start a Project
-                      </span>
-                      <span
-                        className="link-strong link-strong-hovered"
-                        aria-hidden="true"
-                      >
-                        Start a Project
-                      </span>
-                    </Link>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <LikeWhatYouSee />
         </div>
       </section>
     </MainLayout>
+  );
+}
+
+function LikeWhatYouSee() {
+  return (
+    <div className="page-section" style={{ paddingBottom: 0 }}>
+      <div className="container text-center">
+        <div className="row">
+          <div className="col-md-10 offset-md-1 col-lg-8 offset-lg-2">
+            <H2>Like what you see?</H2>
+
+            <p className="section-text mb-60 mb-md-40 mb-sm-30">
+              <span
+                className="section-title-inline"
+                style={{ backgroundColor: background_colors }}
+              >
+                WOW!
+              </span>{" "}
+              Are you impressed by my portfolio of creative works? If so, I
+              invite you to take the next step and get in touch with me. By
+              contacting me, you can benefit from a complimentary online
+              consultation tailored specifically to your brand.
+            </p>
+
+            <div className="local-scroll">
+              <RollButton href="/contact" text="Start a Project" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
   );
 }

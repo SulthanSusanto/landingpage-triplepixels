@@ -1,4 +1,3 @@
-import AnimatedText from "@/components/common/AnimatedText";
 import Features from "@/components/landing/Features";
 const onePage = false;
 const dark = false;
@@ -6,10 +5,10 @@ import { background_colors } from "@/data/colors";
 
 import Image from "next/image";
 import ParallaxContainer from "@/components/common/ParallaxContainer";
-import ScrollButtonWrapper from "@/components/about/ScrollButtonWrapper";
 import MainLayout from "@/layout/MainLayout";
 import H1 from "@/components/text/H1";
 import H2 from "@/components/text/H2";
+import RollButton from "@/components/button/RollButton";
 
 export const metadata = {
   title: "About Us | Triple Pixels Agency",
@@ -70,39 +69,9 @@ export default function AboutPage() {
                   digital space.
                 </p>
                 <div className="local-scroll">
-                  {onePage ? (
-                    <a
-                      href="#services"
-                      className="link-hover-anim underline align-middle"
-                      data-link-animate="y"
-                    >
-                      <span className="link-strong link-strong-unhovered">
-                        Learn more{" "}
-                        <span className="visually-hidden">about us</span>
-                      </span>
-                      <span
-                        className="link-strong link-strong-hovered"
-                        aria-hidden="true"
-                      >
-                        Learn more{" "}
-                        <span className="visually-hidden">about us</span>
-                      </span>
-                    </a>
-                  ) : (
-                    <ScrollButtonWrapper targetId="features">
-                      <span className="link-strong link-strong-unhovered">
-                        Learn more{" "}
-                        <span className="visually-hidden">about us</span>
-                      </span>
-                      <span
-                        className="link-strong link-strong-hovered"
-                        aria-hidden="true"
-                      >
-                        Learn more{" "}
-                        <span className="visually-hidden">about us</span>
-                      </span>
-                    </ScrollButtonWrapper>
-                  )}
+                  <RollButton text="Learn More" isOnePage={onePage}>
+                    Learn More
+                  </RollButton>
                 </div>
               </div>
             </div>
