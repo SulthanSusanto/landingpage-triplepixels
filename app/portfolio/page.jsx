@@ -9,6 +9,8 @@ import H2 from "@/components/text/H2";
 import ArrowButton from "@/components/button/ArrowButton";
 import RollButton from "@/components/button/RollButton";
 import PageHero from "@/containers/PageHero";
+import StartBadge from "@/components/text/StartBadge";
+import SectionSubtitle from "@/components/text/SectionSubtitle";
 export const metadata = {
   title: "Our Work | Triple Pixels Agency Portfolio",
   description:
@@ -60,19 +62,12 @@ function LikeWhatYouSee() {
         <div className="row">
           <div className="col-md-10 offset-md-1 col-lg-8 offset-lg-2">
             <H2>Like what you see?</H2>
-
-            <p className="section-text mb-60 mb-md-40 mb-sm-30">
-              <span
-                className="section-title-inline"
-                style={{ backgroundColor: background_colors }}
-              >
-                WOW!
-              </span>{" "}
+            <SectionSubtitle prefix="WOW!">
               Are you impressed by my portfolio of creative works? If so, I
               invite you to take the next step and get in touch with me. By
               contacting me, you can benefit from a complimentary online
               consultation tailored specifically to your brand.
-            </p>
+            </SectionSubtitle>
 
             <div className="local-scroll">
               <RollButton href="/contact" text="Start a Project" />

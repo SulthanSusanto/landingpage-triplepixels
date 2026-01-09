@@ -17,6 +17,7 @@ import StartBadge from "../text/StartBadge";
 import { stepsData } from "@/data/steps";
 import { services } from "@/data/faqs";
 import ArrowButton from "../button/ArrowButton";
+import SectionSubtitle from "../text/SectionSubtitle";
 
 const data = {
   about: {
@@ -83,10 +84,7 @@ function AboutSection({
           <div className="col-md-7 col-lg-6 offset-lg-1 d-flex align-items-center mb-sm-80">
             <div className="wow fadeInUp">
               <H2>{title}</H2>
-              <p className="section-text mb-60 mb-md-40 mb-sm-30">
-                <StartBadge>Who?</StartBadge>
-                {description}
-              </p>
+              <SectionSubtitle prefix="Who?">{description}</SectionSubtitle>
               <div className="local-scroll">
                 <RollButton
                   href="/about"
@@ -132,11 +130,8 @@ function ServicesSection({
       <div className="container">
         <div className="row">
           <div className="col-lg-5 mb-md-80">
-          <H2>{title}</H2>
-            <p className="section-text mb-60 mb-md-40 mb-sm-30">
-              <StartBadge>Why?</StartBadge>
-              {description}
-            </p>
+            <H2>{title}</H2>
+            <SectionSubtitle prefix="Why?">{description}</SectionSubtitle>
             <div className="local-scroll">
               <ArrowButton
                 href={buttonHref}

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import H2 from "../text/H2";
 import StartBadge from "../text/StartBadge";
+import SectionSubtitle from "../text/SectionSubtitle";
 
 const contactItems = [
   {
@@ -35,10 +36,7 @@ export default function Contact({ heading, description = "" }) {
       <div className="row">
         <div className="col-lg-5 mb-md-70">
           <H2>{heading}</H2>
-          <p className="section-text mb-60 mb-md-40 mb-sm-30">
-            <StartBadge>How?</StartBadge> {description}
-          </p>
-
+          <SectionSubtitle prefix="How?">{description}</SectionSubtitle>
           {contactItems.map((item) => {
             return (
               <ContactButtons key={item.title} href={item.href}>

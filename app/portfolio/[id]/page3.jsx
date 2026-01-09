@@ -5,6 +5,8 @@ import Hero from "@/components/portfolio/Hero";
 import { background_colors } from "@/data/colors";
 import Link from "next/link";
 import MainLayout from "@/layout/MainLayout";
+import StartBadge from "@/components/text/StartBadge";
+import SectionSubtitle from "@/components/text/SectionSubtitle";
 export const metadata = {
   title: "Project Details | Triple Pixels Agency",
   description:
@@ -133,18 +135,12 @@ export default async function PortfolioSinglePage(props) {
                   </span>
                 </h2>
 
-                <p className="section-text mb-60 mb-md-40 mb-sm-30">
-                  <span
-                    className="section-title-inline"
-                    style={{ backgroundColor: background_colors }}
-                  >
-                    WOW!
-                  </span>{" "}
+                <SectionSubtitle prefix="WOW!">
                   Are you impressed by my portfolio of creative works? If so, I
                   invite you to take the next step and get in touch with me. By
                   contacting me, you can benefit from a complimentary online
                   consultation tailored specifically to your brand.
-                </p>
+                </SectionSubtitle>
 
                 <div className="local-scroll">
                   <Link

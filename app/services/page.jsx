@@ -8,6 +8,8 @@ import { background_colors } from "@/data/colors";
 import MainLayout from "@/layout/MainLayout";
 import H2 from "@/components/text/H2";
 import PageHero from "@/containers/PageHero";
+import RollButton from "@/components/button/RollButton";
+import SectionSubtitle from "@/components/text/SectionSubtitle";
 
 export const metadata = {
   title: "Our Services | Triple Pixels Agency",
@@ -30,32 +32,12 @@ export default function ServicesPage() {
           <div className="row">
             <div className="col-lg-5 mb-md-80">
               <H2>What We Do?</H2>
-              <p className="section-text mb-60 mb-md-40 mb-sm-30">
-                <span
-                  className="section-title-inline"
-                  style={{ backgroundColor: background_colors }}
-                >
-                  Why?
-                </span>{" "}
+              <SectionSubtitle prefix="Why?">
                 I use the power of design to solve complex problems and
                 cultivate business solutions.
-              </p>
+              </SectionSubtitle>
               <div className="local-scroll">
-                <Link
-                  href="/contact"
-                  className="link-hover-anim underline align-middle"
-                  data-link-animate="y"
-                >
-                  <span className="link-strong link-strong-unhovered">
-                    Request a quote
-                  </span>
-                  <span
-                    className="link-strong link-strong-hovered"
-                    aria-hidden="true"
-                  >
-                    Request a quote
-                  </span>
-                </Link>
+                <RollButton href="/contact" text="Request a Quote" />
               </div>
             </div>
             <div className="col-lg-7 col-xl-6 offset-xl-1">

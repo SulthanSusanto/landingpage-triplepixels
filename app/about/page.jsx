@@ -8,6 +8,8 @@ import MainLayout from "@/layout/MainLayout";
 import H2 from "@/components/text/H2";
 import RollButton from "@/components/button/RollButton";
 import PageHero from "@/containers/PageHero";
+import StartBadge from "@/components/text/StartBadge";
+import SectionSubtitle from "@/components/text/SectionSubtitle";
 
 export const metadata = {
   title: "About Us | Triple Pixels Agency",
@@ -42,13 +44,7 @@ export default function AboutPage() {
             <div className="col-md-7 col-lg-6 offset-lg-1 d-flex align-items-center mb-sm-80">
               <div className="wow fadeInUp">
                 <H2>About</H2>
-                <p className="section-text mb-60 mb-md-40 mb-sm-30">
-                  <span
-                    style={{ backgroundColor: background_colors }}
-                    className="section-title-inline"
-                  >
-                    Who?
-                  </span>
+                <SectionSubtitle prefix="Who?">
                   Triple Pixels is the creative force behind brands that demand
                   attention. We craft bold identities, create scroll-stopping
                   content, and build high-performing websites that drive real
@@ -56,7 +52,7 @@ export default function AboutPage() {
                   development, and powerful branding, we turn businesses into
                   digital powerhouses. No fluff—just impact. Let’s dominate the
                   digital space.
-                </p>
+                </SectionSubtitle>
                 <div className="local-scroll">
                   <RollButton text="Learn More" isOnePage={onePage}>
                     Learn More
