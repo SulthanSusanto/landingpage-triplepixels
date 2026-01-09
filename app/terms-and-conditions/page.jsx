@@ -1,4 +1,5 @@
 const dark = false;
+import PageHero from "@/containers/PageHero";
 import MainLayout from "@/layout/MainLayout";
 
 export const metadata = {
