@@ -155,9 +155,8 @@ export default function PortfolioPage() {
               </div>
             </section>
           </main>
-          <footer className="footer-1 bg-dark-1 light-content">
-            <Footer />
-          </footer>
+
+          <Footer />
         </div>
       </div>
     </>
