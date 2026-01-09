@@ -1,16 +1,16 @@
-import AnimatedText from '@/components/common/AnimatedText';
-import Footer from '@/components/Footer';
-import Header from '@/components/Header';
-import ParallaxContainer from '@/components/common/ParallaxContainer';
-import Image from 'next/image';
+import AnimatedText from "@/components/common/AnimatedText";
+import Footer from "@/components/Footer";
+import Header from "@/components/Header";
+import ParallaxContainer from "@/components/common/ParallaxContainer";
+import Image from "next/image";
 
 const dark = false;
-import { brutalistMultipage } from '@/data/menu';
+import { brutalistMultipage } from "@/data/menu";
 
 export const metadata = {
-  title: 'Terms and Conditions || Triple Pixels - Web Design and Development',
+  title: "Terms and Conditions || Triple Pixels - Web Design and Development",
   description:
-    'Terms and Conditions for Triple Pixels services and website usage.',
+    "Terms and Conditions for Triple Pixels services and website usage.",
 };
 
 function TermsAndConditions() {
@@ -18,15 +18,13 @@ function TermsAndConditions() {
     <>
       <div className="theme-brutalist">
         <div className="page" id="top">
-          <nav className="main-nav dark transparent stick-fixed wow-menubar">
-            <Header links={brutalistMultipage} />
-          </nav>
+          <Header links={brutalistMultipage} />
           <main id="main">
             <ParallaxContainer
               className="page-section parallax-5 light-content"
               style={{
                 backgroundImage:
-                  'url(/assets/images/demo-brutalist/section-bg-1.png)',
+                  "url(/assets/images/demo-brutalist/section-bg-1.png)",
               }}
               id="home"
             >
@@ -52,7 +50,7 @@ function TermsAndConditions() {
 
             <section
               className={`page-section scrollSpysection ${
-                dark ? 'bg-dark-1 light-content' : ''
+                dark ? "bg-dark-1 light-content" : ""
               } `}
               id="terms"
             >
@@ -63,7 +61,7 @@ function TermsAndConditions() {
                 >
                   <div className="col-lg-5 mb-md-40">
                     <p className="section-descr-large mb-0">
-                      Please read these terms carefully before using our{' '}
+                      Please read these terms carefully before using our{" "}
                       <span className="mark-decoration-2">services</span>.
                     </p>
                   </div>

@@ -1,18 +1,18 @@
-import AnimatedText from '@/components/common/AnimatedText';
-import Footer from '@/components/Footer';
-import Header from '@/components/Header';
-import Portfolio from '@/components/landing/Portfolio';
+import AnimatedText from "@/components/common/AnimatedText";
+import Footer from "@/components/Footer";
+import Header from "@/components/Header";
+import Portfolio from "@/components/landing/Portfolio";
 
 const onePage = false;
 const dark = false;
-import { brutalistMultipage } from '@/data/menu';
-import dynamic from 'next/dynamic';
-import Image from 'next/image';
-import Link from 'next/link';
-import ParallaxContainer from '@/components/common/ParallaxContainer';
-import { background_colors } from '@/data/colors';
+import { brutalistMultipage } from "@/data/menu";
+import dynamic from "next/dynamic";
+import Image from "next/image";
+import Link from "next/link";
+import ParallaxContainer from "@/components/common/ParallaxContainer";
+import { background_colors } from "@/data/colors";
 export const metadata = {
-  title: 'Our Work | Triple Pixels Agency Portfolio',
+  title: "Our Work | Triple Pixels Agency Portfolio",
   description:
     "Explore our portfolio at Triple Pixels Agency. From social media management and web development to branding, photography, and videography—see how we've helped businesses grow and stand out in the digital space.",
 };
@@ -21,15 +21,14 @@ export default function PortfolioPage() {
     <>
       <div className="theme-brutalist">
         <div className="page" id="top">
-          <nav className="main-nav dark transparent stick-fixed wow-menubar">
-            <Header links={brutalistMultipage} />
-          </nav>
+          <Header links={brutalistMultipage} />
+
           <main id="main">
             <ParallaxContainer
               className="page-section parallax-5 light-content"
               style={{
                 backgroundImage:
-                  'url(/assets/images/demo-brutalist/section-bg-1.png)',
+                  "url(/assets/images/demo-brutalist/section-bg-1.png)",
               }}
               id="home"
             >
@@ -54,7 +53,7 @@ export default function PortfolioPage() {
             </ParallaxContainer>
             <section
               className={`page-section scrollSpysection  ${
-                dark ? 'bg-dark-1 light-content' : ''
+                dark ? "bg-dark-1 light-content" : ""
               } `}
               id="portfolio"
             >
@@ -62,7 +61,7 @@ export default function PortfolioPage() {
                 <div className="row mb-100 mb-md-80 mb-sm-40">
                   <div className="col-md-8 col-lg-9 mb-sm-30">
                     <p className="section-descr-large mb-0 wow fadeInUp">
-                      We believe in making{' '}
+                      We believe in making{" "}
                       <span className="mark-decoration-2">the best work</span>,
                       and being the best to work with. We help brands &amp;
                       businesses stand out in the changing digital landscape.
@@ -72,12 +71,12 @@ export default function PortfolioPage() {
                     {/* brutalist-portfolio */}
 
                     <Link
-                      href={`/contact${dark ? '-dark' : ''}`}
+                      href={`/contact${dark ? "-dark" : ""}`}
                       className="link-hover-anim align-middle"
                       data-link-animate="y"
                     >
                       <span className="link-strong link-strong-unhovered">
-                        Contact Us{' '}
+                        Contact Us{" "}
                         <i
                           className="icon-arrow-right size-14"
                           aria-hidden="true"
@@ -87,7 +86,7 @@ export default function PortfolioPage() {
                         className="link-strong link-strong-hovered"
                         aria-hidden="true"
                       >
-                        Contact Us{' '}
+                        Contact Us{" "}
                         <i
                           className="icon-arrow-right size-14"
                           aria-hidden="true"
@@ -124,7 +123,7 @@ export default function PortfolioPage() {
                             style={{ backgroundColor: background_colors }}
                           >
                             WOW!
-                          </span>{' '}
+                          </span>{" "}
                           Are you impressed by my portfolio of creative works?
                           If so, I invite you to take the next step and get in
                           touch with me. By contacting me, you can benefit from

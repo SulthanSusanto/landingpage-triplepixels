@@ -1,16 +1,16 @@
-import Footer from '@/components/Footer';
-import Header from '@/components/Header';
-import RelatedProjects8 from '@/components/portfolio/relatedProjects/RelatedProjects8';
-import Image from 'next/image';
-import { brutalistMultipage } from '@/data/menu';
-import { allPortfolios } from '@/data/portfolio';
-import Hero from '@/components/portfolio/Hero';
-import { background_colors } from '@/data/colors';
-import Link from 'next/link';
+import Footer from "@/components/Footer";
+import Header from "@/components/Header";
+import RelatedProjects8 from "@/components/portfolio/relatedProjects/RelatedProjects8";
+import Image from "next/image";
+import { brutalistMultipage } from "@/data/menu";
+import { allPortfolios } from "@/data/portfolio";
+import Hero from "@/components/portfolio/Hero";
+import { background_colors } from "@/data/colors";
+import Link from "next/link";
 export const metadata = {
-  title: 'Project Details | Triple Pixels Agency',
+  title: "Project Details | Triple Pixels Agency",
   description:
-    'Discover the details of our creative projects at Triple Pixels Agency. From social media campaigns and branding to web development and content production, see how we bring brands to life.',
+    "Discover the details of our creative projects at Triple Pixels Agency. From social media campaigns and branding to web development and content production, see how we bring brands to life.",
 };
 
 export default async function PortfolioSinglePage(props) {
@@ -21,9 +21,8 @@ export default async function PortfolioSinglePage(props) {
     <>
       <div className="theme-brutalist">
         <div className="page" id="top">
-          <nav className="main-nav dark transparent stick-fixed wow-menubar">
-            <Header links={brutalistMultipage} />
-          </nav>
+          <Header links={brutalistMultipage} />
+
           <main id="main">
             <Hero portfolioItem={portfolioItem} />
             <>
@@ -108,7 +107,7 @@ export default async function PortfolioSinglePage(props) {
                             </div> */}
                             ;{/* End Photo Item */}
                           </div>
-                        ),
+                        )
                       )}
                     </div>
                   </div>
@@ -147,7 +146,7 @@ export default async function PortfolioSinglePage(props) {
                           style={{ backgroundColor: background_colors }}
                         >
                           WOW!
-                        </span>{' '}
+                        </span>{" "}
                         Are you impressed by my portfolio of creative works? If
                         so, I invite you to take the next step and get in touch
                         with me. By contacting me, you can benefit from a

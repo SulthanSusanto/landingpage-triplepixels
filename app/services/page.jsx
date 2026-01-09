@@ -1,37 +1,36 @@
-import AnimatedText from '@/components/common/AnimatedText';
-import Footer from '@/components/Footer';
-import Header from '@/components/Header';
-import Services from '@/components/landing/Services';
+import AnimatedText from "@/components/common/AnimatedText";
+import Footer from "@/components/Footer";
+import Header from "@/components/Header";
+import Services from "@/components/landing/Services";
 
 const onePage = false;
 const dark = false;
-import { brutalistMultipage } from '@/data/menu';
-import dynamic from 'next/dynamic';
-import Image from 'next/image';
-import ParallaxContainer from '@/components/common/ParallaxContainer';
-import Experience from '@/components/landing/Experience';
-import Link from 'next/link';
-import Faq from '@/components/landing/Faq';
-import { background_colors } from '@/data/colors';
+import { brutalistMultipage } from "@/data/menu";
+import Image from "next/image";
+import ParallaxContainer from "@/components/common/ParallaxContainer";
+import Link from "next/link";
+import Faq from "@/components/landing/Faq";
+import { background_colors } from "@/data/colors";
+
 export const metadata = {
-  title: 'Our Services | Triple Pixels Agency',
+  title: "Our Services | Triple Pixels Agency",
   description:
-    'Discover the services offered by Triple Pixels Agency. From social media management and digital marketing to web development, branding, photography, and videography—everything you need to elevate your brand in the digital space.',
+    "Discover the services offered by Triple Pixels Agency. From social media management and digital marketing to web development, branding, photography, and videography—everything you need to elevate your brand in the digital space.",
 };
+
 export default function ServicesPage() {
   return (
     <>
       <div className="theme-brutalist">
         <div className="page" id="top">
-          <nav className="main-nav dark transparent stick-fixed wow-menubar">
-            <Header links={brutalistMultipage} />
-          </nav>
+          <Header links={brutalistMultipage} />
+
           <main id="main">
             <ParallaxContainer
               className="page-section parallax-5 light-content"
               style={{
                 backgroundImage:
-                  'url(/assets/images/demo-brutalist/section-bg-1.png)',
+                  "url(/assets/images/demo-brutalist/section-bg-1.png)",
               }}
               id="home"
             >
@@ -56,7 +55,7 @@ export default function ServicesPage() {
             </ParallaxContainer>
             <section
               className={`page-section scrollSpysection pb-0 ${
-                dark ? 'bg-dark-1 light-content' : ''
+                dark ? "bg-dark-1 light-content" : ""
               } `}
               id="services"
             >
@@ -79,7 +78,7 @@ export default function ServicesPage() {
                         style={{ backgroundColor: background_colors }}
                       >
                         Why?
-                      </span>{' '}
+                      </span>{" "}
                       I use the power of design to solve complex problems and
                       cultivate business solutions.
                     </p>
@@ -111,7 +110,7 @@ export default function ServicesPage() {
                 <div className="page-section">
                   <hr
                     className={`${
-                      dark ? 'white opacity-015' : 'black'
+                      dark ? "white opacity-015" : "black"
                     } black mt-0 mb-0"`}
                   />
                 </div>

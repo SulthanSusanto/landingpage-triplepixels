@@ -8,15 +8,15 @@ import Contact from "./Contact";
 // import NewsLetter from "./NewsLetter"
 // import Blog from "./Blog"
 
-import Link from "next/link";
 import Image from "next/image";
 
 import RollButton from "../button/RollButton";
-import RoundButton from "../button/RoundButton";
+
 import H2 from "../text/H2";
 import StartBadge from "../text/StartBadge";
 import { stepsData } from "@/data/steps";
 import { services } from "@/data/faqs";
+import ArrowButton from "../button/ArrowButton";
 
 const data = {
   about: {
@@ -88,27 +88,11 @@ function AboutSection({
                 {description}
               </p>
               <div className="local-scroll">
-                {onePage ? (
-                  <a
-                    href="#services"
-                    className="link-hover-anim underline align-middle"
-                    data-link-animate="y"
-                  >
-                    <span className="link-strong link-strong-unhovered">
-                      Learn more{" "}
-                      <span className="visually-hidden">about us</span>
-                    </span>
-                    <span
-                      className="link-strong link-strong-hovered"
-                      aria-hidden="true"
-                    >
-                      Learn more{" "}
-                      <span className="visually-hidden">about us</span>
-                    </span>
-                  </a>
-                ) : (
-                  <RollButton href="/about" text="Learn More" />
-                )}
+                <RollButton
+                  href="/about"
+                  text="Learn More"
+                  isOnePage={onePage}
+                />
               </div>
             </div>
           </div>
@@ -154,30 +138,12 @@ function ServicesSection({
               {description}
             </p>
             <div className="local-scroll">
-              {onePage ? (
-                <>
-                  {" "}
-                  <a
-                    href="#contact"
-                    className="link-hover-anim underline align-middle"
-                    data-link-animate="y"
-                  >
-                    <span className="link-strong link-strong-unhovered">
-                      Request a quote
-                    </span>
-                    <span
-                      className="link-strong link-strong-hovered"
-                      aria-hidden="true"
-                    >
-                      Request a quote
-                    </span>
-                  </a>
-                </>
-              ) : (
-                <>
-                  <RoundButton href={buttonHref} text={buttonText} />
-                </>
-              )}
+              <ArrowButton
+                href={buttonHref}
+                text={buttonText}
+                isCircular
+                isOnePage={onePage}
+              />
             </div>
           </div>
           <div className="col-lg-7 col-xl-6 offset-xl-1">
@@ -244,59 +210,12 @@ function PortfolioSection({
           </div>
           <div className="col-md-4 col-lg-3 text-end pt-20 pt-md-10 pt-sm-0 local-scroll">
             {/* brutalist-portfolio */}
-            {onePage ? (
-              <>
-                <a
-                  href="#contact"
-                  className="link-hover-anim align-middle"
-                  data-link-animate="y"
-                >
-                  <span className="link-strong link-strong-unhovered">
-                    Get in touch{" "}
-                    <i
-                      className="icon-arrow-right size-14"
-                      aria-hidden="true"
-                    ></i>
-                  </span>
-                  <span
-                    className="link-strong link-strong-hovered"
-                    aria-hidden="true"
-                  >
-                    Get in touch{" "}
-                    <i
-                      className="icon-arrow-right size-14"
-                      aria-hidden="true"
-                    ></i>
-                  </span>
-                </a>
-              </>
-            ) : (
-              <>
-                <Link
-                  href={buttonHref}
-                  className="link-hover-anim align-middle"
-                  data-link-animate="y"
-                >
-                  <span className="link-strong link-strong-unhovered">
-                    {buttonText}{" "}
-                    <i
-                      className="icon-arrow-right size-14"
-                      aria-hidden="true"
-                    ></i>
-                  </span>
-                  <span
-                    className="link-strong link-strong-hovered"
-                    aria-hidden="true"
-                  >
-                    {buttonText}{" "}
-                    <i
-                      className="icon-arrow-right size-14"
-                      aria-hidden="true"
-                    ></i>
-                  </span>
-                </Link>
-              </>
-            )}
+
+            <ArrowButton
+              text={buttonText}
+              href={buttonHref}
+              isOnePage={onePage}
+            />
           </div>
         </div>
         {/* Portfolio Grid */}

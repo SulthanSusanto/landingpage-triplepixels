@@ -1,20 +1,20 @@
-import AnimatedText from '@/components/common/AnimatedText';
+import AnimatedText from "@/components/common/AnimatedText";
 // import Map from "@/components/common/Map"
-import Footer from '@/components/Footer';
-import Header from '@/components/Header';
-import Contact from '@/components/landing/Contact';
+import Footer from "@/components/Footer";
+import Header from "@/components/Header";
+import Contact from "@/components/landing/Contact";
 
 const dark = false;
-import { brutalistMultipage } from '@/data/menu';
+import { brutalistMultipage } from "@/data/menu";
 
-import Image from 'next/image';
-import ParallaxContainer from '@/components/common/ParallaxContainer';
-import Experience from '@/components/landing/Experience';
-import Services from '@/components/landing/Services';
-import { background_colors } from '@/data/colors';
+import Image from "next/image";
+import ParallaxContainer from "@/components/common/ParallaxContainer";
+import Experience from "@/components/landing/Experience";
+import Services from "@/components/landing/Services";
+import { background_colors } from "@/data/colors";
 
 export const metadata = {
-  title: 'Contact Us | Triple Pixels Agency',
+  title: "Contact Us | Triple Pixels Agency",
   description:
     "Get in touch with Triple Pixels Agency! Whether you need social media management, digital marketing, web development, branding, or content creation, we're here to help. Let's bring your brand to the next level!",
 };
@@ -23,15 +23,14 @@ export default function BrutalistContactPage() {
     <>
       <div className="theme-brutalist">
         <div className="page" id="top">
-          <nav className="main-nav dark transparent stick-fixed wow-menubar">
-            <Header links={brutalistMultipage} />
-          </nav>
+          <Header links={brutalistMultipage} />
+
           <main id="main">
             <ParallaxContainer
               className="page-section parallax-5 light-content"
               style={{
                 backgroundImage:
-                  'url(/assets/images/demo-brutalist/section-bg-1.png)',
+                  "url(/assets/images/demo-brutalist/section-bg-1.png)",
               }}
               id="home"
             >
@@ -56,7 +55,7 @@ export default function BrutalistContactPage() {
             </ParallaxContainer>
             <section
               className={`page-section  scrollSpysection  ${
-                dark ? 'bg-dark-1 light-content' : ''
+                dark ? "bg-dark-1 light-content" : ""
               } `}
               id="contact"
               style={{ paddingBottom: 0 }}

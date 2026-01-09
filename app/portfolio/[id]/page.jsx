@@ -1,19 +1,19 @@
-import AnimatedText from '@/components/common/AnimatedText';
-import Footer from '@/components/Footer';
-import Header from '@/components/Header';
-import RelatedProject9 from '@/components/portfolio/relatedProjects/RelatedProject9';
-import Image from 'next/image';
-import { brutalistMultipage } from '@/data/menu';
-import dynamic from 'next/dynamic';
+import AnimatedText from "@/components/common/AnimatedText";
+import Footer from "@/components/Footer";
+import Header from "@/components/Header";
+import RelatedProject9 from "@/components/portfolio/relatedProjects/RelatedProject9";
+import Image from "next/image";
+import { brutalistMultipage } from "@/data/menu";
+import dynamic from "next/dynamic";
 
-import React from 'react';
-import { allPortfolios } from '@/data/portfolio';
-import ParallaxContainer from '@/components/common/ParallaxContainer';
+import React from "react";
+import { allPortfolios } from "@/data/portfolio";
+import ParallaxContainer from "@/components/common/ParallaxContainer";
 export const metadata = {
   title:
-    'Bold Portfolio Single || Resonance &mdash; One & Multi Page React Nextjs Creative Template',
+    "Bold Portfolio Single || Resonance &mdash; One & Multi Page React Nextjs Creative Template",
   description:
-    'Resonance &mdash; One & Multi Page React Nextjs Creative Template',
+    "Resonance &mdash; One & Multi Page React Nextjs Creative Template",
 };
 
 export default async function BoldPortfolioSinglePage(props) {
@@ -25,9 +25,8 @@ export default async function BoldPortfolioSinglePage(props) {
     <>
       <div className="theme-bold">
         <div className="page" id="top">
-          <nav className="main-nav dark transparent stick-fixed wow-menubar">
-            <Header links={brutalistMultipage} />
-          </nav>
+          <Header links={brutalistMultipage} />
+
           <main id="main">
             <ParallaxContainer
               className="page-section bg-dark-alpha-30 parallax-5 light-content"
@@ -134,7 +133,7 @@ export default async function BoldPortfolioSinglePage(props) {
                                 height={819}
                               />
                             </div>
-                          ),
+                          )
                         )}
                         {/* <div className="mb-30 wow fadeInUp" data-wow-offset={0}>
                           <Image

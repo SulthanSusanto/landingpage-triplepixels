@@ -20,9 +20,8 @@ export default function LandingPage() {
     <>
       <div className="theme-brutalist">
         <div className="page" id="top">
-          <nav className="main-nav dark transparent stick-fixed wow-menubar">
-            <Header links={brutalistMultipage} />
-          </nav>
+          <Header links={brutalistMultipage} />
+
           <main id="main">
             <ParallaxContainer
               className="home-section parallax-5 light-content scrollSpysection"

@@ -15,9 +15,8 @@ export default function NotFound() {
     <>
       <div className="theme-brutalist">
         <div className="page" id="top">
-          <nav className="main-nav dark transparent stick-fixed wow-menubar">
-            <Header links={brutalistMultipage} />
-          </nav>
+          <Header links={brutalistMultipage} />
+
           <main id="main">
             <section
               className="home-section bg-dark-1 bg-dark-alpha-60 light-content parallax-5"
