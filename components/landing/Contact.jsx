@@ -34,7 +34,7 @@ export default function Contact({ heading, description = "" }) {
     <div className="container">
       <div className="row">
         <div className="col-lg-5 mb-md-70">
-          <H2 title={heading} />
+          <H2>{heading}</H2>
           <p className="section-text mb-60 mb-md-40 mb-sm-30">
             <StartBadge>How?</StartBadge> {description}
           </p>

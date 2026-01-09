@@ -82,7 +82,7 @@ function AboutSection({
           </div>
           <div className="col-md-7 col-lg-6 offset-lg-1 d-flex align-items-center mb-sm-80">
             <div className="wow fadeInUp">
-              <H2 title={title} />
+              <H2>{title}</H2>
               <p className="section-text mb-60 mb-md-40 mb-sm-30">
                 <StartBadge>Who?</StartBadge>
                 {description}
@@ -132,7 +132,7 @@ function ServicesSection({
       <div className="container">
         <div className="row">
           <div className="col-lg-5 mb-md-80">
-            <H2 title={title} />
+          <H2>{title}</H2>
             <p className="section-text mb-60 mb-md-40 mb-sm-30">
               <StartBadge>Why?</StartBadge>
               {description}
@@ -205,7 +205,7 @@ function PortfolioSection({
             />
           </span>
         </h2> */}
-            <H2 title={title} />
+            <H2>{title}</H2>
             {description}
           </div>
           <div className="col-md-4 col-lg-3 text-end pt-20 pt-md-10 pt-sm-0 local-scroll">

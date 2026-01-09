@@ -8,6 +8,8 @@ import Image from "next/image";
 import ParallaxContainer from "@/components/common/ParallaxContainer";
 import ScrollButtonWrapper from "@/components/about/ScrollButtonWrapper";
 import MainLayout from "@/layout/MainLayout";
+import H1 from "@/components/text/H1";
+import H2 from "@/components/text/H2";
 
 export const metadata = {
   title: "About Us | Triple Pixels Agency",
@@ -27,22 +29,7 @@ export default function AboutPage() {
         id="home"
       >
         <div className="container position-relative pt-20 pt-sm-40">
-          <h1 className="hs-title-2 font-alt uppercase mb-0">
-            <span className="wow charsAnimIn" data-splitting="chars">
-              <AnimatedText text="About Studio" />
-            </span>
-            <span
-              className="section-title-image wow fadeScaleIn"
-              data-wow-delay="0.3s"
-            >
-              <Image
-                src="/assets/images/demo-brutalist/shape-2.svg"
-                alt=""
-                width={35}
-                height={35}
-              />
-            </span>
-          </h1>
+          <H1>About Studio</H1>
         </div>
       </ParallaxContainer>
       <section
@@ -66,20 +53,7 @@ export default function AboutPage() {
             </div>
             <div className="col-md-7 col-lg-6 offset-lg-1 d-flex align-items-center mb-sm-80">
               <div className="wow fadeInUp">
-                <h2 className="section-title-medium font-alt text-outline-cont mt-20 mb-50 mb-md-30">
-                  <span className="text-outline-2" aria-hidden="true">
-                    About
-                  </span>
-                  <span className="text-outline-1 " aria-hidden="true">
-                    About
-                  </span>
-                  <span
-                    style={{ color: background_colors }}
-                    className="text-outline"
-                  >
-                    About
-                  </span>
-                </h2>
+                <H2>About</H2>
                 <p className="section-text mb-60 mb-md-40 mb-sm-30">
                   <span
                     style={{ backgroundColor: background_colors }}

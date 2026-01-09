@@ -9,6 +9,7 @@ import Link from "next/link";
 import Faq from "@/components/landing/Faq";
 import { background_colors } from "@/data/colors";
 import MainLayout from "@/layout/MainLayout";
+import H1 from "@/components/text/H1";
 
 export const metadata = {
   title: "Our Services | Triple Pixels Agency",
@@ -28,22 +29,7 @@ export default function ServicesPage() {
         id="home"
       >
         <div className="container position-relative pt-20 pt-sm-40">
-          <h1 className="hs-title-2 font-alt uppercase mb-0">
-            <span className="wow charsAnimIn" data-splitting="chars">
-              <AnimatedText text="OUR SERVICES" />
-            </span>
-            <span
-              className="section-title-image wow fadeScaleIn"
-              data-wow-delay="0.3s"
-            >
-              <Image
-                src="/assets/images/demo-brutalist/shape-2.svg"
-                alt=""
-                width={35}
-                height={35}
-              />
-            </span>
-          </h1>
+          <H1>Our Services</H1>
         </div>
       </ParallaxContainer>
       <section
