@@ -29,7 +29,13 @@ export default function Contact() {
 						</div>
 						<div className="contact-1-link">
 							{/* Change the email address in the "href" attribute */}
-							<a href="mailto:triplepixelsagency@gmail.com">Say hello</a>
+							<a
+								href="mailto:triplepixelsagency@gmail.com"
+								data-type="contact"
+								data-track="mail"
+							>
+								Say hello
+							</a>
 						</div>
 					</div>
 				</div>

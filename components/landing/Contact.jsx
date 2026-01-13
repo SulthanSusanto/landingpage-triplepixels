@@ -6,18 +6,21 @@ import SectionSubtitle from '../text/SectionSubtitle';
 
 const contactItems = [
 	{
+		type: 'mail',
 		title: 'triplepixelsagency@gmail.com',
 		href: 'mailto:triplepixelsagency@gmail.com',
 	},
 	{
+		type: 'whatsapp',
 		title: '+62 897-7297-873',
 		href: 'https://wa.me/+628977297873',
 	},
 ];
-function ContactButtons({ href = '', children }) {
+function ContactButtons({ href = '', children, ...props }) {
 	return (
 		<div>
 			<Link
+				{...props}
 				href={href}
 				className="link-hover-anim align-middle"
 				target="_blank"
@@ -53,7 +56,12 @@ export default function Contact({ heading, description = '' }) {
 					<SectionSubtitle prefix="How?">{description}</SectionSubtitle>
 					{contactItems.map((item) => {
 						return (
-							<ContactButtons key={item.title} href={item.href}>
+							<ContactButtons
+								key={item.title}
+								href={item.href}
+								data-type="contact"
+								data-track={item.type}
+							>
 								{item.title}
 							</ContactButtons>
 						);
