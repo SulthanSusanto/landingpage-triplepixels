@@ -1,7 +1,8 @@
-import { portfolios3 } from '@/data/portfolio';
-import React from 'react';
-import Image from 'next/image';
-import Link from 'next/link';
+import { portfolios3 } from "@/data/portfolio";
+import React from "react";
+import Image from "next/image";
+import Link from "next/link";
+import ArrowButton from "../button/ArrowButton";
 
 export default function Portfolio() {
   return (
@@ -38,29 +39,11 @@ export default function Portfolio() {
                       </div>
                     </div>
                     <div>
-                      <Link
+                      <ArrowButton
                         href={`/portfolio/${elm.id}`}
-                        className="link-hover-anim link-circle align-middle"
-                        data-link-animate="y"
-                      >
-                        <span className="link-strong link-strong-unhovered">
-                          See more{' '}
-                          <i
-                            className="icon-arrow-right size-14"
-                            aria-hidden="true"
-                          ></i>
-                        </span>
-                        <span
-                          className="link-strong link-strong-hovered"
-                          aria-hidden="true"
-                        >
-                          See more{' '}
-                          <i
-                            className="icon-arrow-right size-14"
-                            aria-hidden="true"
-                          ></i>
-                        </span>
-                      </Link>
+                        text="See more"
+                        isCircular
+                      />
                     </div>
                   </div>
                 </div>
@@ -82,29 +65,11 @@ export default function Portfolio() {
                     </div>
                   </div>
                   <div>
-                    <Link
+                    <ArrowButton
                       href={`/portfolio/${elm.id}`}
-                      className="link-hover-anim link-circle align-middle"
-                      data-link-animate="y"
-                    >
-                      <span className="link-strong link-strong-unhovered">
-                        See more{' '}
-                        <i
-                          className="icon-arrow-right size-14"
-                          aria-hidden="true"
-                        ></i>
-                      </span>
-                      <span
-                        className="link-strong link-strong-hovered"
-                        aria-hidden="true"
-                      >
-                        See more{' '}
-                        <i
-                          className="icon-arrow-right size-14"
-                          aria-hidden="true"
-                        ></i>
-                      </span>
-                    </Link>
+                      text="See more"
+                      isCircular
+                    />
                   </div>
                 </div>
               </div>

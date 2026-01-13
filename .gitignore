@@ -37,3 +37,5 @@ next-env.d.ts
 
 dockerfile
 docker-compose.yaml
+
+test.json

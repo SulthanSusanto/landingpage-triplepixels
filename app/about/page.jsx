@@ -1,15 +1,13 @@
-import AnimatedText from "@/components/common/AnimatedText";
-import Footer from "@/components/Footer";
-import Header from "@/components/Header";
 import Features from "@/components/landing/Features";
 const onePage = false;
 const dark = false;
-import { brutalistMultipage } from "@/data/menu";
-import { background_colors } from "@/data/colors";
 
 import Image from "next/image";
-import ParallaxContainer from "@/components/common/ParallaxContainer";
-import ScrollButtonWrapper from "@/components/about/ScrollButtonWrapper";
+import MainLayout from "@/layout/MainLayout";
+import H2 from "@/components/text/H2";
+import RollButton from "@/components/button/RollButton";
+import PageHero from "@/containers/PageHero";
+import SectionSubtitle from "@/components/text/SectionSubtitle";
 
 export const metadata = {
   title: "About Us | Triple Pixels Agency",
@@ -17,156 +15,73 @@ export const metadata = {
     "Learn more about Triple Pixels Agency, a leading digital marketing and creative agency based in Bali. We specialize in social media management, web development, branding, paid advertising, photoshoots, and videography—helping businesses grow and thrive in the digital space.",
 };
 
+const data = {
+  about: {
+    title: "About",
+    subtitle:
+      "Triple Pixels is the creative force behind brands that demand attention. We craft bold identities, create scroll-stopping content, and build high-performing websites that drive real results. With strategic social media management, sleek web development, and powerful branding, we turn businesses into digital powerhouses. No fluff—just impact. Let’s dominate the digital space.",
+    imgSrc: "/assets/images/triple-pixels/about/section-2.jpg",
+    buttonText: "Learn More",
+    buttonHref: "",
+  },
+};
+
 export default function AboutPage() {
   return (
-    <>
-      <div className="theme-brutalist">
-        <div className="page" id="top">
-          <nav className="main-nav dark transparent stick-fixed wow-menubar">
-            <Header links={brutalistMultipage} />
-          </nav>
-          <main id="main">
-            <ParallaxContainer
-              className="page-section parallax-5 light-content"
-              style={{
-                backgroundImage:
-                  "url(/assets/images/demo-brutalist/section-bg-1.png)",
-              }}
-              id="home"
-            >
-              <div className="container position-relative pt-20 pt-sm-40">
-                <h1 className="hs-title-2 font-alt uppercase mb-0">
-                  <span className="wow charsAnimIn" data-splitting="chars">
-                    <AnimatedText text="About Studio" />
-                  </span>
-                  <span
-                    className="section-title-image wow fadeScaleIn"
-                    data-wow-delay="0.3s"
-                  >
-                    <Image
-                      src="/assets/images/demo-brutalist/shape-2.svg"
-                      alt=""
-                      width={35}
-                      height={35}
-                    />
-                  </span>
-                </h1>
+    <MainLayout>
+      <PageHero title="About Studio" id="hero" />
+
+      <section
+        className={`page-section  scrollSpysection  pb-0 ${
+          dark ? "bg-dark-1 light-content" : ""
+        } `}
+        id="about"
+      >
+        <div className="container">
+          <div className="row">
+            <div className="col-md-5 order-last order-md-first">
+              <div className="overflow-hidden">
+                <Image
+                  width={800}
+                  height={1095}
+                  src={data.about.imgSrc}
+                  className="w-100 wow scaleOutIn"
+                  alt="Image Description"
+                />
               </div>
-            </ParallaxContainer>
-            <section
-              className={`page-section  scrollSpysection  pb-0 ${
-                dark ? "bg-dark-1 light-content" : ""
-              } `}
-              id="about"
-            >
-              <div className="container">
-                <div className="row">
-                  <div className="col-md-5 order-last order-md-first">
-                    <div className="overflow-hidden">
-                      <Image
-                        width={800}
-                        height={1095}
-                        src="/assets/images/triple-pixels/about/section-2.jpg"
-                        className="w-100 wow scaleOutIn"
-                        alt="Image Description"
-                      />
-                    </div>
-                  </div>
-                  <div className="col-md-7 col-lg-6 offset-lg-1 d-flex align-items-center mb-sm-80">
-                    <div className="wow fadeInUp">
-                      <h2 className="section-title-medium font-alt text-outline-cont mt-20 mb-50 mb-md-30">
-                        <span className="text-outline-2" aria-hidden="true">
-                          About
-                        </span>
-                        <span className="text-outline-1 " aria-hidden="true">
-                          About
-                        </span>
-                        <span
-                          style={{ color: background_colors }}
-                          className="text-outline"
-                        >
-                          About
-                        </span>
-                      </h2>
-                      <p className="section-text mb-60 mb-md-40 mb-sm-30">
-                        <span
-                          style={{ backgroundColor: background_colors }}
-                          className="section-title-inline"
-                        >
-                          Who?
-                        </span>
-                        Triple Pixels is the creative force behind brands that
-                        demand attention. We craft bold identities, create
-                        scroll-stopping content, and build high-performing
-                        websites that drive real results. With strategic social
-                        media management, sleek web development, and powerful
-                        branding, we turn businesses into digital powerhouses.
-                        No fluff—just impact. Let’s dominate the digital space.
-                      </p>
-                      <div className="local-scroll">
-                        {onePage ? (
-                          <a
-                            href="#services"
-                            className="link-hover-anim underline align-middle"
-                            data-link-animate="y"
-                          >
-                            <span className="link-strong link-strong-unhovered">
-                              Learn more{" "}
-                              <span className="visually-hidden">about us</span>
-                            </span>
-                            <span
-                              className="link-strong link-strong-hovered"
-                              aria-hidden="true"
-                            >
-                              Learn more{" "}
-                              <span className="visually-hidden">about us</span>
-                            </span>
-                          </a>
-                        ) : (
-                          <ScrollButtonWrapper targetId="features">
-                            <span className="link-strong link-strong-unhovered">
-                              Learn more{" "}
-                              <span className="visually-hidden">about us</span>
-                            </span>
-                            <span
-                              className="link-strong link-strong-hovered"
-                              aria-hidden="true"
-                            >
-                              Learn more{" "}
-                              <span className="visually-hidden">about us</span>
-                            </span>
-                          </ScrollButtonWrapper>
-                        )}
-                      </div>
-                    </div>
-                  </div>
+            </div>
+            <div className="col-md-7 col-lg-6 offset-lg-1 d-flex align-items-center mb-sm-80">
+              <div className="wow fadeInUp">
+                <H2>{data.about.title}</H2>
+                <SectionSubtitle prefix="Who?">
+                  {data.about.subtitle}
+                </SectionSubtitle>
+                <div className="local-scroll">
+                  <RollButton text="Learn More" isOnePage={onePage}>
+                    {data.about.buttonText}
+                  </RollButton>
                 </div>
               </div>
-            </section>
-
-            <section
-              className={`page-section overflow-hidden  ${
-                dark ? "bg-dark-1 light-content" : ""
-              }`}
-              id="features"
-              style={{ paddingBottom: 0 }}
-            >
-              <Features />
-            </section>
-            <section
-              className={`page-section ${
-                dark ? "bg-dark-1 light-content" : ""
-              } `}
-              id="testimonials"
-            >
-              {/* <Testimonials /> */}
-            </section>
-          </main>
-          <footer className="footer-1 bg-dark-1 light-content">
-            <Footer />
-          </footer>
+            </div>
+          </div>
         </div>
-      </div>
-    </>
+      </section>
+
+      <section
+        className={`page-section overflow-hidden  ${
+          dark ? "bg-dark-1 light-content" : ""
+        }`}
+        id="features"
+        style={{ paddingBottom: 0 }}
+      >
+        <Features />
+      </section>
+      <section
+        className={`page-section ${dark ? "bg-dark-1 light-content" : ""} `}
+        id="testimonials"
+      >
+        {/* <Testimonials /> */}
+      </section>
+    </MainLayout>
   );
 }
