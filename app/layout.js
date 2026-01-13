@@ -8,6 +8,7 @@ import 'photoswipe/dist/photoswipe.css';
 import { defaultMetadata } from '@/data/metadata';
 import { schemaJson } from '@/data/schema';
 import GTMBody from '@/scripts/GTMBody';
+import GTMDataLayer from '@/scripts/GTMDataLayer';
 import GTMHead from '@/scripts/GTMHead';
 import SchemaJson from '@/scripts/SchemaJson';
 import 'tippy.js/dist/tippy.css';
@@ -34,6 +35,7 @@ export default function RootLayout({ children }) {
 			<body className="appear-animate body">
 				<GTMBody />
 				<SiteScript>{children}</SiteScript>
+				<GTMDataLayer />
 			</body>
 		</html>
 	);

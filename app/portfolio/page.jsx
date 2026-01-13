@@ -1,80 +1,83 @@
-import Portfolio from "@/components/landing/Portfolio";
+import Portfolio from '@/components/landing/Portfolio';
 
 const onePage = false;
 const dark = false;
 
-import { background_colors } from "@/data/colors";
-import MainLayout from "@/layout/MainLayout";
-import H2 from "@/components/text/H2";
-import ArrowButton from "@/components/button/ArrowButton";
-import RollButton from "@/components/button/RollButton";
-import PageHero from "@/containers/PageHero";
-import StartBadge from "@/components/text/StartBadge";
-import SectionSubtitle from "@/components/text/SectionSubtitle";
+import ArrowButton from '@/components/button/ArrowButton';
+import RollButton from '@/components/button/RollButton';
+import H2 from '@/components/text/H2';
+import SectionSubtitle from '@/components/text/SectionSubtitle';
+import PageHero from '@/containers/PageHero';
+import MainLayout from '@/layout/MainLayout';
 export const metadata = {
-  title: "Our Work | Triple Pixels Agency Portfolio",
-  description:
-    "Explore our portfolio at Triple Pixels Agency. From social media management and web development to branding, photography, and videography—see how we've helped businesses grow and stand out in the digital space.",
+	title: 'Our Work | Triple Pixels Agency Portfolio',
+	description:
+		"Explore our portfolio at Triple Pixels Agency. From social media management and web development to branding, photography, and videography—see how we've helped businesses grow and stand out in the digital space.",
 };
 export default function PortfolioPage() {
-  return (
-    <MainLayout>
-      <PageHero title="Selected Works" id="hero" />
+	return (
+		<MainLayout>
+			<PageHero title="Selected Works" id="hero" />
 
-      <section
-        className={`page-section scrollSpysection  ${
-          dark ? "bg-dark-1 light-content" : ""
-        } `}
-        id="portfolio"
-      >
-        <div className="container position-relative">
-          <div className="row mb-100 mb-md-80 mb-sm-40">
-            <div className="col-md-8 col-lg-9 mb-sm-30">
-              <p className="section-descr-large mb-0 wow fadeInUp">
-                We believe in making{" "}
-                <span className="mark-decoration-2">the best work</span>, and
-                being the best to work with. We help brands &amp; businesses
-                stand out in the changing digital landscape.
-              </p>
-            </div>
-            <div className="col-md-4 col-lg-3 text-end pt-20 pt-md-10 pt-sm-0 local-scroll">
-              {/* brutalist-portfolio */}
-              <ArrowButton
-                text="Contact Us"
-                href={`/contact${dark ? "-dark" : ""}`}
-              />
-            </div>
-          </div>
-          {/* Portfolio Grid */}
-          <Portfolio />
-          {/* End Portfolio Grid */}
-          <LikeWhatYouSee />
-        </div>
-      </section>
-    </MainLayout>
-  );
+			<section
+				className={`page-section scrollSpysection  ${
+					dark ? 'bg-dark-1 light-content' : ''
+				} `}
+				id="portfolio"
+			>
+				<div className="container position-relative">
+					<div className="row mb-100 mb-md-80 mb-sm-40">
+						<div className="col-md-8 col-lg-9 mb-sm-30">
+							<p className="section-descr-large mb-0 wow fadeInUp">
+								We believe in making{' '}
+								<span className="mark-decoration-2">the best work</span>, and
+								being the best to work with. We help brands &amp; businesses
+								stand out in the changing digital landscape.
+							</p>
+						</div>
+						<div className="col-md-4 col-lg-3 text-end pt-20 pt-md-10 pt-sm-0 local-scroll">
+							{/* brutalist-portfolio */}
+							<ArrowButton
+								text="Contact Us"
+								href={`/contact${dark ? '-dark' : ''}`}
+							/>
+						</div>
+					</div>
+					{/* Portfolio Grid */}
+					<Portfolio />
+					{/* End Portfolio Grid */}
+					<LikeWhatYouSee />
+				</div>
+			</section>
+		</MainLayout>
+	);
 }
 
 function LikeWhatYouSee() {
-  return (
-    <div className="page-section" style={{ paddingBottom: 0 }}>
-      <div className="container text-center">
-        <div className="row">
-          <div className="col-md-10 offset-md-1 col-lg-8 offset-lg-2">
-            <H2>Like what you see?</H2>
-            <SectionSubtitle prefix="WOW!">
-              Are you impressed by my portfolio of creative works? If so, I
-              invite you to take the next step and get in touch with me. By
-              contacting me, you can benefit from a complimentary online
-              consultation tailored specifically to your brand.
-            </SectionSubtitle>
+	return (
+		<div className="page-section" style={{ paddingBottom: 0 }}>
+			<div className="container text-center">
+				<div className="row">
+					<div className="col-md-10 offset-md-1 col-lg-8 offset-lg-2">
+						<H2>Like what you see?</H2>
+						<SectionSubtitle prefix="WOW!">
+							Are you impressed by my portfolio of creative works? If so, I
+							invite you to take the next step and get in touch with me. By
+							contacting me, you can benefit from a complimentary online
+							consultation tailored specifically to your brand.
+						</SectionSubtitle>
 
-            <div className="local-scroll">
-              <RollButton href="/contact" text="Start a Project" />
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
+						<div className="local-scroll">
+							<RollButton
+								href="/contact"
+								text="Start a Project"
+								data-type="cta"
+								data-track="start_a_project"
+							/>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	);
 }
